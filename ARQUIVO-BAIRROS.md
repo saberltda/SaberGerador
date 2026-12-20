@@ -65,3 +65,13 @@ Jardim Montreal Residence e Montreal Residence, Chácara e Chácaras
 Alvorada, Parque Villa e Vila dos Pinheiros, Cidade Nova e Cidade
 Nova I. O arquivo guarda como está no catálogo; juntar é decisão de
 cadastro, não do arquivo.
+
+Atualização 2026-12-20 (lotes 3 e 4): 21 parciais, 68 pendentes, de 89.
+Entraram Centro, Cidade Nova I, Jardim Barcelona, Jardim Bréscia,
+Jardim Regina, Jardim Residencial Veneza, Jardim Santiago, Jardins do
+Império, Núcleo Habitacional Brigadeiro Faria Lima e Parque Boa
+Esperança. Centro e Cidade Nova I estão na Lista de Loteamentos
+(BR CENTRO, BR CIDADE NOVA), mas não na página de mapas:
+`nome_oficial_prefeitura` continua vazio para a pauta não afirmar mapa
+que não foi achado. Santiago × Santhiago: a Imprensa Oficial de 2008
+usa as duas grafias para o mesmo imóvel; dúvida mantida sem decreto.

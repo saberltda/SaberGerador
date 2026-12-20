@@ -1,46 +1,279 @@
 """Tela Streamlit do Gerador da Imobiliária Saber.
 
+A apresentação recupera a cara original do Gerador Saber V2 (título
+forte, linha de métricas, botão grande, ajustes recolhidos, etiquetas
+dos parâmetros, pauta ao lado da exportação e histórico), pedida de
+volta por Diego em 2026-12-20 — com os números de verdade e o núcleo
+novo por baixo.
+
 Não tem molde próprio: chama src.gerador.gerar_md, a mesma função do
-gerar.py, e mostra/baixa exatamente a mesma string.
+gerar.py, e mostra/baixa exatamente a mesma string. Nenhuma pauta é
+montada nesta tela.
+
 Rodar: streamlit run app.py
 """
+import html
+import random
 from datetime import datetime
 from zoneinfo import ZoneInfo
-def _hoje():  # servidor do Streamlit pode estar em UTC: a noite em Indaiatuba viraria amanhã
-    return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+
 import streamlit as st
+
 from src.gerador import carregar, contagem_honesta, gerar_md, ler_historico, registrar
 
-st.set_page_config(page_title="Gerador da Imobiliária Saber", layout="wide")
-st.title("Gerador da Imobiliária Saber")
-st.caption("Sorteio em Python, com seed. A pauta daqui é a mesma que a agente gera por dentro.")
 
-dados = carregar()
-st.write(f"Temas: {len(dados['temas'])} · Pessoas: {len(dados['personas'])} · "
-         f"Dores: {len(dados['dores'])} · Bairros de moradia: {len(dados['bairros'])} · "
-         f"Formatos: {len(dados['formatos'])} · Tons: {len(dados['tons'])}")
-st.write(f"Combinações que a trava de sentido deixa sair: {contagem_honesta(dados):,}".replace(",", "."))
-st.caption("Combinação não é qualidade. O bairro sorteado é lugar para conferir, não prova.")
+def _hoje():
+    # O servidor do Streamlit pode estar em UTC: à noite em Indaiatuba
+    # a data de lá já seria amanhã.
+    return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
-seed = st.number_input("Seed (mesma seed, mesma data e mesmo histórico = mesma pauta)",
-                       value=int(_hoje().strftime("%Y%m%d")), step=1)
-data = st.date_input("Data da pauta", value=_hoje()).isoformat()
 
-if st.button("Sortear pauta", type="primary"):
+def _numero(n):
+    return f"{n:,}".replace(",", ".")
+
+
+# Configuração da página (a mesma do original)
+st.set_page_config(
+    page_title="Gerador da Imobiliária Saber | Blog de Indaiatuba",
+    page_icon="⚡",
+    layout="wide",
+    initial_sidebar_state="collapsed",
+)
+
+
+@st.cache_data
+def _dados_e_contagem():
+    dados = carregar()
+    return dados, contagem_honesta(dados)
+
+
+dados, combinacoes = _dados_e_contagem()
+
+# Estado da sessão
+st.session_state.setdefault("md", "")
+st.session_state.setdefault("combinacao", None)
+st.session_state.setdefault("geradas", 0)
+st.session_state.setdefault("sessao", [])
+
+
+def _gerar(seed, data):
+    """Único caminho de geração da tela: o núcleo, sem molde segundo."""
     md, combinacao = gerar_md(int(seed), data, ler_historico())
-    st.session_state["md"], st.session_state["combinacao"] = md, combinacao
-    st.session_state["seed"], st.session_state["data"] = int(seed), data
+    st.session_state.update(md=md, combinacao=combinacao,
+                            seed=int(seed), data=data)
+    st.session_state["geradas"] += 1
+    st.session_state["sessao"].insert(0, {
+        "seed": int(seed), "data": data,
+        "tema": combinacao["tema"]["titulo"],
+        "bairro": combinacao["bairro"]["nome"],
+        "formato": combinacao["formato"]["nome"],
+    })
 
-if "md" in st.session_state:
-    st.markdown(st.session_state["md"])
-    st.download_button("Baixar esta pauta (.md)", st.session_state["md"],
-                       file_name=f"pauta-{st.session_state['data']}-seed-{st.session_state['seed']}.md",
-                       mime="text/markdown")
-    if st.button("Registrar no histórico (não repetir tema+bairro)"):
+
+def _gerar_nova():
+    _gerar(random.SystemRandom().randint(1, 999_999_999), _hoje().isoformat())
+
+
+def _gerar_escolhida():
+    _gerar(st.session_state["seed_escolhida"],
+           st.session_state["data_escolhida"].isoformat())
+
+
+# Como no original, a tela já abre com uma pauta. Gerar antes das
+# métricas, e botão por on_click, para o contador nunca ficar um
+# clique atrasado (defeito que o original também tinha).
+if not st.session_state["md"]:
+    _gerar(int(_hoje().strftime("%Y%m%d")), _hoje().isoformat())
+
+# Estilos: os do original, com acabamento (barra de cor, cartões de
+# métrica, etiquetas que respiram e botão grande de verdade).
+st.markdown("""
+<style>
+    .block-container { padding-top: 2.2rem; max-width: 1400px; }
+    .main-title {
+        font-size: 2.3rem; font-weight: 800; letter-spacing: -0.6px;
+        line-height: 1.1; margin-bottom: 0.25rem;
+    }
+    .main-title .marca { color: #4F46E5; }
+    .sub-title { font-size: 1.02rem; opacity: .68; margin-bottom: .35rem; }
+    .regua {
+        height: 4px; width: 92px; border-radius: 99px; margin: .55rem 0 1.3rem;
+        background: linear-gradient(90deg, #4F46E5, #06B6D4);
+    }
+    div[data-testid="stMetric"] {
+        border: 1px solid rgba(100,116,139,.28); border-radius: 12px;
+        padding: .85rem 1rem .7rem; background: rgba(248,250,252,.55);
+    }
+    div[data-testid="stMetricValue"] { font-weight: 800; letter-spacing: -.4px; }
+    .badge {
+        display: inline-block; padding: .38rem .78rem; margin: .18rem .22rem .18rem 0;
+        font-size: .84rem; font-weight: 600; border-radius: 99px;
+        background-color: #F8FAFC; color: #334155; border: 1px solid #CBD5E1;
+    }
+    .badge-highlight {
+        background-color: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE;
+    }
+    .badge-lugar {
+        background-color: #ECFEFF; color: #155E75; border: 1px solid #A5F3FC;
+    }
+    .banco { font-size: .9rem; opacity: .72; margin: .45rem 0 .2rem; }
+    div[data-testid="stButton"] button[kind="primary"] {
+        font-weight: 800; letter-spacing: .2px; padding: .72rem 1rem;
+        border-radius: 10px;
+    }
+    textarea { font-size: .9rem !important; line-height: 1.5 !important; }
+</style>
+""", unsafe_allow_html=True)
+
+# Cabeçalho
+st.markdown('<div class="main-title">⚡ Gerador da '
+            '<span class="marca">Imobiliária Saber</span></div>',
+            unsafe_allow_html=True)
+st.markdown('<div class="sub-title">Pautas do blog de Indaiatuba sorteadas '
+            'em Python, com trava de sentido — arquivo Markdown (.md) pronto '
+            'para entregar a uma inteligência artificial</div>',
+            unsafe_allow_html=True)
+st.markdown('<div class="regua"></div>', unsafe_allow_html=True)
+
+# Linha de métricas — número de verdade, sem bilhão inventado
+duvidas = sum(1 for t in dados["temas"] if t.get("titulo_busca"))
+col_m1, col_m2, col_m3, col_m4 = st.columns([1.35, 1, 1, 1])
+with col_m1:
+    st.metric(
+        "Combinações que a trava permite",
+        f"{combinacoes / 1_000_000:.2f} milhões".replace(".", ","),
+        help=f"Total exato: {_numero(combinacoes)}. É a soma do que a trava "
+             "de sentido realmente deixa sair, tema por tema — não o "
+             "produto solto de todos os eixos. Combinação não é qualidade.",
+    )
+with col_m2:
+    st.metric("Temas", len(dados["temas"]),
+              help=f"{duvidas} de dúvida real de quem compra, com título do "
+                   "jeito que a pessoa procura no Google. O resto é o banco "
+                   "original de estilo de vida.")
+with col_m3:
+    st.metric("Bairros de moradia", len(dados["bairros"]),
+              help="Área industrial e empresarial fica fora do sorteio. "
+                   "Tema de condomínio fechado só sorteia condomínio fechado.")
+with col_m4:
+    st.metric("Pautas geradas na sessão", st.session_state["geradas"])
+
+st.markdown(
+    f'<div class="banco">Banco completo: <b>{len(dados["temas"])}</b> temas · '
+    f'<b>{len(dados["personas"])}</b> pessoas · <b>{len(dados["dores"])}</b> dores · '
+    f'<b>{len(dados["bairros"])}</b> bairros de moradia · '
+    f'<b>{len(dados["formatos"])}</b> formatos de blog · '
+    f'<b>{len(dados["tons"])}</b> tons de voz &nbsp;—&nbsp; '
+    'datas reais, cartão do meio, lista viva de imóveis e captura no fim já '
+    'vão dentro da pauta.</div>', unsafe_allow_html=True)
+
+st.divider()
+
+# Ação principal, como no original: um botão grande resolve
+col_btn, col_aviso = st.columns([1.2, 2.8])
+with col_btn:
+    st.button("⚡ GERAR NOVA PAUTA (.MD)", type="primary",
+              use_container_width=True, on_click=_gerar_nova)
+with col_aviso:
+    st.caption("🚀 A pauta daqui é letra por letra a mesma que a agente gera "
+               "por dentro. O bairro sorteado é lugar para conferir na "
+               "pesquisa, não prova de que ele tem o que o tema promete.")
+
+# Ajustes recolhidos, como no original — agora só o que o núcleo aceita
+# de verdade. Escolha manual de tema/persona não existe no núcleo novo,
+# então a tela não finge que existe.
+with st.expander("🛠️ Ajustes da pauta (opcional — seed e data)"):
+    st.caption("Sem mexer aqui, o botão grande sorteia uma seed nova a cada "
+               "clique. Mesma seed, mesma data e mesmo histórico dão sempre "
+               "a mesma pauta, letra por letra — é assim que se repete ou se "
+               "confere uma pauta antiga.")
+    col_a1, col_a2, col_a3 = st.columns([1.2, 1, 1.2])
+    with col_a1:
+        st.number_input(
+            "Seed do sorteio", value=int(_hoje().strftime("%Y%m%d")), step=1,
+            key="seed_escolhida",
+            help="O número que alimenta o sorteio em Python.")
+    with col_a2:
+        st.date_input(
+            "Data da pauta", value=_hoje(), key="data_escolhida",
+            help="No fuso de Indaiatuba. A data de publicação do texto é o "
+                 "dia real em que ele for ao ar; a pauta diz isso.")
+    with col_a3:
+        st.write("")
+        st.button("Gerar com esta seed e data", use_container_width=True,
+                  on_click=_gerar_escolhida)
+
+comb = st.session_state["combinacao"]
+md = st.session_state["md"]
+
+# Parâmetros ativos em etiquetas, como no original
+if comb:
+    st.markdown("##### 🎯 Parâmetros ativos da pauta")
+    e = html.escape
+    st.markdown(f"""
+    <div>
+        <span class="badge badge-highlight">📌 Tema: {e(comb['tema']['titulo'])}</span>
+        <span class="badge badge-highlight">👤 Pessoa: {e(comb['persona']['nome'])}</span>
+        <span class="badge">⚠️ Dor: {e(comb['dor']['resumo'])}</span>
+        <span class="badge badge-lugar">🏡 {e(comb['bairro']['nome'])} · {e(comb['bairro'].get('zona', ''))}</span>
+        <span class="badge">📰 Formato: {e(comb['formato']['nome'])}</span>
+        <span class="badge">🎙️ Tom: {e(comb['tom']['nome'])}</span>
+        <span class="badge">🎲 Seed {st.session_state['seed']} · {st.session_state['data']}</span>
+    </div>
+    """, unsafe_allow_html=True)
+    st.write("")
+
+# Pauta ao lado da exportação, como no original
+col_pauta, col_acoes = st.columns([4, 1.1])
+
+with col_pauta:
+    st.markdown("#### 📄 Pauta mestre para criação do texto do blog (.md)")
+    aba_copiar, aba_ler = st.tabs(["📋 Pronta para copiar", "👁️ Ler formatada"])
+    with aba_copiar:
+        st.text_area("Pauta mestre", value=md, height=520,
+                     label_visibility="collapsed",
+                     key=f"pauta-{st.session_state['seed']}-{st.session_state['geradas']}")
+    with aba_ler:
+        st.markdown(md)
+
+with col_acoes:
+    st.markdown("#### 🚀 Exportação")
+    nome = f"pauta-{st.session_state['data']}-seed-{st.session_state['seed']}"
+    st.download_button("📥 Baixar pauta (.md)", md, file_name=f"{nome}.md",
+                       mime="text/markdown", use_container_width=True)
+    st.download_button("📄 Baixar pauta (.txt)", md, file_name=f"{nome}.txt",
+                       mime="text/plain", use_container_width=True)
+
+    st.divider()
+    if st.button("✅ Registrar no histórico", use_container_width=True,
+                 help="Tema + bairro registrados nunca sorteiam de novo."):
         try:
-            registrar(st.session_state["combinacao"], st.session_state["seed"], st.session_state["data"])
-            st.success("Registrado no historico.json deste computador/servidor.")
-        except ValueError as e:
-            st.error(str(e))
-    st.caption("Aviso: em hospedagem na nuvem, o historico.json pode sumir ao reiniciar. "
-               "O histórico que vale é o do repositório/computador da Imobiliária Saber.")
+            registrar(comb, st.session_state["seed"], st.session_state["data"])
+            st.success("Registrado. Este tema neste bairro não volta.")
+        except ValueError as erro:
+            st.error(str(erro))
+    st.caption("Em hospedagem na nuvem, o histórico daqui pode sumir ao "
+               "reiniciar. O que vale é o do repositório.")
+
+    st.info("💡 **Como usar:** cole a pauta inteira na inteligência "
+            "artificial de sua preferência. Ela já leva as regras de hoje — "
+            "linguagem simples, fato só com fonte, datas reais, cartão do "
+            "meio, lista viva e captura no fim. Antes de publicar, confira "
+            "as fontes e olhe a página gerada.")
+
+# Histórico, como no original — o registrado e o desta sessão
+st.divider()
+with st.expander("📜 Histórico"):
+    registrados = ler_historico()
+    st.markdown(f"**Registrados, que não se repetem: {len(registrados)}**")
+    for item in reversed(registrados[-20:]):
+        st.markdown(f"- **{item.get('data', '')}** · seed {item.get('seed', '')} — "
+                    f"*{item.get('tema', '')}* · {item.get('bairro', '')} · "
+                    f"{item.get('formato', '')}")
+    if not registrados:
+        st.write("Nenhuma pauta registrada ainda.")
+    if st.session_state["sessao"]:
+        st.markdown("**Geradas nesta sessão** (só viram histórico se registrar)")
+        for item in st.session_state["sessao"][:20]:
+            st.markdown(f"- seed **{item['seed']}** · {item['data']} — "
+                        f"*{item['tema']}* · {item['bairro']} · {item['formato']}")

@@ -11,5 +11,19 @@
     "bairro": "Jardim Beija Flor",
     "formato": "Os dois lados",
     "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-20",
+    "seed": 202612200928146,
+    "tema_id": "TEMA_61",
+    "tema": "Longevidade Cerebral: O Estímulo Neurotrófico de Ambientes Naturais",
+    "persona_id": "PER_09",
+    "persona": "Família Multigeracional (Pais, Avós e Filhos Integrados)",
+    "dor_id": "DOR_31",
+    "dor": "Dificuldade crônica de manter rotinas saudáveis e exercícios físicos",
+    "bairro": "Loteamento Residencial Monte Verde",
+    "formato": "Os dois lados",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "revisao publicada PR 37, mesmo endereco Monte Verde"
   }
 ]

@@ -66,8 +66,8 @@ Testes: `tests/test_gerador.py` (pytest, ou chamando as funções).
 ## Padrão atual do blog dentro do MD (2026-12-20)
 
 Toda pauta já entrega o esqueleto do arquivo final: frontmatter com
-`imoveis:` (bairro sorteado, seção quando o tema pede, limite 6),
-marcador do cartão intermediário perto da metade e ordem final lista
+`imoveis:` (bairro sorteado, `temaSecoes` do assunto, sem `secoes`,
+limite 6), cartão intermediário perto da metade e ordem final lista
 viva → captura com as cinco opções. As três peças são automáticas do
 blog Astro (`captacaoMeioRehypePlugin`, `ImoveisDoTema` lendo
 `src/data/tabela-viva.json`, `CaptacaoEmail`); o MD nunca cola HTML,
@@ -95,3 +95,22 @@ de conflito, entradas sorteadas marcadas como não fato, passos
 fonte que falta, título, texto, montagem), regras duras em um lugar só,
 molde exato do arquivo e 8 gates binários. A aba "Ler formatada" da tela
 continua para Diego ler, mostrando a mesma string.
+
+## Lista diária e tema em outros bairros (2026-12-20)
+
+Diego aprovou: a lista de imóveis do blog é refeita todo dia de manhã
+por um programa e só publica se mudou; imóvel cadastrado hoje aparece
+na manhã seguinte, não na hora, e a pauta proíbe prometer lista "ao
+vivo na hora". Por isso o bloco `imoveis:` não se apaga mais quando o
+bairro está com zero hoje: o imóvel que entrar depois aparece sozinho,
+e hoje o blog sozinho mostra o `temaSecoes` em outros bairros, com
+aviso claro na tela e título do tema, sem fingir que é do bairro nem
+que fica perto. O molde vem sem `secoes` (qualquer tipo futuro no
+bairro aparece) e com `temaSecoes` padrão: lote `["lotes"]`,
+apartamento/lançamento `["apartamentos"]`, condomínio
+`["casas-condominio"]`, dinheiro `["casas", "apartamentos"]`,
+bairro/moradia genérica `["casas"]`. Apagar o bloco virou critério
+binário na seção 6 da pauta: só sem lugar honesto e sem tema honesto
+(`L=não e T=não`). A conferência relata primário N, `temaSecoes` e o
+que a página deve mostrar hoje (`bairro|tema|vazia`); o gate da página
+aceita a troca para o tema, com aviso, como `PASSA`.

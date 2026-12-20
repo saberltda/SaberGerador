@@ -253,6 +253,28 @@ def _data_real(data):
     except ValueError:
         raise ValueError(f"Data inválida: {data!r}. Use AAAA-MM-DD real, no fuso de Indaiatuba.")
 
+def _tema_secoes_e_categoria(t):
+    """Defaults de `temaSecoes` (Diego, 2026-12-20) e da categoria.
+
+    `temaSecoes` é só o tema que o blog mostra em outros bairros quando
+    o bairro está com zero hoje; nunca vira `secoes`, que estreitaria o
+    bairro. Permuta vem antes de lote porque o tema de permuta cita lote
+    e apartamento como exemplo de troca, não como assunto.
+    """
+    texto = f"{t['titulo']} {t.get('titulo_busca', '')}".lower()
+    if "permuta" in texto:
+        return ["casas", "apartamentos"], "Dinheiro e contas"
+    if any(k in texto for k in ("lote", "terreno", "construir")):
+        return ["lotes"], "Lotes e construção"
+    if any(k in texto for k in ("lançamento", "lancamento", "em obra", "entrega futura", "incorporação", "incorporacao", "apartamento", "prédio", "predio")):
+        return ["apartamentos"], "Prédios e lançamentos"
+    if "condomínio" in texto or "condominio" in texto:
+        return ["casas-condominio"], "Dúvidas de quem compra"
+    if any(k in texto for k in ("entrada", "custo", "iptu", "dinheiro", "preço", "preco")):
+        return ["casas", "apartamentos"], "Dinheiro e contas"
+    return ["casas"], "Bairros de Indaiatuba"  # bairro / moradia genérica
+
+
 def _arquivo_final(t, b, titulo_base, data):
     """Molde técnico do arquivo final (padrão vivo do blog, 2026-12-20).
 
@@ -260,19 +282,8 @@ def _arquivo_final(t, b, titulo_base, data):
     Astro, nunca HTML colado: colar duplicaria o cadastro, envelheceria
     o texto e quebraria a lista viva.
     """
-    texto = f"{t['titulo']} {t.get('titulo_busca', '')}".lower()
-    if any(k in texto for k in ("lote", "terreno", "construir")):
-        secoes, categoria = ["lotes"], "Lotes e construção"
-    elif any(k in texto for k in ("lançamento", "lancamento", "em obra", "entrega futura", "incorporação", "incorporacao", "apartamento", "prédio", "predio")):
-        secoes, categoria = ["apartamentos"], "Prédios e lançamentos"
-    elif "condomínio" in texto or "condominio" in texto:
-        secoes, categoria = ["casas-condominio"], "Dúvidas de quem compra"
-    elif any(k in texto for k in ("entrada", "custo", "iptu", "dinheiro", "preço", "preco", "permuta")):
-        secoes, categoria = [], "Dinheiro e contas"
-    else:
-        secoes, categoria = [], "Bairros de Indaiatuba"
+    tema_secoes, categoria = _tema_secoes_e_categoria(t)
     q = lambda s: json.dumps(s, ensure_ascii=False)
-    linha_secoes = f"\n  secoes: {json.dumps(secoes)}" if secoes else ""
     opcoes = "; ".join(f"{n}. {o}" for n, o in enumerate(OPCOES_CAPTACAO, 1))
     return f'''## 6. Arquivo final — molde exato
 
@@ -289,14 +300,56 @@ Condições técnicas, todas verificáveis:
   nenhum `semCaptacao`. Assim o blog insere o cartão do meio
   (`captacaoMeioRehypePlugin`) perto da metade. Se o assunto não
   sustentar 2.500 caracteres sem encheção, devolva `BLOQUEADO`.
-- `imoveis:` confira o nome exato do bairro na lista viva
-  (`src/data/tabela-viva.json`; sem acesso ao código, use a lista pública
-  indicada no passo 4.1). `secoes` aceita só `casas-condominio`, `casas`,
-  `apartamentos`, `lotes`, `outros`. Acrescente `tipos`, `precoMin` ou
-  `precoMax` somente se o tema exigir e o valor for honesto.
-  Sem imóvel honesto desse tema/lugar, apague o bloco `imoveis:` inteiro
-  e registre o motivo na conferência. Nunca use bairro vizinho,
-  distância inventada ou imóvel de outro tema para encher.
+- `imoveis:` a lista é refeita todo dia de manhã por um programa e só
+  publica se mudou. Imóvel cadastrado hoje aparece na atualização da
+  manhã seguinte, não na hora: nunca prometa lista "ao vivo na hora"
+  para o cliente. O que o blog mostra, nesta ordem: (1) primário =
+  `bairros` (+ `secoes`, `tipos`, `precoMin`/`precoMax`, se declarados);
+  (2) primário zero, havendo `bairros` e `temaSecoes`, o blog sozinho
+  mostra `temaSecoes` em outros bairros, com aviso claro na tela e
+  título do tema, sem fingir que é do bairro nem que fica perto. Sem
+  `bairros` ou sem `temaSecoes`, não há essa troca. A troca e o aviso
+  são do blog: não escreva aviso nem lista; o corpo segue a regra 5.3.
+  Zero hoje não bloqueia e não apaga o bloco: imóvel do bairro que
+  entrar depois aparece sozinho, e hoje o tema trabalha.
+- Fica ou apaga, critério binário. Responda sim ou não:
+  `L` = o texto é sobre morar ou comprar num bairro nomeado, e imóvel
+  à venda ali serve a quem lê? `T` = o assunto aponta sem chute para
+  seção real (`casas-condominio`, `casas`, `apartamentos`, `lotes` ou
+  `outros`; moradia genérica conta, é `casas`)?
+  - `L` sim, `T` sim: molde abaixo, `bairros` + `temaSecoes`.
+  - `L` sim, `T` não: só `bairros`, tire `temaSecoes`. Sem troca.
+  - `L` não, `T` sim: tire `bairros` e `temaSecoes`, declare a seção em
+    `secoes` (sem bairro, o primário é o tema na cidade) e ponha o tema,
+    não um bairro, no `titulo` do bloco.
+  - `L` não, `T` não: apague `imoveis:` inteiro (texto sem recorte de
+    compra) e registre `L=não e T=não` na conferência. É o único caso
+    de apagar; quantidade de hoje nunca decide.
+- O molde já vem sem `secoes`, para qualquer tipo que entrar no bairro
+  depois aparecer, e com o `temaSecoes` padrão do assunto sorteado:
+  lote → `["lotes"]`, apartamento/lançamento → `["apartamentos"]`,
+  condomínio → `["casas-condominio"]`, dinheiro →
+  `["casas", "apartamentos"]`, bairro/moradia genérica → `["casas"]`.
+  Confira contra o assunto real pesquisado e corrija se o padrão errar.
+  Declare `secoes` só quando o tema exigir tipo específico também no
+  bairro (ex.: texto só de lote), sabendo que isso estreita o primário
+  e tipo diferente que entrar no bairro não aparece. `tipos`,
+  `precoMin` e `precoMax`, só se o tema exigir e o valor for honesto;
+  também estreitam o primário. Em revisão vale igual: `secoes` velho só
+  fica se o tema exigir, e `temaSecoes` que falta se acrescenta.
+- `bairros:` nome exato do bairro. Confira na lista viva
+  (`src/data/tabela-viva.json`; sem acesso ao código, a lista pública
+  do passo 4.1). Bairro que não aparece hoje está com zero, não deixou
+  de existir: use o nome exato da entrada ou da fonte conferida.
+  Variação real conhecida do MESMO bairro entra junto (ex.:
+  `["Jardim Monte Verde", "Monte Verde"]`), só se vista na lista, no
+  cadastro ou em fonte; nunca invente apelido. Nunca bairro vizinho,
+  distância nem "perto" no recorte, nem para encher nem por outro motivo.
+- Contagem de hoje, só para a conferência: `N` = quantos batem com o
+  primário, antes do `limite: 6`; `M` = quantos de `temaSecoes` há fora
+  dos bairros declarados. Hoje a página deve mostrar `bairro` se há
+  `bairros` e `N` > 0; `tema` se não há `bairros` e `N` > 0, ou se
+  `N` = 0 com `bairros`, `temaSecoes` e `M` > 0; `vazia` no resto.
 - Depois do texto o blog insere, nesta ordem: lista viva
   (`ImoveisDoTema`, com foto, preço, bairro, código e link direto
   `saber.imb.br/imovel/<código>`; lançamento marcado
@@ -319,7 +372,8 @@ tags:
 imoveis:
   titulo: {q("Imóveis à venda em " + b["nome"])}
   explicacao: "O preço pode mudar, e a gente confirma se o imóvel ainda está à venda antes da visita."
-  bairros: [{q(b["nome"])}]{linha_secoes}
+  bairros: [{q(b["nome"])}]
+  temaSecoes: {json.dumps(tema_secoes)}
   limite: 6
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
@@ -402,8 +456,10 @@ Depois do status, nesta ordem:
    - `tipo:` novo ou revisão, com o endereço encontrado no passo 4.1;
    - `fontes:` tabela `Afirmação | Fonte (nome + URL) | Data da fonte |
      Conferido em`, uma linha por afirmação factual ou número do artigo;
-   - `lista viva:` recorte usado e quantidade observada, ou `removida`
-     e o motivo;
+   - `lista viva:` recorte usado (bairros e, se houver, `secoes`,
+     `tipos`, preço), `primário N=<número>`, `temaSecoes: [...] (M=<número>)`
+     ou `nenhuma`, e `hoje mostra: bairro|tema|vazia` (conta da seção 6);
+     ou `removida, L=não e T=não`;
    - `gates:` 1 a 8, cada um `PASSA`, `FALHA` ou, só no 8, `NÃO VERIFICADO`;
    - `cortado por falta de fonte:` lista, ou `nada`.
 
@@ -574,8 +630,8 @@ confira o texto entregue.
 - Imóvel atual NUNCA no corpo: nenhum código, preço de casa específica,
   quantidade da lista ou "temos uma casa". Imóvel entra só pela lista
   viva automática.
-- Um convite de WhatsApp no total: o da lista viva. Sem lista viva,
-  nenhum convite substituto.
+- Um convite de WhatsApp no total: o da lista viva automática, mostre
+  ela o bairro ou o tema. Se ela não aparecer, nenhum convite substituto.
 - Não cole HTML de captação, formulário, script, botão ou as opções de
   e-mail no artigo. Não use `semCaptacao`.
 
@@ -607,13 +663,17 @@ confira o texto entregue.
    de citação ou frase que exija releitura.
 5. Estrutura 4.5 completa, incluindo para quem não serve e passos
    observáveis; título entrega o que promete.
-6. Zero imóvel e zero convite no corpo; `imoveis:` honesto e conferido,
-   ou removido com motivo; nenhum formulário, script ou `semCaptacao`.
+6. Zero imóvel e zero convite no corpo; `imoveis:` conforme a seção 6
+   (zero hoje passa; removido só com `L=não e T=não`); nenhum formulário,
+   script ou `semCaptacao`.
 7. Frontmatter e datas conforme 5.4 e seção 6; pelo menos 2.500
    caracteres visíveis sem encheção; seção ou quebra entre 28% e 72%.
-8. Página gerada vista: cartão perto da metade, depois lista viva
-   correta ou ausência honesta, depois captura com as cinco opções
-   exatas; nenhum formulário repetido.
+8. Página gerada vista: cartão perto da metade, depois a lista que a
+   conferência previu — `bairro`, ou `tema` em outros bairros com aviso
+   claro na tela e título do tema (`PASSA`: é a troca certa do blog, não
+   erro), ou `vazia` honesta —, depois captura com as cinco opções
+   exatas; tema nunca fingindo ser do bairro nem perto dele; nenhum
+   formulário repetido.
 
 Gate 1 a 7 em `FALHA`: corrija e reconfira. Não deu para corrigir:
 `BLOQUEADO`. Gate 8 sem acesso à página gerada: `NÃO VERIFICADO` e

@@ -199,3 +199,60 @@ def test_higiene_pauta_para_ia():
     raiz = Path(__file__).resolve().parent.parent
     app = (raiz / "app.py").read_text(encoding="utf-8")
     assert "Ler formatada" in app and "st.markdown(md)" in app
+
+
+def test_lista_diaria_tema_secoes_sem_apagar_com_zero():
+    # Diego, 2026-12-20: lista refeita todo dia de manha; bairro com zero
+    # hoje mostra o tema em outros bairros, com aviso do blog. O bloco
+    # fica; apagar so sem lugar e sem tema honestos (L=nao e T=nao).
+    import json, re
+    from src.gerador import _tema_secoes_e_categoria
+    d = carregar()
+    temas = {t["id"]: t for t in d["temas"]}
+    # defaults nos temas reais, um de cada familia
+    esperado = {"TEMA_66": ["lotes"], "TEMA_67": ["lotes"],
+                "TEMA_68": ["apartamentos"], "TEMA_75": ["apartamentos"],
+                "TEMA_76": ["apartamentos"], "TEMA_79": ["casas-condominio"],
+                "TEMA_63": ["casas", "apartamentos"],   # entrada
+                "TEMA_80": ["casas", "apartamentos"],   # IPTU
+                "TEMA_77": ["casas", "apartamentos"],   # permuta, nao lote
+                "TEMA_72": ["casas"], "TEMA_70": ["casas"]}
+    for tid, secoes in esperado.items():
+        assert _tema_secoes_e_categoria(temas[tid])[0] == secoes, tid
+    # todo tema do banco nasce com temaSecoes real, nunca vazio
+    validas = {"casas-condominio", "casas", "apartamentos", "lotes", "outros"}
+    for t in d["temas"]:
+        secoes, _ = _tema_secoes_e_categoria(t)
+        assert secoes and set(secoes) <= validas, t["id"]
+    for seed in range(30):
+        md, c = gerar_md(seed, "2026-12-20", [])
+        # molde: bairro + temaSecoes do tema sorteado, e NUNCA secoes
+        # (qualquer tipo futuro no bairro tem de aparecer)
+        molde = md.split("```markdown")[1].split("```")[0]
+        assert "\n  secoes:" not in molde
+        linha = re.search(r"\n  temaSecoes: (\[.*\])\n", molde)
+        assert linha and json.loads(linha.group(1)) == _tema_secoes_e_categoria(c["tema"])[0]
+        for trecho in ["todo dia de manhã", "só\n  publica se mudou",
+                       "manhã seguinte, não na hora", '"ao vivo na hora"',
+                       "primário zero", "em outros bairros, com aviso claro na tela",
+                       "sem fingir que é do bairro nem que fica perto",
+                       "Sem\n  `bairros` ou sem `temaSecoes`, não há essa troca",
+                       "não escreva aviso nem lista",
+                       "Zero hoje não bloqueia e não apaga o bloco",
+                       "critério binário", "`L` sim, `T` sim", "`L` sim, `T` não",
+                       "`L` não, `T` sim", "`L=não e T=não`",
+                       "quantidade de hoje nunca decide",
+                       "estreita o primário", "Jardim Monte Verde",
+                       "nunca invente apelido", "Nunca bairro vizinho",
+                       "primário N=<número>", "hoje mostra: bairro|tema|vazia",
+                       "zero hoje passa; removido só com",
+                       "é a troca certa do blog, não"]:
+            assert trecho in md, (seed, trecho)
+        # a regra velha morreu, e nao sobrou em outra roupa
+        assert "Sem imóvel honesto" not in md
+        assert "apague o bloco `imoveis:` inteiro\n  e registre o motivo" not in md
+        assert "ausência honesta" not in md
+        # uma regra num lugar so
+        assert md.count("manhã seguinte") == 1
+        assert md.count("Zero hoje não bloqueia") == 1
+        assert md.count("Jardim Monte Verde") == 1

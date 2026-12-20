@@ -1,0 +1,68 @@
+# Gerador da Imobiliária Saber
+
+Sorteia uma pauta para o blog, em Python de verdade, com seed.
+A pauta é comando de escrita. Não é a postagem, não publica nada e
+nada nela está conferido como fato.
+
+## Rodar por dentro (agente)
+
+    python3 gerar.py --seed 20261220 --data 2026-12-20 --saida saidas/pauta.md
+    python3 gerar.py --seed 20261220 --data 2026-12-20 --saida saidas/pauta.md --registrar
+
+`--registrar` grava tema+bairro no `historico.json`. Sem ele, o
+histórico não muda.
+
+## Rodar a tela (Streamlit)
+
+    pip install -r requirements.txt
+    streamlit run app.py
+
+A tela e a linha de comando chamam a mesma função,
+`src.gerador.gerar_md`, e mostram/baixam a mesma string. Mesma seed,
+mesma data e mesmo histórico dão o mesmo MD.
+
+## Como a trava de sentido funciona
+
+Sem aprendizado de máquina e sem palavra igual. Etiqueta escrita à mão:
+
+1. Cada tema tem um grupo (família, trabalho, dinheiro, casa, natureza,
+   esporte, segurança, sono/saúde, longevidade, comunidade).
+2. Persona só entra se tiver esse grupo. Dor vem de lista de 2 a 4 por
+   tema (`dores_permitidas`).
+3. Tema fechado tem `personas_permitidas`: saúde mental dos médicos só
+   sorteia médicos; hipismo só quem é do hipismo e só bairro com
+   Helvetia no nome; Viracopos só quem viaja/trabalha com o aeroporto.
+4. Bairro industrial tem `"moradia": false` e não sorteia.
+5. Histórico: tema+bairro nunca repete; tema dos últimos 12 registros
+   só volta se não houver outro.
+
+Limite: bairro sorteado é lugar para conferir, não prova de que o
+bairro combina com o tema. A pauta manda parar se não combinar.
+
+## Dados
+
+80 temas (62 de estilo de vida + 18 de dúvida real de quem compra:
+dinheiro, lote, papéis e lançamento, TEMA_63 a TEMA_80, com título
+do jeito que a pessoa procura no Google), 47 personas (42 originais
++ 5 de 2026-12-20, marcadas no campo `origem`), 57 dores (47 + 10
+novas, DOR_48 a DOR_57), 182 bairros (178 de moradia), 4 formatos de
+blog, 3 tons. `ancoras_saber.json`, `diferenciais_indaiatuba.json` e
+`pilares_estilo_de_vida.json` ficaram no repositório, mas NÃO entram no
+sorteio: têm frase pomposa e afirmação sem fonte (por exemplo,
+segurança "comparável aos padrões europeus").
+
+Títulos já publicados: se existir `titulos-publicados.txt` (um por
+linha), a pauta avisa. Sem o arquivo, a pauta manda conferir o blog.
+
+Testes: `tests/test_gerador.py` (pytest, ou chamando as funções).
+
+## Padrão atual do blog dentro do MD (2026-12-20)
+
+Toda pauta já entrega o esqueleto do arquivo final: frontmatter com
+`imoveis:` (bairro sorteado, seção quando o tema pede, limite 6),
+marcador do cartão intermediário perto da metade e ordem final lista
+viva → captura com as cinco opções. As três peças são automáticas do
+blog Astro (`captacaoMeioRehypePlugin`, `ImoveisDoTema` lendo
+`src/data/tabela-viva.json`, `CaptacaoEmail`); o MD nunca cola HTML,
+formulário ou script, porque isso duplicaria o cadastro e mataria a
+lista viva. Mesma função, mesma string, por dentro e no Streamlit.

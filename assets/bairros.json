@@ -1,730 +1,916 @@
 [
-    {
-        "nome": "Altos da Bela Vista",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "American Park Empresarial",
-        "zona": "Área Industrial ou Empresarial"
-    },
-    {
-        "nome": "Aqui Se Vive",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Bairro Buru",
-        "zona": "Bairro Residencial Aberto (Zona Rural/Mista)"
-    },
-    {
-        "nome": "Bairro Cidade Nova",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Bairro Helvetia",
-        "zona": "Bairro Residencial Aberto (Zona Rural/Mista)"
-    },
-    {
-        "nome": "Bairro Itaici",
-        "zona": "Bairro Residencial Aberto (Com muitas áreas fechadas)"
-    },
-    {
-        "nome": "Bairro Pau Preto",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Bairro Pimenta",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Bairro Sapezal",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Bairro Videira",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Centro",
-        "zona": "Zona Mista (Residencial e Comercial)"
-    },
-    {
-        "nome": "Chácara Polaris",
-        "zona": "Condomínio de Chácaras Fechado"
-    },
-    {
-        "nome": "Chácara Videiras de Itaici",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Condomínio Residencial Caribe Village",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Condomínio Residencial Casa Bella - Bosque Residencial",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Conjunto Habitacional João Pioli",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Distrito Industrial Domingos Giomi",
-        "zona": "Área Industrial ou Empresarial"
-    },
-    {
-        "nome": "Distrito Industrial Nova Era",
-        "zona": "Área Industrial ou Empresarial"
-    },
-    {
-        "nome": "Green View Village",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Helvetia Country",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Helvetia Polo Country",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Adriana",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Alice",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim América",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Amstalden Residence",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Barcelona",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Beija Flor",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Bela Vista",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Belmonte",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Belo Horizonte",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Bem-Te-Vi",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Bom Princípio",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Bom Sucesso",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Brasil",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Bréscia",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Califórnia",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Casablanca",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Cidade Jardim",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim do Jequitibá",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim do Sol",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim do Valle",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim do Valle Gleba II",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Eldorado",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Esplanada",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Europa",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Flórida",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Hubert",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Imperial",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Indaiatuba Golf",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Jatobá",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Juscelino Kubitschek",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Kyoto",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Laguna",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Lauro Bueno Camargo",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Maison du Parc",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Mantova",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Marina",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Maringá",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Moacyr Arruda",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Montreal Residence",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Morada do Sol",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Morumbi",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Nova Indaiá",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Novo Horizonte",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Oliveira Camargo",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Park Meraki",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Park Real",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Pau Preto",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Paulista",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Paulistano",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Pedroso",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Piemonte",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Pompeia",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Portal das Acácias",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Portal de Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Portal do Sol",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Portal dos Ipês",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Primavera",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Quintas da Terracota",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Regente",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Regina",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Reserva Bom Viver de Indaiatuba",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Alpnach",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Alto de Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Belle Vista",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial da Villa Suíça",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial di Itália",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Dona Lucilla",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Dona Maria Cândida",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Residencial Dona Maria José",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Helvetia Park",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial London Park",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Maison Suisse",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Maria Dulce",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Milano",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Monte Carmelo",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Nova Veneza",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Ravello",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Reserva da Mata",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Reserva Itanhangá",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Santa Clara",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Terra Nobre",
-        "zona": "Bairro Residencial Aberto (Loteamento Aberto)"
-    },
-    {
-        "nome": "Jardim Residencial Veneza",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Viena",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Residencial Village Prado",
-        "zona": "Condomínio Residencial Fechado (Misto)"
-    },
-    {
-        "nome": "Jardim Rêmulo Zoppi",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Santa Rita",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Santhiago",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Santorini",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim São Conrado",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim São Paulo",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Sevilha",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Siena",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Tancredo Neves",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Toscana",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardim Tropical",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Turim",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Umuarama",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim União",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Jardim Vila Paradiso",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardins de Helvetia",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardins di Roma",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Jardins do Império",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Lagos de Shanadu",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Loteamento Residencial Monte Verde",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Loteamento Residencial Reserva Botânica",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Mosteiro Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Núcleo Residencial Professor Doutor Carlos Aldrovandi",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Park Comercial de Indaiatuba",
-        "zona": "Área Industrial ou Empresarial"
-    },
-    {
-        "nome": "Park Gran Reserve",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Parque Campo Bonito",
-        "zona": "Bairro Residencial Aberto (Planejado)"
-    },
-    {
-        "nome": "Parque das Nações",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Parque Imperial",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Parque Reserva Santa Maria",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Parque Residencial Indaiá",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Parque Villa dos Pinheiros",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Parque Ville de Provence",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Porteira de Ferro",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Quinta do Lago",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Recanto Campestre Aldrovândia",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Reserva da Colina",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Reserva Petrus",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Beira da Mata",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Belville",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial da Lagoa",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Duas Marias",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Evidências",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Flamboyant",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Horizontown Indaiatuba",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Jardim dos Aromas",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Maison Blanche",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Maria Bonita",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Moradas de Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Palm Tree Residences",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Portal das Flores",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Solar dos Girassóis",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Vila das Palmeiras",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Vila Fahl",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Residencial Vila Inglesa",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Vila Panorama",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Village Azaleia",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Village Terras de Indaiá",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Residencial Villaggio Portofino",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Sítio de Recreio Colina",
-        "zona": "Condomínio de Chácaras Fechado"
-    },
-    {
-        "nome": "Terras de Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Terras de Obwalden",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Vale das Laranjeiras",
-        "zona": "Condomínio de Chácaras Fechado"
-    },
-    {
-        "nome": "Veredas da Conquista",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Avaí",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Brizzola",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Furlan",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Georgina",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Homero",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Marechal Castelo Branco",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Presidente Costa e Silva",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Suíça",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Todos os Santos",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Vila Vitória",
-        "zona": "Bairro Residencial Aberto"
-    },
-    {
-        "nome": "Villa Sapezal",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Villa Trivento",
-        "zona": "Condomínio Residencial Fechado"
-    },
-    {
-        "nome": "Villaggio di Itaici",
-        "zona": "Condomínio Residencial Fechado"
-    }
+  {
+    "nome": "Altos da Bela Vista",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "American Park Empresarial",
+    "zona": "Área Industrial ou Empresarial",
+    "moradia": false,
+    "nota": "fora do sorteio de moradia (2026-12-20): área industrial/empresarial"
+  },
+  {
+    "nome": "Aqui Se Vive",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Buru",
+    "zona": "Bairro Residencial Aberto (Zona Rural/Mista)",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Cidade Nova",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Helvetia",
+    "zona": "Bairro Residencial Aberto (Zona Rural/Mista)",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Itaici",
+    "zona": "Bairro Residencial Aberto (Com muitas áreas fechadas)",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Pau Preto",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Pimenta",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Sapezal",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Bairro Videira",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Centro",
+    "zona": "Zona Mista (Residencial e Comercial)",
+    "moradia": true
+  },
+  {
+    "nome": "Chácara Polaris",
+    "zona": "Condomínio de Chácaras Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Chácara Videiras de Itaici",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Condomínio Residencial Caribe Village",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Condomínio Residencial Casa Bella - Bosque Residencial",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Conjunto Habitacional João Pioli",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Distrito Industrial Domingos Giomi",
+    "zona": "Área Industrial ou Empresarial",
+    "moradia": false,
+    "nota": "fora do sorteio de moradia (2026-12-20): área industrial/empresarial"
+  },
+  {
+    "nome": "Distrito Industrial Nova Era",
+    "zona": "Área Industrial ou Empresarial",
+    "moradia": false,
+    "nota": "fora do sorteio de moradia (2026-12-20): área industrial/empresarial"
+  },
+  {
+    "nome": "Green View Village",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Helvetia Country",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Helvetia Polo Country",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Adriana",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Alice",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim América",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Amstalden Residence",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Barcelona",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Beija Flor",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Bela Vista",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Belmonte",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Belo Horizonte",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Bem-Te-Vi",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Bom Princípio",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Bom Sucesso",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Brasil",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Bréscia",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Califórnia",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Casablanca",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Cidade Jardim",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim do Jequitibá",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim do Sol",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim do Valle",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim do Valle Gleba II",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Eldorado",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Esplanada",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Europa",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Flórida",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Hubert",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Imperial",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Indaiatuba Golf",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Jatobá",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Juscelino Kubitschek",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Kyoto",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Laguna",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Lauro Bueno Camargo",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Maison du Parc",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Mantova",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Marina",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Maringá",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Moacyr Arruda",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Montreal Residence",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Morada do Sol",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Morumbi",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Nova Indaiá",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Novo Horizonte",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Oliveira Camargo",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Park Meraki",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Park Real",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Pau Preto",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Paulista",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Paulistano",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Pedroso",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Piemonte",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Pompeia",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Portal das Acácias",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Portal de Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Portal do Sol",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Portal dos Ipês",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Primavera",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Quintas da Terracota",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Regente",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Regina",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Reserva Bom Viver de Indaiatuba",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Alpnach",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Alto de Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Belle Vista",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial da Villa Suíça",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial di Itália",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Dona Lucilla",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Dona Maria Cândida",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Dona Maria José",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Helvetia Park",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial London Park",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Maison Suisse",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Maria Dulce",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Milano",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Monte Carmelo",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Nova Veneza",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Ravello",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Reserva da Mata",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Reserva Itanhangá",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Santa Clara",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Terra Nobre",
+    "zona": "Bairro Residencial Aberto (Loteamento Aberto)",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Veneza",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Viena",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Residencial Village Prado",
+    "zona": "Condomínio Residencial Fechado (Misto)",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Rêmulo Zoppi",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Santa Rita",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Santhiago",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Santorini",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim São Conrado",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim São Paulo",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Sevilha",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Siena",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Tancredo Neves",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Toscana",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Tropical",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Turim",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Umuarama",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim União",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Jardim Vila Paradiso",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardins de Helvetia",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardins di Roma",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Jardins do Império",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Lagos de Shanadu",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Loteamento Residencial Monte Verde",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Loteamento Residencial Reserva Botânica",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Mosteiro Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Núcleo Residencial Professor Doutor Carlos Aldrovandi",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Park Comercial de Indaiatuba",
+    "zona": "Área Industrial ou Empresarial",
+    "moradia": false,
+    "nota": "fora do sorteio de moradia (2026-12-20): área industrial/empresarial"
+  },
+  {
+    "nome": "Park Gran Reserve",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Campo Bonito",
+    "zona": "Bairro Residencial Aberto (Planejado)",
+    "moradia": true
+  },
+  {
+    "nome": "Parque das Nações",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Imperial",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Reserva Santa Maria",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Residencial Indaiá",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Villa dos Pinheiros",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Parque Ville de Provence",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Porteira de Ferro",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Quinta do Lago",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Recanto Campestre Aldrovândia",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Reserva da Colina",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Reserva Petrus",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Beira da Mata",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Belville",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial da Lagoa",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Duas Marias",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Evidências",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Flamboyant",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Horizontown Indaiatuba",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Jardim dos Aromas",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Maison Blanche",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Maria Bonita",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Moradas de Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Palm Tree Residences",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Portal das Flores",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Solar dos Girassóis",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Vila das Palmeiras",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Vila Fahl",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Vila Inglesa",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Vila Panorama",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Village Azaleia",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Village Terras de Indaiá",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Residencial Villaggio Portofino",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Sítio de Recreio Colina",
+    "zona": "Condomínio de Chácaras Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Terras de Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Terras de Obwalden",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Vale das Laranjeiras",
+    "zona": "Condomínio de Chácaras Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Veredas da Conquista",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Avaí",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Brizzola",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Furlan",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Georgina",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Homero",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Marechal Castelo Branco",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Presidente Costa e Silva",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Suíça",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Todos os Santos",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Vila Vitória",
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true
+  },
+  {
+    "nome": "Villa Sapezal",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Villa Trivento",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  },
+  {
+    "nome": "Villaggio di Itaici",
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true
+  }
 ]

@@ -1,0 +1,86 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from src.gerador import carregar, contagem_honesta, gerar_md, sortear
+
+def test_dados_reais():
+    d = carregar()
+    assert (len(d["temas"]), len(d["personas"]), len(d["dores"]), len(d["bairros"])) == (80, 47, 57, 178)
+    assert contagem_honesta(d) > 0
+
+def test_mesma_seed_mesmo_md():
+    assert gerar_md(20261220, "2026-12-20", [])[0] == gerar_md(20261220, "2026-12-20", [])[0]
+
+def test_seeds_diferentes_variam():
+    assert len({gerar_md(s, "2026-12-20", [])[0] for s in range(20)}) >= 15
+
+def test_trava():
+    for s in range(500):
+        c = sortear(s, [])
+        assert c["dor"]["id"] in c["tema"]["dores_permitidas"]
+        if c["tema"]["id"] == "TEMA_53": assert c["persona"]["id"] == "PER_02"
+        if c["tema"]["id"] == "TEMA_16": assert "Helvetia" in c["bairro"]["nome"]
+        assert "Industrial" not in c["bairro"]["zona"]
+
+def test_anti_repeticao():
+    hist = []
+    for s in range(60):
+        c = sortear(1000 + s, hist)
+        assert (c["tema"]["id"], c["bairro"]["nome"]) not in {(h["tema_id"], h["bairro"]) for h in hist}
+        assert c["tema"]["id"] not in {h["tema_id"] for h in hist[-12:]}
+        hist.append({"tema_id": c["tema"]["id"], "bairro": c["bairro"]["nome"]})
+
+def test_regras_no_md():
+    md = gerar_md(1, "2026-12-20", [])[0]
+    for trecho in ["CRECI/SP 37538-J", "NUNCA no corpo", "imoveis:", "sem fonte, corte".lower(),
+                   "procura no Google", "para quem NÃO serve", "Seed: 1"]:
+        assert trecho.lower() in md.lower()
+    assert "kit.com" not in md and "New Yorker" not in md
+
+def test_padrao_atual_do_blog_no_md():
+    # Diego, 2026-12-20: o MD ja nasce com cartao intermediario,
+    # captura final e lista viva, no padrao atual. As pecas sao
+    # automaticas do Astro; o MD entrega frontmatter, marcadores e
+    # condicoes, nunca HTML/formulario colado (isso duplica cadastro).
+    for seed in range(30):
+        md, c = gerar_md(seed, "2026-12-20", [])
+        for trecho in ["CARTAO-INTERMEDIARIO", "captacaoMeioRehypePlugin",
+                       "2.500 caracteres", "28% e 72%", "semCaptacao",
+                       "src/data/tabela-viva.json", "ImoveisDoTema",
+                       "CaptacaoEmail", "Casa até R$ 400 mil",
+                       "Lançamento, ainda em obra", "Quero ver os meus imóveis",
+                       "publishDate: 2026-12-20", 'author: "Imobiliária Saber"',
+                       "limite: 6", "ainda não está pronto para morar",
+                       "saber.imb.br/imovel/<código>", "Para quem não serve"]:
+            assert trecho in md, (seed, trecho)
+        assert f'bairros: ["{c["bairro"]["nome"]}"]' in md
+        assert "<script" not in md and "<form" not in md and "kit.com" not in md
+        assert "550 mil" not in md and "encher a sua caixa" not in md
+
+def test_mesma_saida_interno_e_streamlit():
+    # app.py e gerar.py nao tem molde proprio: os dois chamam gerar_md.
+    raiz = Path(__file__).resolve().parent.parent
+    for nome in ("app.py", "gerar.py"):
+        codigo = (raiz / nome).read_text(encoding="utf-8")
+        assert "gerar_md" in codigo and "CARTAO-INTERMEDIARIO" not in codigo
+
+def test_temas_de_duvida_real():
+    d = carregar()
+    novos = [t for t in d["temas"] if t["id"] >= "TEMA_63"]
+    assert len(novos) == 18
+    for t in novos:  # dúvida de quem compra só sorteia pessoa de verdade, com título de busca
+        assert t["titulo_busca"] and "Indaiatuba" in t["titulo_busca"]
+        assert set(t["personas_permitidas"]) <= {"PER_N01","PER_N02","PER_N03","PER_N04","PER_N05"}
+
+def test_datas_reais_sem_regra_velha():
+    for seed in range(20):
+        md = gerar_md(seed, "2027-02-03", [])[0]
+        for t in ["Acabou a regra antiga de texto sem data", "updateDate",
+                  "ORIGINAL intacta", "Nunca data aleatória",
+                  "fevereiro de 2027", "America/Sao_Paulo",
+                  "Minha Casa Minha Vida não pagam IPTU"]:
+            assert t in md, (seed, t)
+        assert "preço de dezembro de 2026" not in md and "Data é permitida" not in md
+    try:
+        gerar_md(1, "03/02/2027", []); assert False
+    except ValueError: pass

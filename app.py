@@ -13,19 +13,18 @@ montada nesta tela.
 Rodar: streamlit run app.py
 """
 import html
-import random
-from datetime import datetime
-from zoneinfo import ZoneInfo
+import time
 
 import streamlit as st
 
-from src.gerador import carregar, contagem_honesta, gerar_md, ler_historico, registrar
+from src.gerador import (agora_indaiatuba, carregar, contagem_honesta,
+                         gerar_md, ler_historico, registrar, seed_agora)
 
 
 def _hoje():
     # O servidor do Streamlit pode estar em UTC: à noite em Indaiatuba
     # a data de lá já seria amanhã.
-    return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    return agora_indaiatuba().date()
 
 
 def _numero(n):
@@ -75,8 +74,22 @@ def _gerar(seed, data, escolhas=None):
     })
 
 
+def _seed_nova():
+    """Seed de agora, AAAAMMDDHHMMmmm (Diego, 2026-12-20), uma por
+    clique. O formato não tem segundos: dois cliques no mesmo minuto
+    e no mesmo milissegundo dariam o mesmo número, então espera o
+    relógio andar até a seed ser diferente da pauta que está na tela."""
+    while True:
+        agora = agora_indaiatuba()
+        seed = seed_agora(agora)
+        if seed != st.session_state.get("seed"):
+            return seed, agora.date().isoformat()
+        time.sleep(0.002)
+
+
 def _gerar_nova():
-    _gerar(random.SystemRandom().randint(1, 999_999_999), _hoje().isoformat())
+    seed, data = _seed_nova()
+    _gerar(seed, data)
 
 
 AUTOMATICO = "[Aleatório / Automático]"
@@ -87,15 +100,17 @@ def _gerar_escolhida():
         valor = st.session_state.get(f"manual_{eixo}")
         if valor and valor != AUTOMATICO:
             escolhas[eixo] = valor
-    _gerar(st.session_state["seed_escolhida"],
-           st.session_state["data_escolhida"].isoformat(), escolhas)
+    # 0 (o padrão) = seed de agora, nova a cada clique. Número
+    # digitado só para repetir de propósito uma pauta conhecida.
+    seed = st.session_state.get("seed_escolhida") or _seed_nova()[0]
+    _gerar(seed, st.session_state["data_escolhida"].isoformat(), escolhas)
 
 
 # Como no original, a tela já abre com uma pauta. Gerar antes das
 # métricas, e botão por on_click, para o contador nunca ficar um
 # clique atrasado (defeito que o original também tinha).
 if not st.session_state["md"]:
-    _gerar(int(_hoje().strftime("%Y%m%d")), _hoje().isoformat())
+    _gerar_nova()
 
 # Estilos: os do original, com acabamento (barra de cor, cartões de
 # métrica, etiquetas que respiram e botão grande de verdade).
@@ -187,8 +202,9 @@ with col_btn:
     st.button("⚡ GERAR NOVA PAUTA (.MD)", type="primary",
               use_container_width=True, on_click=_gerar_nova)
 with col_aviso:
-    st.caption("🚀 A pauta daqui é letra por letra a mesma que a agente gera "
-               "por dentro. O bairro sorteado é lugar para conferir na "
+    st.caption("🚀 Cada clique, uma seed nova: data + hora + milissegundo de "
+               "Indaiatuba. A pauta daqui é letra por letra a mesma que a "
+               "agente gera por dentro. O bairro sorteado é lugar para conferir na "
                "pesquisa, não prova de que ele tem o que o tema promete.")
 
 # Ajustes recolhidos, como no original: escolha manual de cada eixo
@@ -218,11 +234,14 @@ with st.expander("🛠️ Ajustes finos — escolher na mão (opcional)"):
     col_a1, col_a2, col_a3 = st.columns([1.2, 1, 1.2])
     with col_a1:
         st.number_input(
-            "Seed do sorteio", value=int(_hoje().strftime("%Y%m%d")), step=1,
+            "Seed (0 = nova a cada clique)", value=0, step=1, min_value=0,
             key="seed_escolhida",
-            help="O número que alimenta o sorteio do que ficou automático. "
-                 "Mesma seed, mesma data, mesmo histórico e mesmas escolhas "
-                 "dão sempre a mesma pauta.")
+            help="Deixe 0: cada clique usa data + hora + milissegundo de "
+                 "Indaiatuba, AAAAMMDDHHMMmmm — 20/12/2026 às 09:12 e 123 "
+                 "milissegundos vira 202612200912123. A seed usada aparece "
+                 "nas etiquetas da pauta. Digite uma seed só para repetir "
+                 "de propósito: mesma seed, mesma data, mesmo histórico e "
+                 "mesmas escolhas dão sempre a mesma pauta.")
     with col_a2:
         st.date_input(
             "Data da pauta", value=_hoje(), key="data_escolhida",

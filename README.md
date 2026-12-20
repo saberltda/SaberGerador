@@ -6,8 +6,15 @@ nada nela está conferido como fato.
 
 ## Rodar por dentro (agente)
 
-    python3 gerar.py --seed 20261220 --data 2026-12-20 --saida saidas/pauta.md
-    python3 gerar.py --seed 20261220 --data 2026-12-20 --saida saidas/pauta.md --registrar
+    python3 gerar.py --saida saidas/pauta.md
+    python3 gerar.py --seed 202612200912123 --data 2026-12-20 --saida saidas/pauta.md --registrar
+
+Seed padrão (Diego, 2026-12-20): data + hora + milissegundo de
+Indaiatuba (`America/Sao_Paulo`), `AAAAMMDDHHMMmmm` — 20/12/2026 às
+09:12 e 123 milissegundos vira `202612200912123`. Cada clique na tela
+e cada execução por dentro pedem uma nova a `src.gerador.seed_agora`,
+fonte única. `--seed` (ou o campo da tela, que nasce em 0) só para
+repetir de propósito uma pauta conhecida.
 
 `--registrar` grava tema+bairro no `historico.json`. Sem ele, o
 histórico não muda.

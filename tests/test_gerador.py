@@ -146,3 +146,27 @@ def test_escolha_manual_com_trava():
     raiz = Path(__file__).resolve().parent.parent
     assert "manual_" in (raiz / "app.py").read_text(encoding="utf-8")
     assert "escolhas" in (raiz / "gerar.py").read_text(encoding="utf-8")
+
+def test_seed_agora_data_hora_milissegundo():
+    # Diego, 2026-12-20: seed padrao AAAAMMDDHHMMmmm, America/Sao_Paulo,
+    # nova a cada clique/execucao. Sem segundos, do jeito pedido.
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    from src.gerador import seed_agora
+    sp = ZoneInfo("America/Sao_Paulo")
+    assert seed_agora(datetime(2026, 12, 20, 9, 12, 34, 123456, tzinfo=sp)) == 202612200912123
+    # milissegundo sempre com 3 algarismos (7 ms nao vira numero curto)
+    assert seed_agora(datetime(2026, 12, 20, 9, 12, 0, 7000, tzinfo=sp)) == 202612200912007
+    assert seed_agora(datetime(2026, 1, 2, 3, 4, 0, 0, tzinfo=sp)) == 202601020304000
+    assert len(str(seed_agora(datetime(2026, 1, 2, 3, 4, tzinfo=sp)))) == 15
+    # servidor em UTC: 12:12 UTC = 09:12 em Indaiatuba
+    assert seed_agora(datetime(2026, 12, 20, 12, 12, 34, 123000, tzinfo=timezone.utc)) == 202612200912123
+    # instantes diferentes no mesmo minuto, seeds diferentes
+    assert len({seed_agora(datetime(2026, 12, 20, 9, 12, 0, ms * 1000, tzinfo=sp))
+                for ms in range(0, 1000, 37)}) == len(range(0, 1000, 37))
+    # fonte unica: tela e comando chamam seed_agora, ninguem monta a sua
+    raiz = Path(__file__).resolve().parent.parent
+    for nome in ("app.py", "gerar.py"):
+        codigo = (raiz / nome).read_text(encoding="utf-8")
+        assert "seed_agora" in codigo and '%Y%m%d")' not in codigo
+    assert "SystemRandom" not in (raiz / "app.py").read_text(encoding="utf-8")

@@ -40,8 +40,9 @@ mostrar que não combina.
 """
 import json
 import random
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 BASE = Path(__file__).resolve().parent.parent
 TAX = BASE / "assets" / "taxonomy"
@@ -59,6 +60,29 @@ OPCOES_CAPTACAO = (
     "Lote em condomínio",
     "Lançamento, ainda em obra",
 )
+
+
+FUSO = ZoneInfo("America/Sao_Paulo")
+
+
+def agora_indaiatuba():
+    """Agora no fuso de Indaiatuba (o Streamlit pode rodar em UTC)."""
+    return datetime.now(FUSO)
+
+
+def seed_agora(agora=None):
+    """Seed padrão (Diego, 2026-12-20): data + hora + milissegundo,
+    AAAAMMDDHHMMmmm — ex.: 20/12/2026 às 09:12 e 123 milissegundos
+    vira 202612200912123. Fonte única: tela e linha de comando chamam
+    esta função a cada clique/execução, então cada pauta nasce com
+    seed nova. Não tem segundos, do jeito pedido; quem chama em
+    sequência (a tela) confere que não repetiu a anterior.
+    `agora` com fuso é convertido para America/Sao_Paulo; sem fuso,
+    é lido como hora de Indaiatuba."""
+    agora = agora_indaiatuba() if agora is None else agora
+    if agora.tzinfo is not None:
+        agora = agora.astimezone(FUSO)
+    return int(f"{agora:%Y%m%d%H%M}{agora.microsecond // 1000:03d}")
 
 
 def _ler(caminho):

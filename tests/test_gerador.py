@@ -32,8 +32,8 @@ def test_anti_repeticao():
 
 def test_regras_no_md():
     md = gerar_md(1, "2026-12-20", [])[0]
-    for trecho in ["CRECI/SP 37538-J", "NUNCA no corpo", "imoveis:", "sem fonte, corte".lower(),
-                   "procura no Google", "para quem NÃO serve", "Seed: 1"]:
+    for trecho in ["CRECI/SP 37538-J", "NUNCA no corpo", "imoveis:", "acessória: corte",
+                   "procura no Google", "para quem NÃO serve", "seed 1"]:
         assert trecho.lower() in md.lower()
     assert "kit.com" not in md and "New Yorker" not in md
 
@@ -44,11 +44,11 @@ def test_padrao_atual_do_blog_no_md():
     # condicoes, nunca HTML/formulario colado (isso duplica cadastro).
     for seed in range(30):
         md, c = gerar_md(seed, "2026-12-20", [])
-        for trecho in ["CARTAO-INTERMEDIARIO", "captacaoMeioRehypePlugin",
+        for trecho in ["captacaoMeioRehypePlugin",
                        "2.500 caracteres", "28% e 72%", "semCaptacao",
                        "src/data/tabela-viva.json", "ImoveisDoTema",
                        "CaptacaoEmail", "Casa até R$ 400 mil",
-                       "Lançamento, ainda em obra", "Quero ver os meus imóveis",
+                       "Lançamento, ainda em obra",
                        "publishDate: 2026-12-20", 'author: "Imobiliária Saber"',
                        "limite: 6", "ainda não está pronto para morar",
                        "saber.imb.br/imovel/<código>", "Para quem não serve"]:
@@ -75,7 +75,7 @@ def test_temas_de_duvida_real():
 def test_datas_reais_sem_regra_velha():
     for seed in range(20):
         md = gerar_md(seed, "2027-02-03", [])[0]
-        for t in ["Acabou a regra antiga de texto sem data", "updateDate",
+        for t in ["updateDate",
                   "ORIGINAL intacta", "Nunca data aleatória",
                   "fevereiro de 2027", "America/Sao_Paulo",
                   "Minha Casa Minha Vida não pagam IPTU"]:
@@ -93,7 +93,7 @@ def test_opcoes_captacao_exatas_e_condominio_fechado():
         md = gerar_md(seed, "2026-12-20", [])[0]
         for i, o in enumerate(OPCOES_CAPTACAO, 1):
             assert f"{i}. {o}" in md
-        assert "800" not in md and "NÃO crie" in md and "letra por letra" in md
+        assert "800" not in md and "Não crie" in md and "letra por letra" in md
     d = carregar()
     for t in d["temas"]:
         if t["id"] in ("TEMA_67", "TEMA_79"):
@@ -170,3 +170,32 @@ def test_seed_agora_data_hora_milissegundo():
         codigo = (raiz / nome).read_text(encoding="utf-8")
         assert "seed_agora" in codigo and '%Y%m%d")' not in codigo
     assert "SystemRandom" not in (raiz / "app.py").read_text(encoding="utf-8")
+
+
+def test_higiene_pauta_para_ia():
+    # Diego, 2026-12-20: a pauta e instrucao para IA, nao texto para ele.
+    # Saida exata antes das entradas, passos na ordem, bloqueio sem artigo
+    # parcial, regra em um lugar so e gates binarios.
+    for seed in range(20):
+        md = gerar_md(seed, "2026-12-20", [])[0]
+        ordem = ["## 1. Saída exata", "## 2. Prioridade", "## 3. Entradas sorteadas",
+                 "## 4. Execute nesta ordem", "## 5. Regras duras",
+                 "## 6. Arquivo final", "## 7. Gates finais"]
+        pos = [md.index(o) for o in ordem]
+        assert pos == sorted(pos)
+        for trecho in ["INSTRUÇÃO PARA IA", "STATUS: PRONTO_PARA_REVISÃO",
+                       "STATUS: PRONTO_PARA_PUBLICAÇÃO", "STATUS: BLOQUEADO",
+                       "Não entregue artigo parcial", "Memória do modelo não é fonte",
+                       "Afirmação acessória: corte", "texto genérico com nome colado não passa",
+                       "NÃO VERIFICADO", "não autoriza publicar",
+                       "site:saber.imb.br/blog", "[[uma frase simples"]:
+            assert trecho in md, (seed, trecho)
+        # sem enfeite para pessoa nem regra contada duas vezes em prosa
+        assert "Combinações que a trava" not in md and "CARTAO-INTERMEDIARIO" not in md
+        assert md.count("Minha Casa Minha Vida não pagam IPTU") == 1
+        assert md.count("Um convite de WhatsApp no total") == 1
+        assert md.count("Nunca data aleatória") == 1
+    # a aba de leitura formatada da tela continua, com a mesma string
+    raiz = Path(__file__).resolve().parent.parent
+    app = (raiz / "app.py").read_text(encoding="utf-8")
+    assert "Ler formatada" in app and "st.markdown(md)" in app

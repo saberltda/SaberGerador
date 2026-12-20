@@ -84,3 +84,14 @@ já no histórico) para com aviso dizendo o conflito, nunca é forçada
 nem trocada escondido. Tema manual passa na frente da regra de tema
 recente. O MD diz o que foi manual. Mesma função e mesma string dos
 dois lados.
+
+## Higiene da pauta para IA (2026-12-20)
+
+A pauta é instrução de execução para uma inteligência artificial, não
+texto para pessoa. Ordem fixa: saída exata (pronto para revisão, pronto
+para publicação ou bloqueado, sem artigo parcial), prioridade em caso
+de conflito, entradas sorteadas marcadas como não fato, passos
+(duplicidade, compatibilidade tema × lugar, fontes com decisão para
+fonte que falta, título, texto, montagem), regras duras em um lugar só,
+molde exato do arquivo e 8 gates binários. A aba "Ler formatada" da tela
+continua para Diego ler, mostrando a mesma string.

@@ -253,50 +253,12 @@ def _data_real(data):
     except ValueError:
         raise ValueError(f"Data inválida: {data!r}. Use AAAA-MM-DD real, no fuso de Indaiatuba.")
 
-def _regra_de_datas(data):
-    d = _data_real(data); mes_ano = f"{MESES[d.month-1]} de {d.year}"
-    return f"""## Datas — padrão atual, não o velho
+def _arquivo_final(t, b, titulo_base, data):
+    """Molde técnico do arquivo final (padrão vivo do blog, 2026-12-20).
 
-Acabou a regra antiga de texto sem data e postagem em ordem aleatória.
-Hoje a data é real, fica no blog e ajuda o Google a saber o que é novo
-e o que foi revisado. Data errada para parecer novo é mentira e não entra.
-
-- **Texto novo:** `publishDate` é o dia em que ele REALMENTE for
-  publicado, em Indaiatuba (America/Sao_Paulo). O esqueleto vem com a
-  data desta pauta ({data}) só como ponto de partida: publicou em outro
-  dia, troque pelo dia real. Sem `updateDate` no nascimento.
-- **Texto que já existe e foi revisado:** mesmo endereço, `publishDate`
-  ORIGINAL intacta e `updateDate` com o dia real da revisão. Nunca
-  apague a data original nem finja que texto velho nasceu hoje.
-  `updateDate` só muda com revisão de verdade e fato reconferido;
-  conserto de vírgula não vira texto atualizado.
-- Nunca data aleatória, retroativa inventada ou futura (futura só se
-  houver agendamento real no blog). Não escreva data à mão no começo
-  do corpo: quem mostra publicação/atualização é o blog, pelo frontmatter.
-- **Data dentro do texto só quando é fato e muda a decisão.** Número
-  que envelhece leva mês e ano DA FONTE (exemplo de forma, não de fato:
-  "valor de {mes_ano}"); fonte mais velha não ganha data de hoje.
-  Obra: mês e ano que a empresa deu; sem data, escreva que a empresa
-  ainda não deu a data. Nunca chute prazo.
-- Evite palavra que envelhece sem âncora: hoje, atualmente, recentemente,
-  este ano, em breve, bairro novo. Se importar, diga mês e ano reais.
-- Ano no título só se o assunto for mesmo daquele ano e a gente for
-  atualizar o texto. Ano colado só para o Google envelhece o artigo.
-- Pauta velha não autoriza fato velho: pesquisou depois, a conferência
-  é do dia de escrever, e as datas do frontmatter seguem as regras acima.
-"""
-
-def _padrao_blog(t, b, titulo_base, data):
-    """Esqueleto do arquivo final, no padrão vivo do blog (2026-12-20).
-
-    Verdade técnica: cartão do meio, lista viva e captura do fim NÃO são
-    HTML colado no artigo. No blog Astro eles são peças automáticas:
-    captacaoMeioRehypePlugin põe o cartão intermediário perto da metade,
-    ImoveisDoTema lê src/data/tabela-viva.json pelo frontmatter `imoveis:`
-    e CaptacaoEmail fecha a página. Colar formulário/script no MD
-    duplicaria o cadastro, envelheceria o texto e quebraria a lista viva.
-    Por isso a pauta já entrega frontmatter, marcadores e condições que
-    fazem as três peças aparecerem — igual por dentro e no Streamlit.
+    Cartão do meio, lista viva e captura do fim são peças automáticas do
+    Astro, nunca HTML colado: colar duplicaria o cadastro, envelheceria
+    o texto e quebraria a lista viva.
     """
     texto = f"{t['titulo']} {t.get('titulo_busca', '')}".lower()
     if any(k in texto for k in ("lote", "terreno", "construir")):
@@ -311,61 +273,46 @@ def _padrao_blog(t, b, titulo_base, data):
         secoes, categoria = [], "Bairros de Indaiatuba"
     q = lambda s: json.dumps(s, ensure_ascii=False)
     linha_secoes = f"\n  secoes: {json.dumps(secoes)}" if secoes else ""
-    opcoes = "\n".join(f"   {n}. {o}" for n, o in enumerate(OPCOES_CAPTACAO, 1))
-    return f'''## Arquivo final obrigatório — cartão do meio, lista viva e captura do fim
+    opcoes = "; ".join(f"{n}. {o}" for n, o in enumerate(OPCOES_CAPTACAO, 1))
+    return f'''## 6. Arquivo final — molde exato
 
-A postagem nasce deste esqueleto. Não entregue só texto corrido.
+Substitua todos os `[[...]]`. Não deixe placeholder, comentário de
+instrução, marcador de citação nem texto desta pauta no arquivo.
 
-**Como as três peças nascem (padrão atual do blog, não improvise):**
+Condições técnicas, todas verificáveis:
 
-1. **Cartão intermediário, perto da metade:** é automático do blog
-   (`captacaoMeioRehypePlugin`). Ele aparece quando o artigo tem pelo
-   menos 2.500 caracteres visíveis, título no frontmatter, uma seção
-   `##` ou quebra de parágrafo entre 28% e 72% do texto e NENHUM
-   `semCaptacao`. Escreva para cumprir isso: seções de verdade, uma
-   perto da metade, nunca cartão grudado no formulário do fim.
-   O cartão diz, com o número vivo da lista (nunca número cravado no
-   artigo): "[número de hoje] imóveis em Indaiatuba. Quais são para
-   você?" — a pessoa marca o que procura, a gente separa com foto,
-   bairro e preço. Botão: "Quero ver os meus imóveis". Sem ideia
-   negativa, sem "grátis", sem promessa de frequência.
-2. **Lista viva de imóveis, depois do texto:** vem só do frontmatter
-   `imoveis:` abaixo. O blog lê a mesma lista completa
-   (`src/data/tabela-viva.json`): foto, preço, bairro, código e link
-   direto `saber.imb.br/imovel/<código>`. Vendeu e saiu da lista, sai
-   do artigo sozinho. Lançamento sai marcado
-   "ainda não está pronto para morar", com a data quando a empresa deu.
-   Um convite só de
-   WhatsApp, o deste bloco. Nenhum imóvel, código, preço ou quantidade
-   escrito à mão no corpo.
-3. **Captura de e-mail no final:** é automática (`CaptacaoEmail`,
-   depois da lista viva). Em "O que você procura?" existem EXATAMENTE
-   estas cinco opções, com estas palavras, e nenhuma outra:
-{opcoes}
-   Botão "Quero ver os meus imóveis". NÃO invente opção, NÃO crie
-   faixa de preço, NÃO resuma, NÃO troque palavra e NÃO acrescente
-   sexta opção — a única opção com preço é a primeira. As opções nem
-   precisam ser escritas no corpo do artigo: quem mostra é o blog.
-   Se algum texto, resumo ou relatório precisar citá-las, copie as
-   cinco acima letra por letra. Nunca cole formulário, script de
-   captura ou opção velha no MD: formulário repetido quebra o cadastro.
-
-**Conferência do recorte, antes de publicar:** o bairro sorteado já vem
-preenchido abaixo, mas o nome precisa ser igual ao nome na lista viva.
-Confira. Se não houver imóvel honesto desse tema/lugar, deixe o bloco
-dizer a verdade ou tire `imoveis:` e registre o motivo — nunca encha
-com bairro vizinho, distância inventada ou imóvel de outro tema.
-`secoes` aceita só: casas-condominio, casas, apartamentos, lotes,
-outros. `tipos`, `precoMin` e `precoMax` só entram se o tema realmente
-pedir e o dado for honesto.
+- Novo: só os campos do molde, mais os campos de `imoveis:` permitidos
+  abaixo. Revisão: o molde é o mínimo — preserve endereço, `publishDate`
+  e campo existente que esta pauta não manda mudar; acrescente `updateDate`.
+- Corpo: pelo menos 2.500 caracteres visíveis, título no frontmatter,
+  uma seção `##` ou quebra de parágrafo entre 28% e 72% do texto e
+  nenhum `semCaptacao`. Assim o blog insere o cartão do meio
+  (`captacaoMeioRehypePlugin`) perto da metade. Se o assunto não
+  sustentar 2.500 caracteres sem encheção, devolva `BLOQUEADO`.
+- `imoveis:` confira o nome exato do bairro na lista viva
+  (`src/data/tabela-viva.json`; sem acesso ao código, use a lista pública
+  indicada no passo 4.1). `secoes` aceita só `casas-condominio`, `casas`,
+  `apartamentos`, `lotes`, `outros`. Acrescente `tipos`, `precoMin` ou
+  `precoMax` somente se o tema exigir e o valor for honesto.
+  Sem imóvel honesto desse tema/lugar, apague o bloco `imoveis:` inteiro
+  e registre o motivo na conferência. Nunca use bairro vizinho,
+  distância inventada ou imóvel de outro tema para encher.
+- Depois do texto o blog insere, nesta ordem: lista viva
+  (`ImoveisDoTema`, com foto, preço, bairro, código e link direto
+  `saber.imb.br/imovel/<código>`; lançamento marcado
+  "ainda não está pronto para morar") e captura final (`CaptacaoEmail`).
+  Não escreva essas peças. Para conferir a página gerada, as opções da
+  captura são exatamente: {opcoes}. Não crie, troque nem acrescente
+  opção ou faixa de preço; a única com preço é a primeira. Se precisar
+  citá-las num relatório, copie letra por letra.
 
 ```markdown
 ---
-publishDate: {data}  # texto novo: dia REAL da publicação; revisão: manter a original e acrescentar updateDate: <dia real da revisão>
+publishDate: {data}
 author: "Imobiliária Saber"
 title: {q(titulo_base)}
-excerpt: "[uma frase simples e forte, depois da pesquisa]"
-description: "[descrição limpa para o Google, depois da pesquisa]"
+excerpt: "[[uma frase simples, específica, sem promessa]]"
+description: "[[uma ou duas frases para o Google; não repita o título palavra por palavra]]"
 category: {q(categoria)}
 tags:
   - indaiatuba
@@ -377,45 +324,47 @@ imoveis:
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-[Abertura: a cena que dói, em palavras simples. Sem imóvel específico.]
+[[Abertura: cena reconhecível, sem imóvel específico e sem caso inventado.]]
 
-## [Primeira seção: o problema de verdade]
+## [[Título específico da dúvida ou do problema]]
 
-[Texto conferido em fonte.]
+[[Ideia errada corrigida + fatos conferidos.]]
 
-## [Seção perto da metade: os dois lados]
+## [[Título específico dos dois lados]]
 
-<!-- CARTAO-INTERMEDIARIO: automático do blog, perto da metade.
-     Não colar HTML nem formulário aqui. Este comentário é só marcador
-     de conferência e sai do arquivo final se atrapalhar. -->
-
-[Continue. Artigo com pelo menos 2.500 caracteres visíveis.]
+[[O que a pessoa ganha e o que perde, dos dois lados.]]
 
 ## Para quem não serve
 
-[Sem exceção.]
+[[Casos concretos, com respeito.]]
 
 ## O que conferir, com hora marcada
 
-[Passos que a pessoa consegue fazer.]
+[[3 a 6 passos observáveis que a pessoa consegue fazer.]]
 
 Imobiliária Saber (CRECI/SP 37538-J)
-
-<!-- DEPOIS DO TEXTO, AUTOMÁTICO E NESTA ORDEM:
-     1) LISTA VIVA pelo frontmatter imoveis: (ImoveisDoTema)
-     2) CAPTURA FINAL com as cinco opções (CaptacaoEmail)
-     Não escrever imóvel, formulário nem script abaixo desta linha. -->
 ```
 
-No arquivo publicado, os comentários podem sair; o que não pode sair é
-o frontmatter `imoveis:` conferido, a estrutura que faz o cartão do
-meio aparecer e a ausência de `semCaptacao`. Página de privacidade é
-a única exceção, e ela não sai deste gerador.
+Os títulos `[[...]]` são função, não texto pronto: escreva títulos do
+assunto real e varie a forma. Só "Para quem não serve" e "O que
+conferir, com hora marcada" são fixos. Ajuste `title`, `category` e
+`imoveis:` ao resultado da pesquisa, dentro das regras desta pauta.
+`publishDate` no molde é a data da pauta; aplique a regra 5.4 antes de
+entregar. Página de privacidade não sai deste gerador.
 '''
 
 
 def gerar_md(seed, data, historico=None, escolhas=None):
-    """A pauta/comando completo. É a única saída do sistema."""
+    """A pauta/comando completo. É a única saída do sistema.
+
+    Higiene para IA (Diego, 2026-12-20): a pauta é instrução de execução,
+    não texto para pessoa ler. Ordem fixa — saída, prioridade, entradas,
+    passos, regras duras, molde, gates — imperativo, uma regra em um
+    lugar só e critério binário onde dá. A aba formatada da tela continua
+    existindo para Diego ler; ela mostra esta mesma string.
+    """
+    d_data = _data_real(data)
+    mes_ano = f"{MESES[d_data.month-1]} de {d_data.year}"
     dados = carregar()
     c = sortear(seed, historico, dados, escolhas)
     t, p, d, b, f, tom = (c[k] for k in ("tema", "persona", "dor", "bairro", "formato", "tom"))
@@ -423,85 +372,254 @@ def gerar_md(seed, data, historico=None, escolhas=None):
     manuais = c.get("escolhas_manuais") or {}
     linha_manual = ("- Escolha manual: " + "; ".join(
         f"{_NOME_EIXO[e]} “{v}”" for e, v in manuais.items())
-        + ". O resto foi sorteado, com a mesma trava de sentido.\n") if manuais else ""
+        + ". O resto foi sorteado. A trava de sentido é a mesma.\n") if manuais else ""
     titulos = titulos_publicados()
-    aviso_titulos = (
-        "Títulos já publicados estão em titulos-publicados.txt ("
-        f"{len(titulos)}). Se este assunto já existe, atualize o texto velho; não faça outro igual."
-        if titulos else
-        "Não há lista local de títulos publicados. Antes de escrever, confira no blog se este assunto já existe; se já existe, atualize o texto velho, não faça outro igual.")
-    md = f"""# Pauta sorteada — blog da Imobiliária Saber
+    lista_local = (f" Se tiver acesso ao repositório, consulte também "
+                   f"`titulos-publicados.txt` ({len(titulos)} títulos)."
+                   if titulos else "")
+    md = f"""# INSTRUÇÃO PARA IA — escrever um artigo do blog da Imobiliária Saber
 
-- Seed: {seed} (sorteio em Python; mesma seed, mesma data e mesmo histórico dão esta mesma pauta)
-- Data da pauta: {data}
-{linha_manual}- Grupo da trava de sentido: {", ".join(t["grupos"])}
-- Combinações que a trava deixa sair hoje: {f'{contagem_honesta(dados):,}'.replace(',', '.')} (conta real dos dados; combinação não é qualidade)
+Execute as seções na ordem. Não resuma esta pauta, não peça confirmação
+e não comece a escrever antes de concluir os passos 4.1 a 4.3.
+Metadados: seed {seed} · data da pauta {data} · grupo {", ".join(t["grupos"])}.
 
-Isto é pauta e comando de escrita. Não é a postagem, e nada aqui está conferido como fato.
+## 1. Saída exata
 
-## O que saiu no sorteio
+Entregue um, e só um, destes resultados, sem preâmbulo:
 
-Todos os campos abaixo são nota interna de trabalho, parte velha e NÃO conferida: tema, pessoa, dor e tom. Não copie a língua nem a afirmação deles para a postagem (palavra difícil, São Paulo vilã, valorização, número). Eles só dizem para quem pensar.
+**A. `STATUS: PRONTO_PARA_REVISÃO`** — artigo completo, gates 1 a 7 em
+`PASSA`, página gerada ainda não vista. Use `STATUS: PRONTO_PARA_PUBLICAÇÃO`
+somente se também viu a página gerada e o gate 8 está em `PASSA`.
 
-- **Tema interno ({t["id"]}):** {t["titulo"]}
-  - Ideia por trás (nota velha, NÃO conferida; não copie afirmação de saúde, segurança ou número daqui): {t["premissa_universal"]}
-  - Este nome de tema é nota de trabalho, com palavra difícil. Ele NUNCA vira título nem frase da postagem. Traduza para a dúvida real da pessoa.
-- **Para quem ({p["id"]}):** {p["nome"]}
-  - O que importa para essa pessoa: {p["valores_centrais"]}
+Depois do status, nesta ordem:
+
+1. `arquivo: <slug>.md` — slug sem acento, com as palavras da busca;
+   em revisão, o endereço que já existe.
+2. `## ARQUIVO FINAL` — um único bloco de código `markdown`, completo,
+   no molde da seção 6. Se a sua tarefa externa manda gravar em arquivo,
+   grave exatamente esse conteúdo e informe o caminho no lugar do bloco.
+3. `## CONFERÊNCIA` — fora do artigo, com estes itens e nenhum ensaio:
+   - `tipo:` novo ou revisão, com o endereço encontrado no passo 4.1;
+   - `fontes:` tabela `Afirmação | Fonte (nome + URL) | Data da fonte |
+     Conferido em`, uma linha por afirmação factual ou número do artigo;
+   - `lista viva:` recorte usado e quantidade observada, ou `removida`
+     e o motivo;
+   - `gates:` 1 a 8, cada um `PASSA`, `FALHA` ou, só no 8, `NÃO VERIFICADO`;
+   - `cortado por falta de fonte:` lista, ou `nada`.
+
+**B. `STATUS: BLOQUEADO`** — quando um gate não puder passar. Entregue só:
+`gate:`, `fato encontrado:`, `evidência:` (URL ou arquivo),
+`o que falta:`, `próxima ação:`. Não entregue artigo parcial nem
+reescreva a pauta para contornar o bloqueio.
+
+Esta pauta, sozinha, não autoriza publicar. Publique apenas se a tarefa
+externa autorizar e o status for `PRONTO_PARA_PUBLICAÇÃO`.
+
+## 2. Prioridade em caso de conflito
+
+1. Verdade com fonte. 2. Regras duras da seção 5. 3. Compatibilidade
+real entre tema e lugar. 4. Dúvida da pessoa. 5. Entradas sorteadas.
+6. Formato, tom e título-base.
+
+Nunca troque tema ou bairro escondido. Se o sorteio perder para os
+itens 1 a 3, devolva `BLOQUEADO`.
+
+## 3. Entradas sorteadas — direção, não fato
+
+Os campos abaixo são notas internas, parte velha e não conferida.
+Use-os para decidir ângulo e leitor. Não copie nome interno, palavra
+difícil, afirmação, número, vilã ou promessa deles para o artigo, e
+nunca os trate como fonte.
+
+{linha_manual}- **Tema ({t["id"]}) — ângulo a traduzir para uma dúvida real:** {t["titulo"]}
+  - Ideia por trás: {t["premissa_universal"]}
+- **Pessoa ({p["id"]}) — leitor principal:** {p["nome"]}
+  - O que importa: {p["valores_centrais"]}
   - Dia a dia que ela quer: {p["rotina_desejada"]}
   - O que aperta hoje: {p["conflito_com_metropole"]}
-- **Dor ({d["id"]}):** {d["resumo"]}
+- **Dor ({d["id"]}) — cena de abertura a testar:** {d["resumo"]}
   - Cena: {d["gatilho_emocional"]}
-- **Lugar para conferir:** {b["nome"]}, Indaiatuba ({b["zona"]})
-  - O sorteio NÃO prova que este lugar tem o que o tema promete. Pesquise primeiro. Se o lugar não combina com o tema, pare, registre o motivo e não force o texto nem troque o bairro escondido.
+- **Lugar — hipótese a provar, não conclusão:** {b["nome"]}, Indaiatuba ({b["zona"]})
 - **Formato:** {f["nome"]} — {f["estrutura_editorial"]}
 - **Tom:** {tom["nome"]}. {tom["diretriz_estilo"]}
+- **Título-base:** {titulo_base}
 
-## Título
+## 4. Execute nesta ordem
 
-Título do jeito que a pessoa procura no Google: o problema dela, não poesia.
-Base segura, para ajustar depois da pesquisa (nunca o nome interno do tema):
+### 4.1 Duplicidade
 
-> {titulo_base}
+Pesquise https://saber.imb.br/blog/ pelo bairro, pelo tema e pelas
+palavras do título-base (inclusive `site:saber.imb.br/blog`).{lista_local}
+- Mesmo assunto e mesma intenção de busca: revise o texto que existe,
+  no mesmo endereço. Não crie outro.
+- Assunto vizinho: anote o endereço e diferencie a dúvida; não repita
+  título, abertura nem conclusão.
+- Sem acesso ao blog: `BLOQUEADO`. Não presuma que o texto não existe.
+Lista pública de imóveis, para o recorte da seção 6:
+https://saber.imb.br/blog/tabela-conferida/
 
-Se a pesquisa mostrar dúvida mais exata, use a dúvida exata, com Indaiatuba ou o bairro no título.
+### 4.2 Compatibilidade tema × lugar
 
-{_regra_de_datas(data)}
-{_padrao_blog(t, b, titulo_base, data)}
-## Regras da casa (linha editorial atual, revisada em 19/12/2026)
+Pesquise o lugar antes de escrever. O gate passa apenas se os três
+forem verdade: (a) há fato específico do lugar, com fonte, ligado ao
+problema; (b) o artigo responde à dúvida sem atribuir ao lugar
+característica não provada; (c) trocar o nome do bairro quebraria o
+texto — texto genérico com nome colado não passa.
+Falhou qualquer um: `BLOQUEADO`, dizendo o que a pesquisa mostrou.
 
-- Linguagem simples ao máximo: frase curta, palavra do dia a dia, uma ideia por frase. Teste: pessoa simples, comprando a primeira casa, cansada do trabalho, lendo no celular, entende de primeira? Se precisa reler, reescreva.
-- Fato só com fonte conferida no dia de escrever, dita do jeito que a pessoa entende. Sem fonte, corte. Número sem fonte, corte. Afirmação de saúde, segurança ou distância sem fonte, corte. Quando não sabe, escreva que não sabe.
-- Datas seguem a seção "Datas" acima, sem exceção: real no frontmatter, no corpo só quando é fato que muda a decisão, sem carimbo de escritório em toda frase.
-- Imóvel atual NUNCA no corpo do texto: nada de código, preço de casa específica ou "temos uma casa". Imóvel vai só no bloco automático de baixo, declarado no frontmatter `imoveis:` (titulo, explicacao, bairros, secoes, tipos, precoMin, precoMax, limite), honesto e com o nome do bairro igual ao da lista viva. Se o bloco ficar vazio, diga isso no relatório; não invente distância, bairro vizinho nem imóvel.
-- Comece com a cena que dói, corrija uma ideia errada sem dar lição, mostre os dois lados, diga para quem NÃO serve (sem exceção), termine com o que conferir, com hora marcada e passo que a pessoa consegue fazer.
-- Sem frase de escritório e sem palavra da lista proibida da linha editorial (carteira, liquidez, tipologia, metragem, checklist, tabela conferida, preço anunciado não é preço de venda e as outras). Palavra técnica só se a pessoa encontra na vida real, com a explicação colada na mesma frase.
-- Sem "grátis", sem promessa de valorização, de venda fácil, de prazo ou de frequência de e-mail, sem pressão, sem taxa, parcela ou conta de financiamento no texto.
-- Um convite só de WhatsApp: o da lista viva. Não empilhe convite e não cole formulário nem script de captura no texto; cartão intermediário, lista viva e captura final são as peças automáticas do esqueleto acima.
-- Foto feita por inteligência artificial nunca passa por rua, bairro ou casa real. Se for ilustração, diga que é ilustração.
-- Prédio ou loteamento em obra: deixe claro que ainda não dá para morar, com mês e ano quando a empresa deu a data; sem data, diga que a empresa ainda não deu.
-- IPTU em bairro popular: em Indaiatuba, vários imóveis do Minha Casa Minha Vida não pagam IPTU. Não afirme que bairro ou casa paga sem conferir a isenção daquele caso; sem conferência, não fale de IPTU naquele texto.
-- 2.500 caracteres é condição do cartão do meio, não cota de encheção: assunto que não sustenta não ganha parágrafo inventado para bater tamanho.
-- São Paulo não é vilã, aluguel não é fracasso, bairro popular merece o mesmo carinho, fé não aparece no texto.
-- Categoria, uma destas: Bairros de Indaiatuba. Dinheiro e contas. Comprar a primeira casa. Lotes e construção. Prédios e lançamentos. Dúvidas de quem compra.
-- Assinatura só Imobiliária Saber (CRECI/SP 37538-J), sem nome de pessoa. Sempre "Imobiliária Saber", nunca o nome curto.
-- {aviso_titulos}
+### 4.3 Fontes, antes da primeira frase
 
-## Antes de publicar, conferir
+Liste as afirmações de que o artigo precisa e ache a fonte de cada uma.
+Prefira fonte primária: Prefeitura, órgão público, cartório, documento
+ou página oficial da empresa. Notícia e site de terceiro só quando não
+houver primária; anúncio de concorrente não prova preço, obra, distância
+nem característica do bairro. Memória do modelo não é fonte de fato local
+ou atual. Registre nome, URL e data da fonte para a tabela da saída.
 
-1. Li como a pessoa da primeira casa, no celular. Entendi de primeira?
-2. Todo fato e todo número têm fonte conferida?
-3. O lugar sorteado combina de verdade, ou eu forcei?
-4. Disse para quem não serve? Tem o que conferir, que a pessoa consegue fazer?
-5. Imóvel só na lista viva, nenhum no corpo? Recorte conferido na lista, sem encher?
-6. Vi na página gerada, nesta ordem: cartão perto da metade, lista viva (ou a verdade, sem imóvel), captura final com as cinco opções EXATAS da pauta, nenhuma inventada nem faixa de preço nova? Sem formulário repetido e sem `semCaptacao`?
-7. Datas reais? Novo com publishDate do dia da publicação; revisão com a original intacta e updateDate do dia da revisão? Nenhuma data futura, aleatória ou fato velho com data de hoje?
-8. Eu falaria assim, sentado na frente dela?
+Faltou fonte, decida assim, sem exceção:
+- Afirmação acessória: corte e siga.
+- Afirmação central: reformule como pergunta ou item de "o que conferir",
+  sem afirmar. Se o título ou a utilidade do artigo depender dela,
+  `BLOQUEADO`.
+- Número sem fonte ou sem data: corte o número.
+- Fontes divergem: use a primária mais recente e registre a divergência
+  na conferência. Divergência que muda a decisão e não se resolve: não
+  publique o dado; se ele for central, `BLOQUEADO`.
+- Sem acesso a pesquisa: `BLOQUEADO`. Nunca complete com conhecimento
+  geral vestido de fato de Indaiatuba.
 
-Se uma resposta for não, não publica ainda.
+### 4.4 Título e ângulo
+
+Escreva o título com as palavras que a pessoa procura no Google:
+problema + Indaiatuba ou bairro. Parta do título-base e troque-o se a
+pesquisa mostrar dúvida mais exata. O título promete só o que o artigo
+entrega com fonte. Nome interno do tema nunca vira título ou frase.
+
+### 4.5 Texto
+
+Use formato e tom dentro desta estrutura; em conflito, a estrutura vence:
+
+1. Abertura com a cena que dói. Cena reconhecível pode; pessoa, caso,
+   fala ou visita inventada como se fosse real, nunca.
+2. Uma ideia errada comum, corrigida sem dar lição e sem a frase
+   "a crença comum de que".
+3. Fatos do lugar e do assunto, com nome real de rua, avenida, parque
+   ou serviço apenas quando a fonte sustentar.
+4. Os dois lados: o que a pessoa ganha e o que perde em cada escolha.
+5. `## Para quem não serve` — sempre, com casos concretos e respeito.
+6. `## O que conferir, com hora marcada` — 3 a 6 passos observáveis,
+   com dia e hora quando isso mudar o resultado.
+7. No máximo uma frase que fica, e só se vier natural.
+8. Assinatura da seção 6. Nenhum convite escrito por você.
+
+### 4.6 Montagem e revisão
+
+Monte o arquivo da seção 6. Depois releia o artigo inteiro, corrija e
+só então pontue os gates da seção 7. Não pontue gate por intenção:
+confira o texto entregue.
+
+## 5. Regras duras
+
+### 5.1 Língua
+
+- "Você" e "a gente". Frase curta, uma ideia por frase, um assunto por
+  parágrafo, palavra do dia a dia.
+- Teste de cada frase: pessoa simples, primeira casa, cansada, no
+  celular, entende de primeira e sem procurar palavra? Não: reescreva.
+- Palavra técnica só se a pessoa a encontra na vida real, com a
+  explicação na mesma frase. Inglês só nome próprio e palavra já usada,
+  como WhatsApp. Sigla só a do papel, explicada.
+- Não use no artigo: carteira, estoque, portfólio, ficha do imóvel,
+  recorte, amostra, data de conferência, tabela conferida, unidade
+  (para imóvel), liquidez, ativo ou patrimônio (para casa), custo de
+  carregamento, trade-off, checklist, due diligence, protocolo, vetor,
+  fricção, malha urbana, bolsão, adensamento, mobilidade,
+  infraestrutura sozinha, tipologia, metragem, SPE, CAPEX, ROI,
+  retrofit, flipping, downsizing, smart living, oportunidade única,
+  corre que acaba, grátis, condições comerciais, fluxo de pagamento,
+  mediante, outrossim, todavia, haja vista, o leitor, o consumidor,
+  preço anunciado não é preço de venda. Diga a coisa pelo nome comum.
+- Aviso é cuidado, não defesa do escritório. Frase que só protege a
+  Imobiliária Saber sai ou vira ajuda para decidir.
+- Sem ironia, medo como ferramenta, São Paulo vilã, aluguel como
+  fracasso, piada com bairro ou dinheiro, e sem fé. Bairro popular
+  recebe o mesmo cuidado que condomínio fechado.
+
+### 5.2 Conteúdo
+
+- Número só se ajudar a decidir, na unidade que a pessoa sente: reais
+  por mês, minutos, metros. Nomeie a fonte em palavras simples no texto
+  quando houver número, regra ou data; nunca marca de máquina como
+  `[cite: ...]`. Tabela só com dados reais e comparáveis, nunca adjetivo.
+- Obra: diga que ainda não dá para morar, com mês e ano da empresa em
+  destaque. Sem data da empresa, diga exatamente isso. Não chute prazo.
+- IPTU: em Indaiatuba, vários imóveis do
+  Minha Casa Minha Vida não pagam IPTU. Não afirme que bairro ou casa paga sem conferir a isenção
+  daquele caso; sem conferência, não fale de IPTU naquele texto.
+- Nunca prometa valorização, venda fácil, aluguel pagando parcela, risco
+  zero, prazo, frequência de e-mail ou casa não confirmada à venda.
+  Sem pressão e sem escassez inventada.
+- Sem taxa, parcela ou conta de financiamento: depende do banco, do dia
+  e do caso. Diga isso simples, se o assunto exigir.
+- Não acrescente imagem salvo se a tarefa externa pedir. Se pedir,
+  inteligência artificial nunca passa por lugar real e desenho não é foto.
+- Categoria: exatamente uma de Bairros de Indaiatuba, Dinheiro e contas,
+  Comprar a primeira casa, Lotes e construção, Prédios e lançamentos,
+  Dúvidas de quem compra.
+- Sempre "Imobiliária Saber", nunca o nome curto. Assinatura só
+  Imobiliária Saber (CRECI/SP 37538-J), sem nome de pessoa.
+
+### 5.3 Imóvel e conversão
+
+- Imóvel atual NUNCA no corpo: nenhum código, preço de casa específica,
+  quantidade da lista ou "temos uma casa". Imóvel entra só pela lista
+  viva automática.
+- Um convite de WhatsApp no total: o da lista viva. Sem lista viva,
+  nenhum convite substituto.
+- Não cole HTML de captação, formulário, script, botão ou as opções de
+  e-mail no artigo. Não use `semCaptacao`.
+
+### 5.4 Datas
+
+- Novo: `publishDate` = dia real da publicação em America/Sao_Paulo;
+  sem `updateDate`. Se ainda não souber o dia de publicar, mantenha
+  {data} e diga na conferência que a data deve ser trocada ao publicar.
+- Revisão: `publishDate` ORIGINAL intacta; `updateDate` = dia real da
+  revisão, só com revisão de verdade e fato reconferido. Vírgula não
+  atualiza texto. Nunca finja que texto velho nasceu hoje.
+- Nunca data aleatória, retroativa inventada ou futura sem agendamento
+  real. Não escreva data de publicação à mão no corpo; o blog mostra.
+- No corpo, data só como fato que muda a decisão, com mês e ano da fonte
+  (forma: "valor de {mes_ano}"). Fonte velha não ganha data de hoje.
+- Evite hoje, atualmente, recentemente, este ano, em breve e bairro novo
+  sem mês e ano reais. Ano no título só se o assunto for daquele ano e
+  o texto for ser atualizado.
+- Pauta velha não autoriza fato velho: a conferência é do dia de escrever.
+
+{_arquivo_final(t, b, titulo_base, data)}
+## 7. Gates finais — binários
+
+1. Duplicidade conferida; novo de verdade ou revisão no mesmo endereço.
+2. Tema × lugar passou nos três critérios do passo 4.2.
+3. Toda afirmação factual e todo número estão na tabela de fontes;
+   zero fato sem fonte, caso inventado ou dado da nota interna.
+4. Zero palavra proibida, placeholder, comentário de instrução, marca
+   de citação ou frase que exija releitura.
+5. Estrutura 4.5 completa, incluindo para quem não serve e passos
+   observáveis; título entrega o que promete.
+6. Zero imóvel e zero convite no corpo; `imoveis:` honesto e conferido,
+   ou removido com motivo; nenhum formulário, script ou `semCaptacao`.
+7. Frontmatter e datas conforme 5.4 e seção 6; pelo menos 2.500
+   caracteres visíveis sem encheção; seção ou quebra entre 28% e 72%.
+8. Página gerada vista: cartão perto da metade, depois lista viva
+   correta ou ausência honesta, depois captura com as cinco opções
+   exatas; nenhum formulário repetido.
+
+Gate 1 a 7 em `FALHA`: corrija e reconfira. Não deu para corrigir:
+`BLOQUEADO`. Gate 8 sem acesso à página gerada: `NÃO VERIFICADO` e
+status no máximo `PRONTO_PARA_REVISÃO`.
 """
     return md, c
-
 
 def registrar(combinacao, seed, data, caminho=HISTORICO):
     caminho = Path(caminho)

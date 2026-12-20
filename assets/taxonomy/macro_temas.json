@@ -1017,7 +1017,8 @@
       "PER_N03"
     ],
     "titulo_busca": "Lote em condomínio ou bairro aberto em Indaiatuba: o que conferir",
-    "origem": "adição 2026-12-20: dúvida real de quem compra (dinheiro, lote, papéis, lançamento)"
+    "origem": "adição 2026-12-20: dúvida real de quem compra (dinheiro, lote, papéis, lançamento)",
+    "bairro_tipo": "condominio_fechado"
   },
   {
     "id": "TEMA_68",
@@ -1251,7 +1252,8 @@
       "PER_N01"
     ],
     "titulo_busca": "Casa em condomínio em Indaiatuba vale a taxa? O que conferir",
-    "origem": "adição 2026-12-20: dúvida real de quem compra (dinheiro, lote, papéis, lançamento)"
+    "origem": "adição 2026-12-20: dúvida real de quem compra (dinheiro, lote, papéis, lançamento)",
+    "bairro_tipo": "condominio_fechado"
   },
   {
     "id": "TEMA_80",

@@ -84,3 +84,26 @@ def test_datas_reais_sem_regra_velha():
     try:
         gerar_md(1, "03/02/2027", []); assert False
     except ValueError: pass
+
+def test_opcoes_captacao_exatas_e_condominio_fechado():
+    from src.gerador import OPCOES_CAPTACAO, _bairros_de
+    assert OPCOES_CAPTACAO == ("Casa até R$ 400 mil", "Apartamento",
+        "Casa em condomínio", "Lote em condomínio", "Lançamento, ainda em obra")
+    for seed in range(40):
+        md = gerar_md(seed, "2026-12-20", [])[0]
+        for i, o in enumerate(OPCOES_CAPTACAO, 1):
+            assert f"{i}. {o}" in md
+        assert "800" not in md and "NÃO crie" in md and "letra por letra" in md
+    d = carregar()
+    for t in d["temas"]:
+        if t["id"] in ("TEMA_67", "TEMA_79"):
+            bs = _bairros_de(t, d)
+            assert bs and all(b["zona"].startswith("Condomínio Residencial Fechado") for b in bs)
+            assert not any("Aberto" in b["zona"] for b in bs)
+    # apartamento pode ficar em bairro aberto: nao entra na trava
+    t68 = next(t for t in d["temas"] if t["id"] == "TEMA_68")
+    assert any("Aberto" in b["zona"] for b in _bairros_de(t68, d))
+    for s in range(2000):  # sorteio real nunca fura
+        c = sortear(s, [])
+        if c["tema"]["id"] in ("TEMA_67", "TEMA_79"):
+            assert "Fechado" in c["bairro"]["zona"]

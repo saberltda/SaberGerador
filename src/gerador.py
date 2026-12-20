@@ -20,6 +20,11 @@ Trava de sentido (simples, sem aprendizado de máquina):
 4. Dor fechada tem `temas_permitidos` (ex.: aeroporto só no tema
    Viracopos).
 5. Bairro industrial/empresarial tem "moradia": false e não sorteia.
+6. Tema de casa/lote em condomínio tem "bairro_tipo":
+   "condominio_fechado" e só sorteia lugar cuja zona é condomínio
+   residencial fechado. Bairro aberto nunca entra nesses temas
+   (Diego, 2026-12-20). Taxa de condomínio de APARTAMENTO não é
+   esse caso: prédio pode ficar em bairro aberto.
 Se nada sobrar, levanta erro honesto. Nunca completa com item solto.
 
 Limite honesto: o bairro sorteado é lugar para CONFERIR, não prova de
@@ -36,6 +41,17 @@ TAX = BASE / "assets" / "taxonomy"
 HISTORICO = BASE / "historico.json"
 TITULOS = BASE / "titulos-publicados.txt"  # opcional, um título por linha
 TEMAS_RECENTES = 12  # evita repetir tema dos últimos 12 registros, se der
+
+# As CINCO opções reais do formulário do blog/Kit (2026-12-20), fonte
+# única. Não existe opção por faixa de preço além da primeira, e
+# nenhuma IA pode inventar, resumir, trocar ou acrescentar opção.
+OPCOES_CAPTACAO = (
+    "Casa até R$ 400 mil",
+    "Apartamento",
+    "Casa em condomínio",
+    "Lote em condomínio",
+    "Lançamento, ainda em obra",
+)
 
 
 def _ler(caminho):
@@ -88,7 +104,13 @@ def _dores_de(tema, dados):
 
 def _bairros_de(tema, dados):
     trecho = tema.get("bairros_contem")
-    return [b for b in dados["bairros"] if not trecho or trecho in b["nome"]]
+    bairros = [b for b in dados["bairros"] if not trecho or trecho in b["nome"]]
+    if tema.get("bairro_tipo") == "condominio_fechado":
+        # Só condomínio residencial fechado (não bairro aberto, não
+        # chácara, não centro). A zona vem escrita à mão em bairros.json.
+        bairros = [b for b in bairros
+                   if b.get("zona", "").startswith("Condomínio Residencial Fechado")]
+    return bairros
 
 
 def contagem_honesta(dados=None):
@@ -195,6 +217,7 @@ def _padrao_blog(t, b, titulo_base, data):
         secoes, categoria = [], "Bairros de Indaiatuba"
     q = lambda s: json.dumps(s, ensure_ascii=False)
     linha_secoes = f"\n  secoes: {json.dumps(secoes)}" if secoes else ""
+    opcoes = "\n".join(f"   {n}. {o}" for n, o in enumerate(OPCOES_CAPTACAO, 1))
     return f'''## Arquivo final obrigatório — cartão do meio, lista viva e captura do fim
 
 A postagem nasce deste esqueleto. Não entregue só texto corrido.
@@ -222,11 +245,16 @@ A postagem nasce deste esqueleto. Não entregue só texto corrido.
    WhatsApp, o deste bloco. Nenhum imóvel, código, preço ou quantidade
    escrito à mão no corpo.
 3. **Captura de e-mail no final:** é automática (`CaptacaoEmail`,
-   depois da lista viva), com as cinco opções de hoje em "O que você
-   procura?": Casa até R$ 400 mil · Apartamento · Casa em condomínio ·
-   Lote em condomínio · Lançamento, ainda em obra. Botão "Quero ver os
-   meus imóveis". Nunca cole formulário, script de captura ou as três
-   opções velhas no MD: formulário repetido quebra o cadastro.
+   depois da lista viva). Em "O que você procura?" existem EXATAMENTE
+   estas cinco opções, com estas palavras, e nenhuma outra:
+{opcoes}
+   Botão "Quero ver os meus imóveis". NÃO invente opção, NÃO crie
+   faixa de preço, NÃO resuma, NÃO troque palavra e NÃO acrescente
+   sexta opção — a única opção com preço é a primeira. As opções nem
+   precisam ser escritas no corpo do artigo: quem mostra é o blog.
+   Se algum texto, resumo ou relatório precisar citá-las, copie as
+   cinco acima letra por letra. Nunca cole formulário, script de
+   captura ou opção velha no MD: formulário repetido quebra o cadastro.
 
 **Conferência do recorte, antes de publicar:** o bairro sorteado já vem
 preenchido abaixo, mas o nome precisa ser igual ao nome na lista viva.
@@ -368,7 +396,7 @@ Se a pesquisa mostrar dúvida mais exata, use a dúvida exata, com Indaiatuba ou
 3. O lugar sorteado combina de verdade, ou eu forcei?
 4. Disse para quem não serve? Tem o que conferir, que a pessoa consegue fazer?
 5. Imóvel só na lista viva, nenhum no corpo? Recorte conferido na lista, sem encher?
-6. Vi na página gerada, nesta ordem: cartão perto da metade, lista viva (ou a verdade, sem imóvel), captura final com as cinco opções? Sem formulário repetido e sem `semCaptacao`?
+6. Vi na página gerada, nesta ordem: cartão perto da metade, lista viva (ou a verdade, sem imóvel), captura final com as cinco opções EXATAS da pauta, nenhuma inventada nem faixa de preço nova? Sem formulário repetido e sem `semCaptacao`?
 7. Datas reais? Novo com publishDate do dia da publicação; revisão com a original intacta e updateDate do dia da revisão? Nenhuma data futura, aleatória ou fato velho com data de hoje?
 8. Eu falaria assim, sentado na frente dela?
 

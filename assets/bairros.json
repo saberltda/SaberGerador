@@ -334,8 +334,9 @@
   },
   {
     "nome": "Jardim Park Meraki",
-    "zona": "Condomínio Residencial Fechado",
-    "moradia": true
+    "zona": "Bairro Residencial Aberto",
+    "moradia": true,
+    "nota": "corrigido em 2026-12-20 pelo arquivo de bairros: Decreto 13.620/2019 diz loteamento aberto (Imprensa Oficial 10/04/2019). Antes estava condomínio fechado sem documento."
   },
   {
     "nome": "Jardim Park Real",
@@ -449,8 +450,9 @@
   },
   {
     "nome": "Jardim Residencial Dona Maria Cândida",
-    "zona": "Bairro Residencial Aberto",
-    "moradia": true
+    "zona": "Condomínio Residencial Fechado",
+    "moradia": true,
+    "nota": "corrigido em 2026-12-20 pelo arquivo de bairros: Decreto 14.337, de 26/08/2021, loteamento residencial fechado (lotes mistos fora do perímetro). Antes estava bairro aberto sem documento."
   },
   {
     "nome": "Jardim Residencial Dona Maria José",

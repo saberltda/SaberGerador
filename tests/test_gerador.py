@@ -256,3 +256,22 @@ def test_lista_diaria_tema_secoes_sem_apagar_com_zero():
         assert md.count("manhã seguinte") == 1
         assert md.count("Zero hoje não bloqueia") == 1
         assert md.count("Jardim Monte Verde") == 1
+
+def test_arquivo_bairros_e_mapa_oficial():
+    # Diego, 2026-12-20: arquivo de bairros com documento e, em todo
+    # bairro, o link oficial da Prefeitura com o mapa.
+    from src.gerador import MAPAS_PREFEITURA, ficha_do_bairro
+    assert MAPAS_PREFEITURA == "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    f = ficha_do_bairro("Loteamento Residencial Monte Verde")
+    assert f and f["nome_oficial_prefeitura"] and "Aberto" in f["tipo"]
+    assert ficha_do_bairro("Bairro Que Nao Existe") is None
+    for seed in range(40):
+        md, c = gerar_md(seed, "2026-12-20", [])
+        assert "### 3.1 Arquivo do bairro e mapa oficial" in md
+        assert md.count(MAPAS_PREFEITURA) >= 1
+        assert "Cartório de Registro de Imóveis" in md
+        assert "nunca meça distância" in md
+        ficha = ficha_do_bairro(c["bairro"]["nome"])
+        if not (ficha and ficha.get("nome_oficial_prefeitura")):
+            # sem nome na lista, nunca afirmar que o mapa dele esta la
+            assert "O mapa oficial do loteamento está" not in md

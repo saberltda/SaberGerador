@@ -40,6 +40,7 @@ mostrar que não combina.
 """
 import json
 import random
+import unicodedata
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -408,6 +409,90 @@ entregar. Página de privacidade não sai deste gerador.
 '''
 
 
+MAPAS_PREFEITURA = "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+
+
+def _normalizar(s):
+    return "".join(c for c in unicodedata.normalize("NFKD", s or "")
+                   if not unicodedata.combining(c)).lower().strip()
+
+
+def ficha_do_bairro(nome):
+    """Registro do arquivo de bairros (Diego, 2026-12-20), ou None.
+
+    Só fato com fonte entra no arquivo; campo vazio é `nao_confirmado`.
+    Casamento por nome, apelido registrado ou nome oficial — sem acento
+    e sem caixa, nunca por parecido."""
+    caminho = BASE / "assets" / "bairros-arquivo.json"
+    if not caminho.exists():
+        return None
+    alvo = _normalizar(nome)
+    for b in _ler(caminho)["bairros"]:
+        nomes = [b["bairro"], b.get("nome_oficial_prefeitura")] + b.get("apelidos", [])
+        if alvo in {_normalizar(n) for n in nomes if n}:
+            return b
+    return None
+
+
+def _secao_bairro(b):
+    """Ficha + mapa oficial, em um lugar só da pauta.
+
+    Diego, 2026-12-20: em todo bairro, o link oficial da Prefeitura com
+    o mapa. Bairro fora daquela lista recebe o link sem a afirmação de
+    que o mapa dele está lá — link certo, frase honesta."""
+    f = ficha_do_bairro(b["nome"])
+    linhas = ["### 3.1 Arquivo do bairro e mapa oficial", ""]
+    if f is None:
+        linhas.append(f"O arquivo de bairros ainda não tem {b['nome']}. "
+                      "Nenhum fato dele está confirmado aqui: pesquise tudo "
+                      "no passo 4.3 e não use a nota interna como fonte.")
+        oficial = None
+    else:
+        oficial = f.get("nome_oficial_prefeitura")
+        linhas.append("Fatos já conferidos, com fonte. Pode usar citando a "
+                      "fonte; reconfira se a data importar. O que está em "
+                      "não confirmado NÃO se afirma: ou você acha documento "
+                      "no passo 4.3, ou vira item de conferir, ou sai.")
+        if oficial:
+            linhas.append(f"- Nome na lista de loteamentos da Prefeitura: {oficial}")
+        if f.get("tipo"):
+            linhas.append(f"- Tipo: {f['tipo']} (fonte: {f.get('tipo_fonte')})")
+        if f.get("decreto_aprovacao") or f.get("ano"):
+            linhas.append(f"- Aprovação do loteamento: {f.get('decreto_aprovacao')} "
+                          f"· ano {f.get('ano')}")
+        for rotulo, chave in (("CEPs", "ceps"), ("Escola pública no bairro", "escolas_no_bairro"),
+                              ("Saúde pública no bairro", "saude_no_bairro"),
+                              ("Fato oficial", "fatos_oficiais")):
+            for item in f.get(chave) or []:
+                linhas.append(f"- {rotulo}: {json.dumps(item, ensure_ascii=False)}")
+        for fonte in f.get("fontes") or []:
+            linhas.append(f"- Fonte do arquivo: {fonte.get('nome')} — {fonte.get('url')}")
+        if f.get("duvida_nome"):
+            linhas.append(f"- Dúvida de nome, não resolva no chute: {f['duvida_nome']}")
+        if f.get("nao_confirmado"):
+            linhas.append("- Não confirmado: " + ", ".join(f["nao_confirmado"]))
+        if f.get("conferido_em"):
+            linhas.append(f"- Arquivo conferido em {f['conferido_em']}.")
+    if oficial:
+        frase = (f'"O mapa oficial do loteamento está na [página de mapas da '
+                 f'Prefeitura de Indaiatuba]({MAPAS_PREFEITURA}), com o nome '
+                 f'{oficial}."')
+    else:
+        frase = (f'"Os mapas oficiais dos loteamentos ficam na [página de mapas '
+                 f'da Prefeitura de Indaiatuba]({MAPAS_PREFEITURA})." Sem afirmar '
+                 "que o mapa deste bairro está lá: ele não foi achado naquela "
+                 "lista quando o arquivo foi conferido.")
+    linhas += ["",
+               "Mapa no artigo, obrigatório e uma vez só, em frase simples no "
+               "corpo (não é convite, não conta como imóvel): " + frase +
+               " Acrescente, com palavras do dia a dia, o aviso da própria "
+               "Prefeitura: o mapa é para consultar, e o papel que vale é o "
+               "do Cartório de Registro de Imóveis. Nunca copie o mapa como "
+               "imagem, nunca meça distância nele e nunca tire dele escola, "
+               "posto de saúde ou CEP sem outra fonte."]
+    return "\n".join(linhas) + "\n"
+
+
 def gerar_md(seed, data, historico=None, escolhas=None):
     """A pauta/comando completo. É a única saída do sistema.
 
@@ -500,6 +585,7 @@ nunca os trate como fonte.
 - **Tom:** {tom["nome"]}. {tom["diretriz_estilo"]}
 - **Título-base:** {titulo_base}
 
+{_secao_bairro(b)}
 ## 4. Execute nesta ordem
 
 ### 4.1 Duplicidade
@@ -564,7 +650,8 @@ Use formato e tom dentro desta estrutura; em conflito, a estrutura vence:
 4. Os dois lados: o que a pessoa ganha e o que perde em cada escolha.
 5. `## Para quem não serve` — sempre, com casos concretos e respeito.
 6. `## O que conferir, com hora marcada` — 3 a 6 passos observáveis,
-   com dia e hora quando isso mudar o resultado.
+   com dia e hora quando isso mudar o resultado. O link do mapa oficial
+   da seção 3.1 entra aqui ou nos fatos do lugar, uma vez só.
 7. No máximo uma frase que fica, e só se vier natural.
 8. Assinatura da seção 6. Nenhum convite escrito por você.
 
@@ -662,7 +749,9 @@ confira o texto entregue.
 4. Zero palavra proibida, placeholder, comentário de instrução, marca
    de citação ou frase que exija releitura.
 5. Estrutura 4.5 completa, incluindo para quem não serve e passos
-   observáveis; título entrega o que promete.
+   observáveis; título entrega o que promete; link do mapa oficial da
+   Prefeitura presente uma vez, na frase honesta da seção 3.1, com o
+   aviso do cartório; zero fato do bairro fora do arquivo e das fontes.
 6. Zero imóvel e zero convite no corpo; `imoveis:` conforme a seção 6
    (zero hoje passa; removido só com `L=não e T=não`); nenhum formulário,
    script ou `semCaptacao`.

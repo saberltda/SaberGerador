@@ -1,0 +1,3293 @@
+{
+  "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+  "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+  "lista_prefeitura_conferida_em": "2026-12-20",
+  "bairros": [
+    {
+      "bairro": "Parque Barnabé",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Barnabé",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": "Decreto nº 14.034, de 04 de agosto de 2020 - aprova o plano de arruamento e loteamento denominado Parque Barnabé, de interesse social",
+      "ano": 2020,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "A Prefeitura associa, na página de Habitação, a venda de lotes urbanizados do Parque Barnabé ao nome SMART CITY e lista o Edital de Chamamento nº 01/20 e o Decreto nº 14.034/2020. Isto não torna Smart City o nome oficial do loteamento, que no decreto é Parque Barnabé.",
+          "fonte": "Prefeitura de Indaiatuba - Habitação, Edital de Chamamento Público - https://vpn.indaiatuba.sp.gov.br/habitacao/chamamento-publico/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Obra iniciada de creche e Escola Municipal de Educação Infantil na Rua Danisio Ducca, 120, no Parque Barnabé; investimento de R$ 6.487.959,52 e previsão de conclusão em junho de 2028. É obra, não escola em funcionamento confirmada.",
+          "fonte": "Prefeitura de Indaiatuba - Prefeitura inicia construção de creche e escola municipal de ensino infantil no Parque Barnabé - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35791/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Portaria SEF nº 03, de 25/09/2020, definiu valor venal e zona 3 para lotes do Parque Barnabé para IPTU.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 02/10/2020, nº 1813 - https://indaiatuba.sp.gov.br/download/52730/",
+          "data_fonte": "2020-10-02"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura - Habitação, Chamamento Público",
+          "url": "https://vpn.indaiatuba.sp.gov.br/habitacao/chamamento-publico/"
+        },
+        {
+          "nome": "Prefeitura - obra de creche/escola no Parque Barnabé",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35791/"
+        },
+        {
+          "nome": "Imprensa Oficial 02/10/2020 nº 1813",
+          "url": "https://indaiatuba.sp.gov.br/download/52730/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo bairro aberto/condomínio fechado: o decreto citado diz loteamento de interesse social, mas a fonte consultada não usa a classificação aberto/fechado",
+        "Rua Sivanei Antonio Pigatto, CEP 13349-345: não confirmado nos Correios nesta pesquisa",
+        "nome comercial completo Smart City Indaiá em fonte oficial: a Prefeitura consultada escreve apenas SMART CITY",
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 8,
+      "codigos_ativos": [
+        25,
+        35,
+        124,
+        125,
+        126,
+        138,
+        154,
+        212
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Park Gran Reserve",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Park Gran Reserve",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "condomínio residencial fechado",
+      "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Park Gran Reserve' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Em 13/01/2012 a Imprensa Oficial pôs em consulta o EIV/RIV do Processo 4.350/2011, Loteamento Park Gran Reserve, então descrito como loteamento residencial com 726 lotes e área total de 505.763,07 m². São números do estudo de 2012, não prova da configuração final aprovada.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 13/01/2012 - https://www.indaiatuba.sp.gov.br/download/24245/",
+          "data_fonte": "2012-01-13"
+        },
+        {
+          "fato": "Lei Complementar nº 81/2021 (16/12/2021) revisou o valor venal dos lotes do Loteamento Park Gran Reserve para IPTU e o enquadrou na zona 2.",
+          "fonte": "Imprensa Oficial, 20/12/2021, nº 2212 - https://www.indaiatuba.sp.gov.br/download/55632/",
+          "data_fonte": "2021-12-20"
+        },
+        {
+          "fato": "Alterações de coleta domiciliar e inclusão de condomínios fechados, entre eles o Park Gran Reserve, com vigência a partir de 15/07/2026.",
+          "fonte": "Prefeitura/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+          "data_fonte": "2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura/SEMURB - Coleta Domiciliar Urbana",
+          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        },
+        {
+          "nome": "Imprensa Oficial 13/01/2012",
+          "url": "https://www.indaiatuba.sp.gov.br/download/24245/"
+        },
+        {
+          "nome": "Imprensa Oficial 20/12/2021 nº 2212",
+          "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
+        }
+      ],
+      "nao_confirmado": [
+        "decreto e ano de aprovação do loteamento: não localizado em fonte oficial nesta pesquisa",
+        "número final de lotes e área final: não confirmado (os 726 lotes são do EIV de 2012)",
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 6,
+      "codigos_ativos": [
+        40,
+        53,
+        150,
+        152,
+        157,
+        167
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Bom Sucesso",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Bom Sucesso",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Consta como JD BOM SUCESSO na Lista de Loteamentos da Prefeitura e como Jardim Bom Sucesso na página de mapas.",
+          "fonte": "Prefeitura - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Lei nº 7.936, de 08/03/2023, denominou Cicero Natalício de Alencar a então Rua 10 do Loteamento Jardim Bom Sucesso.",
+          "fonte": "Imprensa Oficial, 10/03/2023, nº 2583 - https://indaiatuba.sp.gov.br/download/59006/",
+          "data_fonte": "2023-03-10"
+        },
+        {
+          "fato": "Coleta domiciliar do Jd. Bom Sucesso: a partir de 15/07/2026, segunda/quarta/sexta no período diurno, segundo a SEMURB.",
+          "fonte": "Prefeitura/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+          "data_fonte": "2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 10/03/2023 nº 2583",
+          "url": "https://indaiatuba.sp.gov.br/download/59006/"
+        },
+        {
+          "nome": "Prefeitura/SEMURB - Coleta Domiciliar Urbana",
+          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo bairro aberto/condomínio fechado: nenhum documento oficial consultado prova a classificação",
+        "decreto e ano de aprovação: não localizado em fonte oficial nesta pesquisa",
+        "hospital, escola ou parque dentro do Jardim Bom Sucesso: não confirmado em fonte oficial; não confundir com loteamentos vizinhos",
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 5,
+      "codigos_ativos": [
+        19,
+        132,
+        139,
+        186,
+        187
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim das Araras",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim das Araras",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": "Decreto nº 14.793, de 16 de fevereiro de 2023 - aprova o plano de arruamento e loteamento denominado Jardim das Araras",
+      "ano": 2023,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Loteamento de interesse social na Gleba A-3-Remembrada, área de 343.946,00 m² (o art. 1º traz 343.946,020 m²), matrícula nº 128.029 do Cartório de Registro de Imóveis de Indaiatuba, 797 lotes (510 residenciais e 287 de uso misto), Processo Administrativo nº 3.406/2015, GRAPROHAB Certificado nº 046/2022, de 01/02/2022.",
+          "fonte": "Imprensa Oficial, 23/02/2023, nº 2568, Decreto nº 14.793/2023 - https://www.indaiatuba.sp.gov.br/download/58916/",
+          "data_fonte": "2023-02-23"
+        },
+        {
+          "fato": "Áreas públicas no decreto: sistema viário 93.348,13 m² (27,14%) e áreas institucionais 20.645,01 m² (6,00%), além de espaços livres de uso público.",
+          "fonte": "Imprensa Oficial, 23/02/2023, nº 2568 - https://www.indaiatuba.sp.gov.br/download/58916/",
+          "data_fonte": "2023-02-23"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 23/02/2023 nº 2568 - Decreto 14.793/2023",
+          "url": "https://www.indaiatuba.sp.gov.br/download/58916/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo bairro aberto/condomínio fechado: o trecho oficial consultado diz loteamento de interesse social, sem a classificação aberto/fechado",
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 5,
+      "codigos_ativos": [
+        26,
+        27,
+        105,
+        142,
+        160
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Park Meraki",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Park Meraki",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "loteamento aberto",
+      "tipo_fonte": "Decreto nº 13.620, de 01/04/2019, considerandos: 'plano de arruamento e loteamento aberto denominado Jardim Park Meraki' - Imprensa Oficial 10/04/2019 nº 1343, https://indaiatuba.sp.gov.br/download/49632/",
+      "decreto_aprovacao": "Decreto nº 13.620, de 01 de abril de 2019 - aprova o plano de arruamento e loteamento denominado Jardim Park Meraki",
+      "ano": 2019,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Área de 364.268,00 m², Gleba A, matrícula nº 105.407, 198 lotes (78 residenciais e 120 de uso misto); áreas institucionais de 20.039,25 m² (5,50%) e espaços livres/áreas verdes-APP de 83.481,92 m² (22,90%); GRAPROHAB nº 397/2016, de 11/10/2016.",
+          "fonte": "Imprensa Oficial, 10/04/2019, nº 1343, Decreto nº 13.620/2019 - https://indaiatuba.sp.gov.br/download/49632/",
+          "data_fonte": "2019-04-10"
+        },
+        {
+          "fato": "Prefeitura anunciou o início da obra da Vila dos Idosos II na Rua Tamoio, s/n, confluência com a Rua Milton Antônio dos Santos, no Jardim Park Meraki: 103 residências para idosos, investimento de R$ 17,4 milhões e previsão de conclusão em 18 meses. É obra anunciada, não unidade de saúde em funcionamento.",
+          "fonte": "Prefeitura de Indaiatuba - Prefeitura de Indaiatuba dá início à obra da Vila dos Idosos II - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36338/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 10/04/2019 nº 1343 - Decreto 13.620/2019",
+          "url": "https://indaiatuba.sp.gov.br/download/49632/"
+        },
+        {
+          "nome": "Prefeitura - início da obra da Vila dos Idosos II",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36338/"
+        }
+      ],
+      "nao_confirmado": [
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 4,
+      "codigos_ativos": [
+        188,
+        191,
+        193,
+        195
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Parque Villa dos Pinheiros",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Villa dos Pinheiros",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "loteamento residencial fechado (com lotes de uso misto especificados no decreto)",
+      "tipo_fonte": "Decreto nº 13.705, de 25 de junho de 2019, art. 4º, §1º: uso misto no lote 1 da quadra A e nos lotes 1 a 4 da quadra C e caráter residencial fechado, exclusivamente residencial, nos demais lotes; art. 6º autoriza concessão de uso das vias/áreas públicas e obras de portaria e fechamento do perímetro da área residencial. Imprensa Oficial, edição 1404, 11/07/2019: https://www.indaiatuba.sp.gov.br/download/50324/",
+      "decreto_aprovacao": "Decreto nº 13.705, de 25 de junho de 2019",
+      "ano": 2019,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Área de 645.200,00 m², Gleba U, nos bairros São Miguel e Morro Torto, matrícula nº 122.601 do Cartório de Registro de Imóveis de Indaiatuba; 322 lotes, sendo 317 residenciais e 5 de uso misto.",
+          "fonte": "Imprensa Oficial do Município, edição 1404, Decreto nº 13.705/2019 — https://www.indaiatuba.sp.gov.br/download/50324/",
+          "data_fonte": "2019-07-11"
+        },
+        {
+          "fato": "GRAPROHAB nº 069/2019, expedido em 19 de fevereiro de 2019; Processo Administrativo nº 16.718/2015.",
+          "fonte": "Decreto nº 13.705/2019 — https://www.indaiatuba.sp.gov.br/download/50324/",
+          "data_fonte": "2019-06-25"
+        },
+        {
+          "fato": "Decreto situa o loteamento em Zona Residencial (ZR), confrontando com corredor de comércio e serviços na Rodovia IDT 148 e na Avenida Bernardino Bonavita, e exigiu duplicação da Estrada Municipal do Mirim (IDT 148) no trecho da gleba.",
+          "fonte": "Decreto nº 13.705/2019, arts. 2º, VI, e 4º — https://www.indaiatuba.sp.gov.br/download/50324/",
+          "data_fonte": "2019-06-25"
+        },
+        {
+          "fato": "Nome consta da lista oficial de mapas de loteamentos da Prefeitura, com aviso de que os mapas são meramente informativos e prevalece o Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis) — https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial do Município de Indaiatuba, edição 1404 (11/07/2019) — Decreto nº 13.705/2019",
+          "url": "https://www.indaiatuba.sp.gov.br/download/50324/"
+        },
+        {
+          "nome": "Prefeitura — Unidades Escolares, Ensino Fundamental",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+        },
+        {
+          "nome": "Prefeitura — Unidades Escolares, Pré-Escola",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/"
+        }
+      ],
+      "nao_confirmado": [
+        "CEPs por logradouro em Correios ou documento oficial localizado",
+        "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+        "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado",
+        "estado atual de obras/ocupação (o decreto de 2019 não prova a situação hoje)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 4,
+      "codigos_ativos": [
+        52,
+        147,
+        180,
+        182
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Residencial Dona Maria Candida",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Dona Maria Candida",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "loteamento residencial fechado (com exceção dos lotes de uso misto fora do perímetro, no decreto)",
+      "tipo_fonte": "Decreto nº 14.337, de 26 de agosto de 2021, art. 4º: caráter residencial fechado, com exceção dos lotes 01, 02 e 03 da quadra A e 01 da quadra B, de uso misto e fora do perímetro de fechamento. Imprensa Oficial, edição 2114, 01/09/2021: https://indaiatuba.sp.gov.br/download/54459/",
+      "decreto_aprovacao": "Decreto nº 14.337, de 26 de agosto de 2021",
+      "ano": 2021,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Área de 395.647,04 m², gleba remanescente da Fazenda Santa Dulce e da Fazenda Pau Preto, matrícula nº 124.631; 771 lotes residenciais e 4 lotes residenciais comerciais.",
+          "fonte": "Imprensa Oficial, edição 2114, Decreto nº 14.337/2021, art. 1º — https://indaiatuba.sp.gov.br/download/54459/",
+          "data_fonte": "2021-09-01"
+        },
+        {
+          "fato": "Certificado GRAPROHAB nº 129/2021, de 11 de maio de 2021; Processo Administrativo nº 5.868/2020.",
+          "fonte": "Decreto nº 14.337/2021 — https://indaiatuba.sp.gov.br/download/54459/",
+          "data_fonte": "2021-08-26"
+        },
+        {
+          "fato": "Medida mitigadora do decreto: adequação da iluminação da Avenida Domingos Ferrarezzi no trecho entre o Jardim Residencial Dona Maria José, o Jardim Residencial Dona Maria Candida e a Avenida Fábio Ferraz Bicudo.",
+          "fonte": "Decreto nº 14.337/2021, art. 2º, VI — https://indaiatuba.sp.gov.br/download/54459/",
+          "data_fonte": "2021-08-26"
+        },
+        {
+          "fato": "Grafia da Prefeitura nos mapas e no decreto é 'Candida', sem acento; lei de denominação de rua de 2022 usa 'Dona Maria Cândida' (Lei nº 7.851, de 26 de agosto de 2022, Rua 20 vira Rua Maria José Pavan Simões).",
+          "fonte": "Imprensa Oficial, edição 2423, 05/09/2022 — https://indaiatuba.sp.gov.br/download/57019/",
+          "data_fonte": "2022-09-05"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial, edição 2114 (01/09/2021) — Decreto nº 14.337/2021",
+          "url": "https://indaiatuba.sp.gov.br/download/54459/"
+        },
+        {
+          "nome": "Imprensa Oficial, edição 2423 (05/09/2022) — Lei nº 7.851/2022",
+          "url": "https://indaiatuba.sp.gov.br/download/57019/"
+        },
+        {
+          "nome": "Prefeitura — Unidades Escolares, Ensino Fundamental",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+        }
+      ],
+      "nao_confirmado": [
+        "CEP 13331-753 do CRM: só foi achado em sites de terceiros de CEP/anúncios (associado à Rua Orlando Soster), sem confirmação em Correios ou documento oficial nesta pesquisa — não repetir como confirmado; conferir na Busca CEP dos Correios antes de publicar",
+        "CEPs por logradouro em fonte oficial localizada",
+        "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+        "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado",
+        "estado atual de obras/ocupação"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        176,
+        177,
+        210
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Residencial Dona Maria José",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Dona Maria José",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "condomínio (assim chamado pela Prefeitura; decreto de aprovação não localizado nesta pesquisa)",
+      "tipo_fonte": "Notícia oficial da Prefeitura sobre a interligação de bairros chama de 'condomínio Dona Maria José' a avenida que liga o Parque Real a ele: http://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/27472/prefeito-libera-primeira-avenida-da-obra-de-interligacao-de-bairros-nesta-sexta-feira",
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [
+        {
+          "cep": "13331-738",
+          "logradouro": "Rua Maria Creatto Brollo (antiga Rua 09) — CEP desta rua, não CEP único do bairro",
+          "fonte": "Lei nº 7.403, de 3 de setembro de 2020, Câmara Municipal (SAPL) — https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=6712&action=download",
+          "data_fonte": "2020-09-03"
+        },
+        {
+          "cep": "13331-739",
+          "logradouro": "rua 11, denominada Maria Dulce Leonardo Bicudo — CEP desta rua, não CEP único do bairro",
+          "fonte": "Lei nº 7.275, de 10 de dezembro de 2019, Câmara Municipal (SAPL) — https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=6353&action=download",
+          "data_fonte": "2019-12-10"
+        }
+      ],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "A Prefeitura liberou avenida de interligação que liga o Parque Real ao condomínio Dona Maria José, com início na altura da Avenida Domingos Ferrarezzi até o novo anel viário; trecho de 7.009,49 m² de pavimentação.",
+          "fonte": "Prefeitura de Indaiatuba, notícia oficial — http://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/27472/prefeito-libera-primeira-avenida-da-obra-de-interligacao-de-bairros-nesta-sexta-feira",
+          "data_fonte": null
+        },
+        {
+          "fato": "Lei nº 7.251, de 20 de novembro de 2019: a Rua 01 do loteamento passa a Rua Harue Pecht.",
+          "fonte": "Imprensa Oficial, edição 1534, 22/11/2019 — https://www.indaiatuba.sp.gov.br/download/51295/",
+          "data_fonte": "2019-11-22"
+        },
+        {
+          "fato": "Nome consta da lista oficial de mapas de loteamentos da Prefeitura (mapas meramente informativos).",
+          "fonte": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis) — https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Câmara Municipal — Lei nº 7.403/2020",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=6712&action=download"
+        },
+        {
+          "nome": "Câmara Municipal — Lei nº 7.275/2019",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=6353&action=download"
+        },
+        {
+          "nome": "Prefeitura — interligação de bairros / condomínio Dona Maria José",
+          "url": "http://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/27472/prefeito-libera-primeira-avenida-da-obra-de-interligacao-de-bairros-nesta-sexta-feira"
+        },
+        {
+          "nome": "Imprensa Oficial, edição 1534 (22/11/2019)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/51295/"
+        }
+      ],
+      "nao_confirmado": [
+        "decreto e ano de aprovação do loteamento (não localizado em fonte oficial nesta pesquisa; número de lotes e metragem padrão só apareceram em anúncio/blog de concorrente, por isso fora)",
+        "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+        "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado",
+        "CEPs das demais ruas"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        47,
+        72,
+        153
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Residencial Nova Veneza",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Nova Veneza",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Ecoponto do Jardim Nova Veneza entrou em operação em abril de 2023, na Rua Padre Arthur Lupurini Sampaio, esquina com a Rua José Vilalta, recebendo recicláveis e entulho de pequenas reformas, das 7h às 19h, de segunda a domingo.",
+          "fonte": "Prefeitura de Indaiatuba — https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32191/ e balanço 2023 https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32907/",
+          "data_fonte": "2023"
+        },
+        {
+          "fato": "Praça do Jardim Nova Veneza, ao lado do Ecoponto, entregue em 2023, com espaço pet, academia ao ar livre, playground com grama sintética, meia quadra de basquete e iluminação LED.",
+          "fonte": "Prefeitura, balanço de Serviços Urbanos de 2023 — https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32907/",
+          "data_fonte": "2023"
+        },
+        {
+          "fato": "Lei nº 8.448, de 30 de janeiro de 2026, desafetou a área institucional 04 do loteamento, com 9.578,38 m², matrícula 136.421, destinando as áreas desafetadas à implantação de projetos habitacionais.",
+          "fonte": "Câmara Municipal (SAPL), Lei nº 8.448/2026 — https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=8094&action=download",
+          "data_fonte": "2026-01-30"
+        },
+        {
+          "fato": "Lei nº 7.185, de 18 de setembro de 2019: a Avenida Um do loteamento é prolongamento da Avenida Padre Arthur Lupurine Sampaio, S.J.",
+          "fonte": "Câmara Municipal (SAPL) — https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6251&texto_original=1",
+          "data_fonte": "2019-09-18"
+        },
+        {
+          "fato": "ATENÇÃO: o Complexo Educacional/EMEB Professora Maria José Arruda Salvadori Martinhão e a creche noticiados pela Prefeitura são do Jardim Residencial Veneza, loteamento distinto do Nova Veneza na lista oficial de mapas — não atribuir ao Nova Veneza.",
+          "fonte": "Prefeitura — https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33093/ e mapas https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura — Ecoponto do Jardim Nova Veneza",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32191/"
+        },
+        {
+          "nome": "Prefeitura — balanço Serviços Urbanos 2023 / Praça do Jardim Nova Veneza",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32907/"
+        },
+        {
+          "nome": "Câmara Municipal — Lei nº 8.448/2026",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=8094&action=download"
+        },
+        {
+          "nome": "Câmara Municipal — Lei nº 7.185/2019",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6251&texto_original=1"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto/fechado em documento oficial (anúncios dizem aberto; anúncio não é fonte)",
+        "decreto e ano de aprovação",
+        "CEPs por logradouro em Correios ou documento oficial localizado",
+        "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+        "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        39,
+        66,
+        137
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Vila Homero",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Vila Homero",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [
+        {
+          "cep": "13338-705",
+          "logradouro": "Avenida Presidente Vargas, nº 2000 — CEP deste endereço/trecho, não CEP único do bairro",
+          "fonte": "Prefeitura de Indaiatuba, Acordo de Cooperação nº 373/25 (Clube 9 de Julho, Av. Presidente Vargas, 2000 – Vila Homero) — https://www.indaiatuba.sp.gov.br/administracao/contratos/TERMO_2025-373.pdf?v=5993",
+          "data_fonte": "2025"
+        }
+      ],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Clube 9 de Julho fica na Avenida Presidente Vargas, nº 2000, Vila Homero (esquina com a Avenida Conceição).",
+          "fonte": "Prefeitura, Acordo de Cooperação nº 373/25 — https://www.indaiatuba.sp.gov.br/administracao/contratos/TERMO_2025-373.pdf?v=5993",
+          "data_fonte": "2025"
+        },
+        {
+          "fato": "COI — Centro de Operações e Inteligência da Guarda Civil fica na Avenida Presidente Vargas, 1871, Vila Homero.",
+          "fonte": "Guarda Civil de Indaiatuba (site oficial) — https://gc.indaiatuba.sp.gov.br/estrutura.html",
+          "data_fonte": null
+        },
+        {
+          "fato": "Prefeitura fez reformulação de trânsito na Avenida Presidente Vargas, na Vila Homero: novo retorno na altura da Rua Duília Zoppi Garcia, acesso ao bairro pela Rua Antônio Farinello nessa altura e antigo acesso da Rua Ranulfo Fonseca só para saída.",
+          "fonte": "Prefeitura de Indaiatuba — https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34878/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Edital de Chamamento Público nº 003/2025 da Secretaria de Saúde lista a Vila Homero entre os bairros da região central / área de abrangência considerada para a UBS Centro Escola — isso não prova UBS dentro do bairro.",
+          "fonte": "Prefeitura, Chamamento Público nº 003/2025, Edital nº 018/2025 — https://indaiatuba.sp.gov.br/download/67182/",
+          "data_fonte": "2025"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura — Acordo de Cooperação nº 373/25",
+          "url": "https://www.indaiatuba.sp.gov.br/administracao/contratos/TERMO_2025-373.pdf?v=5993"
+        },
+        {
+          "nome": "Guarda Civil de Indaiatuba — estrutura/COI",
+          "url": "https://gc.indaiatuba.sp.gov.br/estrutura.html"
+        },
+        {
+          "nome": "Prefeitura — reformulação de trânsito na Presidente Vargas, Vila Homero",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34878/"
+        },
+        {
+          "nome": "Prefeitura — Chamamento Público nº 003/2025 (Saúde)",
+          "url": "https://indaiatuba.sp.gov.br/download/67182/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto/fechado em documento oficial de aprovação",
+        "decreto e ano de aprovação do loteamento (só foi localizado decreto antigo de cancelamento de viela, de 2000, que não é a aprovação)",
+        "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+        "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado",
+        "CEPs das demais ruas em fonte oficial"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        18,
+        86,
+        159
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Centro",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        63,
+        185
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Cidade Nova I",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        145,
+        194
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Barcelona",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Barcelona",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        10,
+        20
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Bréscia",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Brescia",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        43,
+        189
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Regina",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Regina",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        114,
+        158
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Veneza",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Veneza",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        99,
+        211
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Santiago",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "A Prefeitura lista 'Jardim Santhiago'; conferir se é o mesmo.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        136,
+        163
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardins do Império",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardins do Império",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        117,
+        192
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Núcleo Habitacional Brigadeiro Faria Lima",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        12,
+        169
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque Boa Esperança",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Boa Esperança",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        68,
+        103
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque Residencial Indaiá",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Residencial Indaia",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        17,
+        83
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque da Grama",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque da Grama",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        28,
+        79
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Quinta do Lago",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Quinta do Lago",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        144,
+        146
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Residencial Evidências",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Residencial Evidências",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        173,
+        174
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Residencial Milano",
+      "apelidos": [
+        "Jardim Residencial Milano"
+      ],
+      "nome_oficial_prefeitura": "Jardim Residencial Milano",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        164,
+        166
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Almeida",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Vila Almeida",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        88,
+        113
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Alpes Suíços",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "A Prefeitura lista 'Jardim Alpes Suiços'; conferir se é o mesmo.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        82,
+        172
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Sfeir",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Vila Sfeir",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        45,
+        107
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Villa VIC",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 2,
+      "codigos_ativos": [
+        15,
+        143
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Aqui Se Vive",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Aquisevive",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        201
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Buru",
+      "apelidos": [
+        "Bairro Buru"
+      ],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        184
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Carlos Aldrovandi",
+      "apelidos": [
+        "Núcleo Residencial Professor Doutor Carlos Aldrovandi"
+      ],
+      "nome_oficial_prefeitura": "Núcleo Res Prof Dr Carlos Aldrovandi",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        101
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Chácara Alvorada",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Chacaras Alvorada",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        24
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Chácara Belvedere",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Chácaras Belvedere",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        13
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Chácaras Alvorada",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Chacaras Alvorada",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        183
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Cidade Nova",
+      "apelidos": [
+        "Bairro Cidade Nova"
+      ],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        200
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim América",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim América",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        131
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Bela Vista",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Bela Vista",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        197
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Brasil",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Brasil",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        80
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Casablanca",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim CasaBlanca",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        14
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Esplanada II",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Esplanada II",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        22
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Hubert",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Hubert",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        59
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Itamaracá",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Itamaracá",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        181
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Laguna",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Laguna",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        29
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Montreal Residence",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Montreal Residence",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        170
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Morada do Sol",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "Não confundir com Jardim do Sol nem Jardim Portal do Sol.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        74
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Park Real",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Park Real",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        23
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Park Vista Real",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Park Vista Real",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        202
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Pedroso",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Pedroso",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        110
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Piemonte",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Piemonte",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        108
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Alpnach",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Alpnach",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        205
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Di Itália",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial di Itália",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        204
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Helvétia Park I",
+      "apelidos": [
+        "Jardim Residencial Helvetia Park"
+      ],
+      "nome_oficial_prefeitura": "Jardim Residencial Helvetia Park I",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        175
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Helvétia Park II",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Helvetia Park II",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        209
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Monte Carmelo",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        199
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Ravello",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Ravello",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        203
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Viena",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Viena",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        208
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Santa Cruz",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "A Prefeitura lista 'Vila Santa Cruz'; conferir se é o mesmo.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        109
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Turim",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Turim",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        73
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Umuarama",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Umuarama",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        141
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Veneza",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "Não confundir com Jardim Residencial Veneza nem Nova Veneza.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        207
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Villa Sapezal",
+      "apelidos": [
+        "Villa Sapezal"
+      ],
+      "nome_oficial_prefeitura": "Villa Sapezal",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        179
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Vista Verde",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Vista Verde",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        151
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim dos Colibris",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim dos Colibris",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        50
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim dos Tucanos",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim dos Tucanos",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        1
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Lagos de Shanadu",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Lagos do Shanadú",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        140
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Lauro Bueno de Camargo",
+      "apelidos": [
+        "Jardim Lauro Bueno Camargo",
+        "Jardim Lauro Bueno de Camargo"
+      ],
+      "nome_oficial_prefeitura": "Jardim Lauro Bueno de Camargo",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        100
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "London Park",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial London Park",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        55
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Loteamento Park Gran Reserve",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Park Gran Reserve",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        206
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Mato Dentro",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        190
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Montreal Residence",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Montreal Residence",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        48
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Palm Tree Residence",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        148
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque Campo Bonito",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Campo Bonito",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        156
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque Imperattore",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        97
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Parque Vila dos Pinheiros",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Parque Villa dos Pinheiros",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        196
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Reserva Petrus",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Reserva Petrus",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        31
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Residencial Casa do Lago",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        95
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Residencial London Park",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial London Park",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        112
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Residencial Reserva da Colina",
+      "apelidos": [
+        "Reserva da Colina"
+      ],
+      "nome_oficial_prefeitura": "Loteamento Reserva da Colina",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        57
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Terra Magna",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        49
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Terras de Itaici",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Terras de Itaici",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        5
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Tombadouro",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        78
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vale do Sol",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Vale do Sol",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        171
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Brizzola",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Vila Brizzola",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        168
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Costa e Silva",
+      "apelidos": [
+        "Vila Presidente Costa e Silva"
+      ],
+      "nome_oficial_prefeitura": "Vila Pres.Costa e Silva",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        119
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Maria Helena",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "A Prefeitura lista 'Vila Maria Elena'; conferir grafia.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        149
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Rica",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        165
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Vila Todos os Santos",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Vila Todos os Santos",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        89
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Loteamento Residencial Monte Verde",
+      "apelidos": [
+        "Jardim Monte Verde",
+        "Monte Verde"
+      ],
+      "nome_oficial_prefeitura": "Loteamento Residencial Monte Verde",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "Bairro Residencial Aberto",
+      "tipo_fonte": "Prefeitura de Indaiatuba, Imprensa Oficial (indaiatuba.sp.gov.br/download/2831): \"Loteamento Residencial Monte Verde\", ruas públicas; conferido em 2026-12-20. Não é condomínio fechado.",
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba — Imprensa Oficial",
+          "url": "https://www.indaiatuba.sp.gov.br/download/2831"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba — Mapas, Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        }
+      ],
+      "nao_confirmado": [
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 0,
+      "codigos_ativos": [],
+      "conferido_em": "2026-12-20"
+    }
+  ]
+}

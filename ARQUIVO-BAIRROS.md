@@ -1,0 +1,67 @@
+# Arquivo de bairros de Indaiatuba — Imobiliária Saber
+
+Diego, 2026-12-20: cada bairro com documento, e em todo bairro o link
+oficial da Prefeitura com o mapa:
+https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
+
+É o que separa texto que sabe de texto que manda conferir a rua.
+
+## Onde fica
+
+- `assets/bairros-arquivo.json` — um registro por bairro. É isto que o
+  gerador lê (`src/gerador.py`, seção 3.1 da pauta).
+- `atualizar_arquivo_bairros.py` — relê o catálogo do CRM, entra bairro
+  novo como pendente, atualiza quantos imóveis ativos há em cada um e
+  ordena a fila. Nunca apaga pesquisa feita.
+- `assets/bairros.json` — continua sendo a lista do sorteio. Quando o
+  documento provar que a zona estava errada, corrija lá também, com nota.
+
+## Regras, sem exceção
+
+1. **Só fato com fonte.** Prefeitura (mapas, lista de loteamentos,
+   Imprensa Oficial, Educação, Saúde), Correios, SEE-SP, cartório.
+   Anúncio de concorrente, portal de CEP e memória do modelo não são fonte.
+2. **Sem documento, campo vazio** e item em `nao_confirmado`, escrito
+   como "não confirmado na fonte consultada". Isso nunca é "não existe".
+3. **Perto não é dentro.** Escola e posto de saúde só entram se a fonte
+   provar que ficam no bairro. Distância e vizinho não se chutam.
+4. **CEP de rua é CEP de rua.** Não existe CEP único inventado do bairro.
+5. **Tipo aberto/fechado só com documento.** "Interesse social" no
+   decreto não diz aberto nem fechado.
+6. **Obra não é serviço funcionando.** Creche em obra entra como obra,
+   com a previsão da Prefeitura e a data da fonte.
+7. **Mapa:** a Prefeitura avisa que os mapas são meramente informativos
+   e prevalece o Cartório de Registro de Imóveis. Todo texto do blog
+   leva o link uma vez, com esse aviso em palavras simples. Bairro fora
+   da lista recebe o link sem a afirmação de que o mapa dele está lá.
+   Nunca copiar o mapa como imagem, nunca medir distância nele, nunca
+   tirar dele escola, saúde ou CEP sem outra fonte.
+8. **Parecido não é igual.** Jardim Santiago × Jardim Santhiago, Vila
+   Alpes Suíços × Jardim Alpes Suiços: dúvida registrada até documento.
+9. Documento contradisse texto publicado ou anúncio nosso: avisar Diego.
+   Anúncio não se corrige em silêncio por causa do arquivo.
+
+## Rotina
+
+Cron `arquivo-bairros-indaiatuba`, dias úteis à tarde: 5 bairros por
+dia, na ordem da fila (quem tem mais imóvel nosso primeiro). Fila do
+catálogo acabou, segue pelos bairros de moradia do sorteio. Tudo
+conferido, silêncio.
+
+Depois de gravar: testes do gerador e subida ao GitHub
+`saberltda/SaberGerador`, para o Streamlit e a madrugada lerem a mesma
+ficha.
+
+## Estado em 2026-12-20
+
+88 nomes de bairro no catálogo ativo (141 imóveis), mais o Monte Verde.
+68 estão na lista de loteamentos da Prefeitura; 20 não foram achados
+naquela lista (Centro, Cidade Nova, Buru, Tombadouro, Monte Carmelo e
+outros) — ausência na lista não é ausência do bairro.
+
+O catálogo tem nome repetido em grafia diferente: Park Gran Reserve e
+Loteamento Park Gran Reserve, London Park e Residencial London Park,
+Jardim Montreal Residence e Montreal Residence, Chácara e Chácaras
+Alvorada, Parque Villa e Vila dos Pinheiros, Cidade Nova e Cidade
+Nova I. O arquivo guarda como está no catálogo; juntar é decisão de
+cadastro, não do arquivo.

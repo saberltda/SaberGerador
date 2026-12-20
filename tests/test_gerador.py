@@ -107,3 +107,42 @@ def test_opcoes_captacao_exatas_e_condominio_fechado():
         c = sortear(s, [])
         if c["tema"]["id"] in ("TEMA_67", "TEMA_79"):
             assert "Fechado" in c["bairro"]["zona"]
+
+def test_escolha_manual_com_trava():
+    d = carregar()
+    # tema manual: resto sorteia dentro da trava (condominio fechado)
+    c = sortear(7, [], d, {"tema": "TEMA_79"})
+    assert c["tema"]["id"] == "TEMA_79" and "Fechado" in c["bairro"]["zona"]
+    assert c["escolhas_manuais"] == {"tema": c["tema"]["titulo"]}
+    # sem tema: pessoa/dor/bairro manuais filtram os temas que combinam
+    for escolhas in ({"persona": "PER_02"}, {"dor": "DOR_55"},
+                     {"bairro": "Altos da Bela Vista"},
+                     {"formato": d["formatos"][0]["id"], "tom": d["tons"][0]["id"]}):
+        c = sortear(3, [], d, escolhas)
+        for eixo, valor in escolhas.items():
+            assert (c[eixo]["nome"] if eixo == "bairro" else c[eixo]["id"]) == valor
+        assert c["dor"]["id"] in c["tema"]["dores_permitidas"]
+    # conflitos avisam, nunca forcam nem trocam escondido
+    casos = [
+        ({"tema": "TEMA_79", "bairro": "Altos da Bela Vista"}, [], "não combina"),
+        ({"tema": "TEMA_53", "persona": "PER_N01"}, [], "não combina"),
+        ({"tema": "TEMA_99"}, [], "Não achei"),
+        ({"cor": "azul"}, [], "não existe"),
+    ]
+    c = sortear(7, [], d, {"tema": "TEMA_79"})
+    casos.append(({"tema": "TEMA_79", "bairro": c["bairro"]["nome"]},
+                  [{"tema_id": "TEMA_79", "bairro": c["bairro"]["nome"]}], "histórico"))
+    for escolhas, hist, trecho in casos:
+        try:
+            sortear(1, hist, d, escolhas); assert False, escolhas
+        except ValueError as e:
+            assert trecho in str(e), str(e)
+    # tema manual passa na frente de tema recente; MD diz o que foi manual
+    hist = [{"tema_id": "TEMA_79", "bairro": "Outro lugar"}]
+    md, c = gerar_md(5, "2026-12-20", hist, {"tema": "TEMA_79"})
+    assert c["tema"]["id"] == "TEMA_79" and "Escolha manual:" in md
+    assert "Escolha manual:" not in gerar_md(5, "2026-12-20", [])[0]
+    # mesma saida: menus e CLI so passam escolhas ao nucleo
+    raiz = Path(__file__).resolve().parent.parent
+    assert "manual_" in (raiz / "app.py").read_text(encoding="utf-8")
+    assert "escolhas" in (raiz / "gerar.py").read_text(encoding="utf-8")

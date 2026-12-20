@@ -27,6 +27,13 @@ Trava de sentido (simples, sem aprendizado de máquina):
    esse caso: prédio pode ficar em bairro aberto.
 Se nada sobrar, levanta erro honesto. Nunca completa com item solto.
 
+Escolha manual (Diego, 2026-12-20): qualquer eixo pode vir escolhido
+(tema, persona, dor, bairro, formato, tom) e o resto sorteia. A trava
+manda igual: escolha que não combina levanta ValueError dizendo o
+conflito, nunca é trocada escondido nem forçada. Tema manual passa na
+frente da regra de tema recente (foi a pessoa que pediu), mas
+tema+bairro já no histórico continua proibido.
+
 Limite honesto: o bairro sorteado é lugar para CONFERIR, não prova de
 que o bairro tem o que o tema promete. O MD manda parar se a pesquisa
 mostrar que não combina.
@@ -122,31 +129,94 @@ def contagem_honesta(dados=None):
                for t in dados["temas"])
 
 
-def sortear(seed, historico=None, dados=None):
+EIXOS = ("tema", "persona", "dor", "bairro", "formato", "tom")
+_NOME_EIXO = {"tema": "o tema", "persona": "a pessoa", "dor": "a dor",
+              "bairro": "o bairro", "formato": "o formato", "tom": "o tom"}
+
+
+def _rotulo(eixo, item):
+    return item.get("titulo") or item.get("nome") or item.get("resumo") or item.get("id", "")
+
+
+def _resolver_escolhas(escolhas, dados):
+    """Ids (bairro: nome) -> itens. Eixo vazio/None = automático."""
+    escolhas = {k: v for k, v in (escolhas or {}).items() if v}
+    sobrando = set(escolhas) - set(EIXOS)
+    if sobrando:
+        raise ValueError(f"Eixo que não existe: {', '.join(sorted(sobrando))}. "
+                         f"Os eixos são: {', '.join(EIXOS)}.")
+    fontes = {"tema": (dados["temas"], "id"), "persona": (dados["personas"], "id"),
+              "dor": (dados["dores"], "id"), "bairro": (dados["bairros"], "nome"),
+              "formato": (dados["formatos"], "id"), "tom": (dados["tons"], "id")}
+    resolvidas = {}
+    for eixo, valor in escolhas.items():
+        itens, chave = fontes[eixo]
+        item = next((i for i in itens if i[chave] == valor), None)
+        if item is None:
+            raise ValueError(f"Não achei {_NOME_EIXO[eixo]} {valor!r} no banco. "
+                             "Confira a escolha ou deixe no automático.")
+        resolvidas[eixo] = item
+    return resolvidas
+
+
+def sortear(seed, historico=None, dados=None, escolhas=None):
     dados = dados or carregar()
     historico = historico or []
     rng = random.Random(seed)
     pares = {(h["tema_id"], h["bairro"]) for h in historico}
     recentes = {h["tema_id"] for h in historico[-TEMAS_RECENTES:]}
+    m = _resolver_escolhas(escolhas, dados)
 
-    def viavel(t):
-        return (_personas_de(t, dados) and _dores_de(t, dados)
-                and any((t["id"], b["nome"]) not in pares for b in _bairros_de(t, dados)))
+    def bairros_livres(t):
+        return [b for b in _bairros_de(t, dados) if (t["id"], b["nome"]) not in pares]
 
-    temas = [t for t in dados["temas"] if viavel(t)]
-    if not temas:
-        raise ValueError("Nenhum tema sobrou com a trava e o histórico. "
-                         "Não inventei combinação: revise o histórico ou os dados.")
-    sem_recente = [t for t in temas if t["id"] not in recentes]
-    tema = rng.choice(sem_recente or temas)  # tema+bairro nunca repete; tema recente só se não houver outro
-    bairros = [b for b in _bairros_de(tema, dados) if (tema["id"], b["nome"]) not in pares]
+    def combina(t):
+        if "persona" in m and m["persona"] not in _personas_de(t, dados): return False
+        if "dor" in m and m["dor"] not in _dores_de(t, dados): return False
+        if "bairro" in m:
+            return m["bairro"] in bairros_livres(t)
+        return bool(_personas_de(t, dados) and _dores_de(t, dados) and bairros_livres(t))
+
+    if "tema" in m:
+        tema = m["tema"]
+        # Aviso de conflito um por um, com nome, para a pessoa saber o que trocar.
+        for eixo, permitidos in (("persona", _personas_de(tema, dados)),
+                                 ("dor", _dores_de(tema, dados)),
+                                 ("bairro", _bairros_de(tema, dados))):
+            if eixo in m and m[eixo] not in permitidos:
+                raise ValueError(
+                    f"Conflito com a trava de sentido: {_NOME_EIXO[eixo]} "
+                    f"“{_rotulo(eixo, m[eixo])}” não combina com o tema "
+                    f"“{tema['titulo']}”. Troque {_NOME_EIXO[eixo]}, troque o tema, "
+                    f"ou deixe {_NOME_EIXO[eixo]} no automático. Nada foi forçado.")
+        if "bairro" in m and (tema["id"], m["bairro"]["nome"]) in pares:
+            raise ValueError(f"Conflito com o histórico: o tema “{tema['titulo']}” "
+                             f"neste lugar ({m['bairro']['nome']}) já foi registrado "
+                             "e não se repete. Troque o bairro ou o tema.")
+        if not combina(tema):
+            raise ValueError(f"O tema “{tema['titulo']}” não tem combinação livre "
+                             "com a trava e o histórico. Troque o tema ou revise o histórico.")
+    else:
+        temas = [t for t in dados["temas"] if combina(t)]
+        if not temas:
+            if m:
+                ditas = "; ".join(f"{_NOME_EIXO[e]} “{_rotulo(e, i)}”" for e, i in m.items()
+                                  if e in ("persona", "dor", "bairro"))
+                raise ValueError(f"Conflito com a trava de sentido: nenhum tema combina "
+                                 f"ao mesmo tempo com {ditas} (e o histórico). "
+                                 "Solte uma das escolhas para o automático. Nada foi forçado.")
+            raise ValueError("Nenhum tema sobrou com a trava e o histórico. "
+                             "Não inventei combinação: revise o histórico ou os dados.")
+        sem_recente = [t for t in temas if t["id"] not in recentes]
+        tema = rng.choice(sem_recente or temas)  # tema+bairro nunca repete; tema recente só se não houver outro
     return {
         "tema": tema,
-        "persona": rng.choice(_personas_de(tema, dados)),
-        "dor": rng.choice(_dores_de(tema, dados)),
-        "bairro": rng.choice(bairros),
-        "formato": rng.choice(dados["formatos"]),
-        "tom": rng.choice(dados["tons"]),
+        "persona": m.get("persona") or rng.choice(_personas_de(tema, dados)),
+        "dor": m.get("dor") or rng.choice(_dores_de(tema, dados)),
+        "bairro": m.get("bairro") or rng.choice(bairros_livres(tema)),
+        "formato": m.get("formato") or rng.choice(dados["formatos"]),
+        "tom": m.get("tom") or rng.choice(dados["tons"]),
+        "escolhas_manuais": {e: _rotulo(e, i) for e, i in m.items()},
     }
 
 
@@ -320,12 +390,16 @@ a única exceção, e ela não sai deste gerador.
 '''
 
 
-def gerar_md(seed, data, historico=None):
+def gerar_md(seed, data, historico=None, escolhas=None):
     """A pauta/comando completo. É a única saída do sistema."""
     dados = carregar()
-    c = sortear(seed, historico, dados)
+    c = sortear(seed, historico, dados, escolhas)
     t, p, d, b, f, tom = (c[k] for k in ("tema", "persona", "dor", "bairro", "formato", "tom"))
     titulo_base = t.get("titulo_busca") or f"Morar em {b['nome']}, Indaiatuba: o que conferir antes de comprar"
+    manuais = c.get("escolhas_manuais") or {}
+    linha_manual = ("- Escolha manual: " + "; ".join(
+        f"{_NOME_EIXO[e]} “{v}”" for e, v in manuais.items())
+        + ". O resto foi sorteado, com a mesma trava de sentido.\n") if manuais else ""
     titulos = titulos_publicados()
     aviso_titulos = (
         "Títulos já publicados estão em titulos-publicados.txt ("
@@ -336,7 +410,7 @@ def gerar_md(seed, data, historico=None):
 
 - Seed: {seed} (sorteio em Python; mesma seed, mesma data e mesmo histórico dão esta mesma pauta)
 - Data da pauta: {data}
-- Grupo da trava de sentido: {", ".join(t["grupos"])}
+{linha_manual}- Grupo da trava de sentido: {", ".join(t["grupos"])}
 - Combinações que a trava deixa sair hoje: {f'{contagem_honesta(dados):,}'.replace(',', '.')} (conta real dos dados; combinação não é qualidade)
 
 Isto é pauta e comando de escrita. Não é a postagem, e nada aqui está conferido como fato.

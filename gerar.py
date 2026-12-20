@@ -19,10 +19,19 @@ p = argparse.ArgumentParser()
 p.add_argument("--seed", required=True, help="número ou texto; fica registrado no MD")
 p.add_argument("--data", default=_hoje().isoformat())
 p.add_argument("--saida", help="arquivo .md; sem isto, imprime na tela")
+for eixo, ajuda in [("tema","id, ex. TEMA_79"),("persona","id, ex. PER_N01"),
+        ("dor","id, ex. DOR_55"),("bairro","nome exato do bairro"),
+        ("formato","id do formato"),("tom","id do tom")]:
+    p.add_argument(f"--{eixo}", help=f"escolha manual ({ajuda}); sem isto, sorteia. "
+                   "Conflito com a trava para com aviso, nunca forca")
 p.add_argument("--registrar", action="store_true", help="grava tema+bairro no historico.json")
 a = p.parse_args()
 seed = int(a.seed) if a.seed.lstrip("-").isdigit() else a.seed
-md, combinacao = gerar_md(seed, a.data, ler_historico())
+escolhas = {e: getattr(a, e) for e in ("tema","persona","dor","bairro","formato","tom") if getattr(a, e)}
+try:
+    md, combinacao = gerar_md(seed, a.data, ler_historico(), escolhas)
+except ValueError as erro:
+    sys.exit(f"⚠️ {erro}")
 if a.saida:
     destino = Path(a.saida); destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(md, encoding="utf-8"); print(f"Gravado: {destino}")

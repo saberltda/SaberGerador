@@ -56,9 +56,14 @@ st.session_state.setdefault("geradas", 0)
 st.session_state.setdefault("sessao", [])
 
 
-def _gerar(seed, data):
-    """Único caminho de geração da tela: o núcleo, sem molde segundo."""
-    md, combinacao = gerar_md(int(seed), data, ler_historico())
+def _gerar(seed, data, escolhas=None):
+    """Único caminho de geração da tela: o núcleo, sem molde segundo.
+    Conflito da trava vira aviso na tela e a pauta anterior fica."""
+    try:
+        md, combinacao = gerar_md(int(seed), data, ler_historico(), escolhas)
+    except ValueError as erro:
+        st.session_state["erro_escolha"] = str(erro); return
+    st.session_state.pop("erro_escolha", None)
     st.session_state.update(md=md, combinacao=combinacao,
                             seed=int(seed), data=data)
     st.session_state["geradas"] += 1
@@ -74,9 +79,16 @@ def _gerar_nova():
     _gerar(random.SystemRandom().randint(1, 999_999_999), _hoje().isoformat())
 
 
+AUTOMATICO = "[Aleatório / Automático]"
+
 def _gerar_escolhida():
+    escolhas = {}
+    for eixo in ("tema", "persona", "dor", "bairro", "formato", "tom"):
+        valor = st.session_state.get(f"manual_{eixo}")
+        if valor and valor != AUTOMATICO:
+            escolhas[eixo] = valor
     _gerar(st.session_state["seed_escolhida"],
-           st.session_state["data_escolhida"].isoformat())
+           st.session_state["data_escolhida"].isoformat(), escolhas)
 
 
 # Como no original, a tela já abre com uma pauta. Gerar antes das
@@ -179,20 +191,38 @@ with col_aviso:
                "por dentro. O bairro sorteado é lugar para conferir na "
                "pesquisa, não prova de que ele tem o que o tema promete.")
 
-# Ajustes recolhidos, como no original — agora só o que o núcleo aceita
-# de verdade. Escolha manual de tema/persona não existe no núcleo novo,
-# então a tela não finge que existe.
-with st.expander("🛠️ Ajustes da pauta (opcional — seed e data)"):
-    st.caption("Sem mexer aqui, o botão grande sorteia uma seed nova a cada "
-               "clique. Mesma seed, mesma data e mesmo histórico dão sempre "
-               "a mesma pauta, letra por letra — é assim que se repete ou se "
-               "confere uma pauta antiga.")
+# Ajustes recolhidos, como no original: escolha manual de cada eixo
+# (Diego, 2026-12-20), com a trava mandando igual. Menu em automático
+# sorteia; escolha que não combina vira aviso, nunca combinação forçada.
+with st.expander("🛠️ Ajustes finos — escolher na mão (opcional)"):
+    st.caption("Deixe no automático o que você quer sorteado. A trava de "
+               "sentido continua mandando: se uma escolha não combinar com "
+               "o tema, a tela avisa o conflito e não gera pauta forçada. "
+               "O botão grande acima continua sendo sorteio total.")
+    def _menu(coluna, eixo, rotulo, itens, chave, texto):
+        with coluna:
+            opcoes = [AUTOMATICO] + [i[chave] for i in itens]
+            nomes = {i[chave]: texto(i) for i in itens}
+            st.selectbox(rotulo, opcoes, key=f"manual_{eixo}",
+                         format_func=lambda v: nomes.get(v, v))
+    c1, c2 = st.columns(2)
+    _menu(c1, "tema", "📌 Tema", dados["temas"], "id", lambda i: i["titulo"])
+    _menu(c2, "persona", "👤 Pessoa", dados["personas"], "id", lambda i: i["nome"])
+    c1, c2 = st.columns(2)
+    _menu(c1, "dor", "⚠️ Dor", dados["dores"], "id", lambda i: i["resumo"])
+    _menu(c2, "bairro", "🏡 Bairro", dados["bairros"], "nome",
+          lambda i: f"{i['nome']} · {i.get('zona', '')}")
+    c1, c2 = st.columns(2)
+    _menu(c1, "formato", "📰 Formato", dados["formatos"], "id", lambda i: i["nome"])
+    _menu(c2, "tom", "🎙️ Tom", dados["tons"], "id", lambda i: i["nome"])
     col_a1, col_a2, col_a3 = st.columns([1.2, 1, 1.2])
     with col_a1:
         st.number_input(
             "Seed do sorteio", value=int(_hoje().strftime("%Y%m%d")), step=1,
             key="seed_escolhida",
-            help="O número que alimenta o sorteio em Python.")
+            help="O número que alimenta o sorteio do que ficou automático. "
+                 "Mesma seed, mesma data, mesmo histórico e mesmas escolhas "
+                 "dão sempre a mesma pauta.")
     with col_a2:
         st.date_input(
             "Data da pauta", value=_hoje(), key="data_escolhida",
@@ -200,8 +230,10 @@ with st.expander("🛠️ Ajustes da pauta (opcional — seed e data)"):
                  "dia real em que ele for ao ar; a pauta diz isso.")
     with col_a3:
         st.write("")
-        st.button("Gerar com esta seed e data", use_container_width=True,
-                  on_click=_gerar_escolhida)
+        st.button("⚡ Gerar com minhas escolhas", type="primary",
+                  use_container_width=True, on_click=_gerar_escolhida)
+    if st.session_state.get("erro_escolha"):
+        st.error("⚠️ " + st.session_state["erro_escolha"])
 
 comb = st.session_state["combinacao"]
 md = st.session_state["md"]

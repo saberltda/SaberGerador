@@ -66,3 +66,14 @@ blog Astro (`captacaoMeioRehypePlugin`, `ImoveisDoTema` lendo
 `src/data/tabela-viva.json`, `CaptacaoEmail`); o MD nunca cola HTML,
 formulário ou script, porque isso duplicaria o cadastro e mataria a
 lista viva. Mesma função, mesma string, por dentro e no Streamlit.
+
+## Escolha manual (2026-12-20)
+
+Qualquer eixo pode vir escolhido na mão — tema, pessoa, dor, bairro,
+formato, tom — e o resto sorteia. Na tela, menus em "Ajustes finos";
+por dentro, `--tema TEMA_79 --bairro "nome exato"` e os outros eixos
+pelo id. A trava manda igual: escolha que não combina (ou tema+bairro
+já no histórico) para com aviso dizendo o conflito, nunca é forçada
+nem trocada escondido. Tema manual passa na frente da regra de tema
+recente. O MD diz o que foi manual. Mesma função e mesma string dos
+dois lados.

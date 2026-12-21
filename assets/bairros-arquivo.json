@@ -79,78 +79,6 @@
       "conferido_em": "2026-12-20"
     },
     {
-      "bairro": "Park Gran Reserve",
-      "apelidos": [],
-      "nome_oficial_prefeitura": "Loteamento Park Gran Reserve",
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": null,
-      "tipo": "condomínio residencial fechado",
-      "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Park Gran Reserve' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
-      "decreto_aprovacao": null,
-      "ano": null,
-      "ceps": [],
-      "escolas_no_bairro": [],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [
-        {
-          "fato": "Em 13/01/2012 a Imprensa Oficial pôs em consulta o EIV/RIV do Processo 4.350/2011, Loteamento Park Gran Reserve, então descrito como loteamento residencial com 726 lotes e área total de 505.763,07 m². São números do estudo de 2012, não prova da configuração final aprovada.",
-          "fonte": "Imprensa Oficial de Indaiatuba, 13/01/2012 - https://www.indaiatuba.sp.gov.br/download/24245/",
-          "data_fonte": "2012-01-13"
-        },
-        {
-          "fato": "Lei Complementar nº 81/2021 (16/12/2021) revisou o valor venal dos lotes do Loteamento Park Gran Reserve para IPTU e o enquadrou na zona 2.",
-          "fonte": "Imprensa Oficial, 20/12/2021, nº 2212 - https://www.indaiatuba.sp.gov.br/download/55632/",
-          "data_fonte": "2021-12-20"
-        },
-        {
-          "fato": "Alterações de coleta domiciliar e inclusão de condomínios fechados, entre eles o Park Gran Reserve, com vigência a partir de 15/07/2026.",
-          "fonte": "Prefeitura/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
-          "data_fonte": "2026"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "nome": "Prefeitura/SEMURB - Coleta Domiciliar Urbana",
-          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
-        },
-        {
-          "nome": "Imprensa Oficial 13/01/2012",
-          "url": "https://www.indaiatuba.sp.gov.br/download/24245/"
-        },
-        {
-          "nome": "Imprensa Oficial 20/12/2021 nº 2212",
-          "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
-        }
-      ],
-      "nao_confirmado": [
-        "decreto e ano de aprovação do loteamento: não localizado em fonte oficial nesta pesquisa",
-        "número final de lotes e área final: não confirmado (os 726 lotes são do EIV de 2012)",
-        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
-        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
-        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
-      ],
-      "estado": "parcial",
-      "imoveis_ativos": 6,
-      "codigos_ativos": [
-        40,
-        53,
-        150,
-        152,
-        157,
-        167
-      ],
-      "conferido_em": "2026-12-20"
-    },
-    {
       "bairro": "Jardim Bom Sucesso",
       "apelidos": [],
       "nome_oficial_prefeitura": "Jardim Bom Sucesso",
@@ -276,6 +204,77 @@
       "conferido_em": "2026-12-20"
     },
     {
+      "bairro": "Park Gran Reserve",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Loteamento Park Gran Reserve",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": "condomínio residencial fechado",
+      "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Park Gran Reserve' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Em 13/01/2012 a Imprensa Oficial pôs em consulta o EIV/RIV do Processo 4.350/2011, Loteamento Park Gran Reserve, então descrito como loteamento residencial com 726 lotes e área total de 505.763,07 m². São números do estudo de 2012, não prova da configuração final aprovada.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 13/01/2012 - https://www.indaiatuba.sp.gov.br/download/24245/",
+          "data_fonte": "2012-01-13"
+        },
+        {
+          "fato": "Lei Complementar nº 81/2021 (16/12/2021) revisou o valor venal dos lotes do Loteamento Park Gran Reserve para IPTU e o enquadrou na zona 2.",
+          "fonte": "Imprensa Oficial, 20/12/2021, nº 2212 - https://www.indaiatuba.sp.gov.br/download/55632/",
+          "data_fonte": "2021-12-20"
+        },
+        {
+          "fato": "Alterações de coleta domiciliar e inclusão de condomínios fechados, entre eles o Park Gran Reserve, com vigência a partir de 15/07/2026.",
+          "fonte": "Prefeitura/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+          "data_fonte": "2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura/SEMURB - Coleta Domiciliar Urbana",
+          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        },
+        {
+          "nome": "Imprensa Oficial 13/01/2012",
+          "url": "https://www.indaiatuba.sp.gov.br/download/24245/"
+        },
+        {
+          "nome": "Imprensa Oficial 20/12/2021 nº 2212",
+          "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
+        }
+      ],
+      "nao_confirmado": [
+        "decreto e ano de aprovação do loteamento: não localizado em fonte oficial nesta pesquisa",
+        "número final de lotes e área final: não confirmado (os 726 lotes são do EIV de 2012)",
+        "CEPs: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "escola pública em funcionamento dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+        "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 5,
+      "codigos_ativos": [
+        53,
+        150,
+        152,
+        157,
+        167
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
       "bairro": "Jardim Park Meraki",
       "apelidos": [],
       "nome_oficial_prefeitura": "Jardim Park Meraki",
@@ -331,6 +330,84 @@
         191,
         193,
         195
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Jardim Santiago",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "A Prefeitura lista 'Jardim Santhiago' na página de mapas; conferir se é o mesmo. Evidência achada, sem fechar: na Imprensa Oficial de 03/10/2008 o mesmo imóvel (lote 01 da quadra B, Rua Amadeu Schyeinr, 99) é descrito como situado no loteamento 'Jardim Santiago' e, linhas depois, no endereço 'Jardim Santhiago'. Outras páginas da Prefeitura usam 'Jardim Santiago' (Ginásio Municipal, Cata Bagulho 2026). Sem decreto de aprovação ou documento do Cartório, a grafia oficial não foi resolvida aqui e o mapa não deve ser afirmado como sendo deste bairro.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [
+        {
+          "cep": "13339-545",
+          "logradouro": "Rua Pedro Virillo, nº 145 — CEP deste endereço/trecho, não CEP único do bairro",
+          "fonte": "Prefeitura de Indaiatuba, Contrato nº 628/24 - https://indaiatuba.sp.gov.br/administracao/contratos/CONT_2024-628.docx?v=7186",
+          "data_fonte": "2024"
+        }
+      ],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Imprensa Oficial de 03/10/2008 descreve o lote 01 da quadra B do loteamento denominado Jardim Santiago, na confluência da Rua Amadeu Schyeinr com a atual Rua 11 de Junho, e o prédio do nº 99 da Rua Amadeu Schyeinr como Jardim Santhiago: as duas grafias no mesmo documento, para o mesmo imóvel.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 03/10/2008, nº 481 - https://indaiatuba.sp.gov.br/download/6397",
+          "data_fonte": "2008-10-03"
+        },
+        {
+          "fato": "A Prefeitura situa o Ginásio Municipal de Esportes na Avenida Visconde de Indaiatuba, 1250 - Jardim Santiago.",
+          "fonte": "Prefeitura de Indaiatuba - Encenação da Paixão de Cristo - https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25329/",
+          "data_fonte": null
+        },
+        {
+          "fato": "No cronograma oficial da Operação Cata Bagulho de 2026 o Jardim Santiago aparece no Setor 07.",
+          "fonte": "Prefeitura de Indaiatuba - Cata Bagulho 2026 - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35011/",
+          "data_fonte": "2026"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 03/10/2008, nº 481",
+          "url": "https://indaiatuba.sp.gov.br/download/6397"
+        },
+        {
+          "nome": "Prefeitura - Ginásio Municipal de Esportes, Jardim Santiago",
+          "url": "https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25329/"
+        },
+        {
+          "nome": "Prefeitura - Cata Bagulho 2026",
+          "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35011/"
+        }
+      ],
+      "nao_confirmado": [
+        "nome oficial/grafia do loteamento (Santiago × Santhiago): não confirmado na fonte consultada sem decreto ou Cartório, apesar da evidência de 2008 registrada na dúvida de nome",
+        "mapa deste bairro na página de mapas: não afirmado, porque a lista traz 'Jardim Santhiago'",
+        "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
+        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 4,
+      "codigos_ativos": [
+        136,
+        163,
+        218,
+        220
       ],
       "conferido_em": "2026-12-20"
     },
@@ -401,6 +478,82 @@
         147,
         180,
         182
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
+      "bairro": "Centro",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": "Centro não foi achado na página de mapas de loteamentos conferida no arquivo, mas a Lista de Loteamentos da Engenharia traz 'BR CENTRO' (e, separado, 'LT CENTRO EMPRESARIAL DE INDAIATUBA', que é outro). Não tratar o Centro como loteamento único aprovado por um decreto sem documento; não afirmar que o mapa dele está na página de mapas.",
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "A Lista de Loteamentos da Engenharia registra 'BR CENTRO', em linha separada de 'LT CENTRO EMPRESARIAL DE INDAIATUBA'. Isto não prova loteamento único, decreto de aprovação nem mapa na página de mapas.",
+          "fonte": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Praça Prudente de Moraes, s/nº, Centro: conhecida como praça dos bancos e praça do coreto; já abrigou prédio da época imperial onde funcionavam Prefeitura, Câmara e cadeia, depois demolido.",
+          "fonte": "Prefeitura de Indaiatuba - Cultura, Parques e Praças - https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Também no Centro, segundo a Prefeitura: Praça Leonor de Barros Camargo, Praça Rui Barbosa (antigo Largo das Caneleiras, com lago com peixes e tartarugas, feira de artesanatos e parquinho) e Praça Dom Pedro II (sede da antiga Escola Estadual Randolfo a partir da década de 1930; hoje conhecida como praça dos ônibus).",
+          "fonte": "Prefeitura de Indaiatuba - Cultura, Parques e Praças - https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Cuidado com o nome: a UBS IX - Centro fica na Rua São Carlos, 585, e a página oficial da Carteira de Saúde põe esse endereço na Vl. Todos os Anos (grafia da fonte; a lista de loteamentos traz VL TODOS OS SANTOS). Nome da unidade não prova que ela fique no bairro Centro, por isso ela não entra como saúde no bairro.",
+          "fonte": "Prefeitura de Indaiatuba - Saúde, Carteira de Saúde - https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/ ; UBS IX Centro - https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-ix-centro/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura - Cultura, Parques e Praças",
+          "url": "https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/"
+        },
+        {
+          "nome": "Prefeitura - Saúde, UBS IX Centro",
+          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-ix-centro/"
+        },
+        {
+          "nome": "Prefeitura - Saúde, Carteira de Saúde",
+          "url": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/"
+        }
+      ],
+      "nao_confirmado": [
+        "limites oficiais do Centro e se é um loteamento único: não confirmado na fonte consultada",
+        "CEP atual de rua em fonte primária dos Correios: não confirmado na fonte consultada",
+        "tipo aberto/fechado: não confirmado na fonte consultada",
+        "decreto e ano de aprovação: não confirmado na fonte consultada",
+        "escola pública em funcionamento dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; escola perto não foi usada)",
+        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
+        "CEPs das demais ruas: não confirmado na fonte consultada; nenhum CEP único do bairro foi afirmado"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        63,
+        185,
+        217
       ],
       "conferido_em": "2026-12-20"
     },
@@ -635,6 +788,88 @@
       "conferido_em": "2026-12-20"
     },
     {
+      "bairro": "Jardim Residencial Veneza",
+      "apelidos": [],
+      "nome_oficial_prefeitura": "Jardim Residencial Veneza",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [
+        {
+          "nome": "EMEB Professora Maria José Arruda Salvadori Martinhão (Complexo Educacional Jardim Residencial Veneza)",
+          "detalhe": "Inaugurada em 2 de março de 2024; 34 salas, até 960 alunos do 1º ao 5º ano do Ensino Fundamental I, 7.255,86 m² em quatro pavimentos, quadra poliesportiva coberta e auditório de 136 lugares. Endereço de rua não confirmado na fonte consultada.",
+          "fonte": "Prefeitura de Indaiatuba - inauguração do Complexo Educacional - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33093/",
+          "data_fonte": "2024-03-02"
+        }
+      ],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "A Prefeitura lista o loteamento como Jardim Residencial Veneza na página de mapas, distinto do Jardim Residencial Nova Veneza, que aparece em item separado. Não confundir os dois.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "Em 2018 leis municipais denominaram ruas do loteamento, entre elas a antiga Rua 3 como Antônio Carlos Borges e a Rua Atílio Pavarina (Lei nº 6.911, de 25 de abril de 2018).",
+          "fonte": "Imprensa Oficial de Indaiatuba, 27/04/2018, edição 1114 - https://www.indaiatuba.sp.gov.br/download/45376/",
+          "data_fonte": "2018-04-27"
+        },
+        {
+          "fato": "Creche Simone Andréa Fortunato, no Jardim Residencial Veneza, foi dada como concluída no balanço da Educação de 2025, com início das atividades previsto para 2026. A fonte consultada não confirma o funcionamento atual; obra concluída/previsão não é serviço confirmado.",
+          "fonte": "Prefeitura de Indaiatuba - Educação, balanço de 2025 - http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35012/",
+          "data_fonte": "2025"
+        },
+        {
+          "fato": "A creche do bairro foi construída na Rua Professora Zoleima Antônio de Almeida, com oito salas e capacidade de até 178 crianças, segundo a Prefeitura ao anunciar a inauguração.",
+          "fonte": "Prefeitura de Indaiatuba - balanço de obras - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34967/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura - inauguração do Complexo Educacional Jardim Residencial Veneza",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33093/"
+        },
+        {
+          "nome": "Prefeitura - Educação, balanço de 2025",
+          "url": "http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35012/"
+        },
+        {
+          "nome": "Imprensa Oficial 27/04/2018, edição 1114",
+          "url": "https://www.indaiatuba.sp.gov.br/download/45376/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs por logradouro: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
+        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
+        "funcionamento atual da Creche Simone Andréa Fortunato: a fonte de 2025 fala em início previsto para 2026, não confirmado na fonte consultada",
+        "endereço de rua da EMEB Professora Maria José Arruda Salvadori Martinhão: não confirmado na fonte consultada"
+      ],
+      "estado": "parcial",
+      "imoveis_ativos": 3,
+      "codigos_ativos": [
+        99,
+        211,
+        213
+      ],
+      "conferido_em": "2026-12-20"
+    },
+    {
       "bairro": "Vila Homero",
       "apelidos": [],
       "nome_oficial_prefeitura": "Vila Homero",
@@ -716,12 +951,14 @@
       "conferido_em": "2026-12-20"
     },
     {
-      "bairro": "Centro",
-      "apelidos": [],
+      "bairro": "Buru",
+      "apelidos": [
+        "Bairro Buru"
+      ],
       "nome_oficial_prefeitura": null,
       "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": "Centro não foi achado na página de mapas de loteamentos conferida no arquivo, mas a Lista de Loteamentos da Engenharia traz 'BR CENTRO' (e, separado, 'LT CENTRO EMPRESARIAL DE INDAIATUBA', que é outro). Não tratar o Centro como loteamento único aprovado por um decreto sem documento; não afirmar que o mapa dele está na página de mapas.",
+      "duvida_nome": null,
       "tipo": null,
       "tipo_fonte": null,
       "decreto_aprovacao": null,
@@ -731,64 +968,121 @@
       "saude_no_bairro": [],
       "fatos_oficiais": [
         {
-          "fato": "A Lista de Loteamentos da Engenharia registra 'BR CENTRO', em linha separada de 'LT CENTRO EMPRESARIAL DE INDAIATUBA'. Isto não prova loteamento único, decreto de aprovação nem mapa na página de mapas.",
-          "fonte": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
-          "data_fonte": null
+          "data_fonte": null,
+          "fato": "A Lista de Loteamentos da Prefeitura traz a entrada 'BR | BURU', em linha separada de 'PQ | CAMPO BONITO'; essa lista não é a página de mapas de loteamentos e não prova decreto, ano nem tipo aberto/fechado.",
+          "fonte": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
         },
         {
-          "fato": "Praça Prudente de Moraes, s/nº, Centro: conhecida como praça dos bancos e praça do coreto; já abrigou prédio da época imperial onde funcionavam Prefeitura, Câmara e cadeia, depois demolido.",
-          "fonte": "Prefeitura de Indaiatuba - Cultura, Parques e Praças - https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/",
-          "data_fonte": null
+          "data_fonte": null,
+          "fato": "A página de História da Prefeitura diz que nos séculos XVIII e XIX há referência aos bairros de Piraí, Itaici, Mato Dentro, Buru e Indaiatuba, e que em 9 de dezembro de 1830 Indaiatuba se tornou sede de Freguesia da Vila de Itu englobando também o bairro Buru.",
+          "fonte": "Prefeitura de Indaiatuba - História - https://vpn.indaiatuba.sp.gov.br/historia/"
         },
         {
-          "fato": "Também no Centro, segundo a Prefeitura: Praça Leonor de Barros Camargo, Praça Rui Barbosa (antigo Largo das Caneleiras, com lago com peixes e tartarugas, feira de artesanatos e parquinho) e Praça Dom Pedro II (sede da antiga Escola Estadual Randolfo a partir da década de 1930; hoje conhecida como praça dos ônibus).",
-          "fonte": "Prefeitura de Indaiatuba - Cultura, Parques e Praças - https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/",
-          "data_fonte": null
+          "data_fonte": null,
+          "fato": "A Prefeitura descreveu o projeto habitacional do Parque Campo Bonito como localizado no bairro Buru, lançado em outubro de 2013; o Parque Campo Bonito aparece hoje como entrada própria na Lista de Loteamentos, por isso escolas e UBS com endereço no Parque Campo Bonito não foram contadas como dentro do Buru.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial sobre o Parque Campo Bonito - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/21426/"
         },
         {
-          "fato": "Cuidado com o nome: a UBS IX - Centro fica na Rua São Carlos, 585, e a página oficial da Carteira de Saúde põe esse endereço na Vl. Todos os Anos (grafia da fonte; a lista de loteamentos traz VL TODOS OS SANTOS). Nome da unidade não prova que ela fique no bairro Centro, por isso ela não entra como saúde no bairro.",
-          "fonte": "Prefeitura de Indaiatuba - Saúde, Carteira de Saúde - https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/ ; UBS IX Centro - https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-ix-centro/",
-          "data_fonte": null
+          "data_fonte": null,
+          "fato": "A página de Projetos em Andamento da Habitação lista o Parque dos Pássaros como em desenvolvimento, no Bairro Buru, em área própria adquirida através do FUNHABIT - Fundo Municipal de Habitação.",
+          "fonte": "Prefeitura de Indaiatuba - Habitação, Projetos em Andamento - https://www.indaiatuba.sp.gov.br/habitacao/programas-habitacionais-/projetos-em-andamento/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "No balanço de 2023 da Secretaria de Habitação, a Prefeitura disse que o projeto Parque dos Pássaros seria implantado em área de 265.393,13 m² adquirida em 2019 no bairro do Buru, por R$ 33 milhões com recursos do Fundo Municipal de Habitação, então em processo licitatório, com apartamentos, casas, lotes urbanizados, lotes comerciais e área de lazer previstos; projeto previsto não é empreendimento pronto.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial da Habitação - https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/32921/"
+        },
+        {
+          "data_fonte": "2021-12-20",
+          "fato": "A Imprensa Oficial de 20 de dezembro de 2021 publicou autorização para alienar, por licitação, áreas a serem desmembradas da gleba 'Gleba A1-02', do patrimônio público, situada no Bairro Buru e descrita na matrícula nº 123.301 do Cartório de Registro de Imóveis do município, destinadas exclusivamente a imóveis de programas habitacionais de interesse social do Governo Federal.",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2212, 20/12/2021 - https://www.indaiatuba.sp.gov.br/download/55632/"
+        },
+        {
+          "data_fonte": "2024-05-15",
+          "fato": "O Decreto nº 15.182, de 10 de maio de 2024, aprovou o Regulamento do Cemitério 'Jardim da Paz', localizado na Avenida Luiz Bruno Petrilli, Bairro Buru; o regulamento diz que a denominação foi atribuída pela Lei Municipal nº 7.984, de 12 de maio de 2023.",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2938, 15/05/2024 - https://www.indaiatuba.sp.gov.br/download/63785/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Em campanha oficial de vacinação contra a raiva, a Prefeitura listou 'Estrada do Saltinho - Bairro Buru' entre os postos rurais; isso é a classificação daquela campanha, não prova de zoneamento de todo o Buru.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial da campanha de vacinação - https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25689/"
+        },
+        {
+          "data_fonte": "2019-04-29",
+          "fato": "Edital oficial de 2019 colocou o B. Buru na área de abrangência de Agente Comunitário de Saúde da UBS Campo Bonito; abrangência não é unidade de saúde dentro do Buru. A página da Saúde dá o endereço da UBS XII - Campo Bonito como Avenida Otília Ferraz de Camargo, 817 - Campo Bonito.",
+          "fonte": "Prefeitura de Indaiatuba - edital de concurso 02/2019 e Saúde UBS XII - https://indaiatuba.sp.gov.br/download/49808/ e https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-xii/"
         }
       ],
       "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
         {
           "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
           "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
         },
         {
-          "nome": "Prefeitura - Cultura, Parques e Praças",
-          "url": "https://vpn.indaiatuba.sp.gov.br/cultura/departamento-de-preservacao-e-memoria/parques-e-pracas/"
+          "nome": "Prefeitura de Indaiatuba - História",
+          "url": "https://vpn.indaiatuba.sp.gov.br/historia/"
         },
         {
-          "nome": "Prefeitura - Saúde, UBS IX Centro",
-          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-ix-centro/"
+          "nome": "Prefeitura de Indaiatuba - Habitação, Projetos em Andamento",
+          "url": "https://www.indaiatuba.sp.gov.br/habitacao/programas-habitacionais-/projetos-em-andamento/"
         },
         {
-          "nome": "Prefeitura - Saúde, Carteira de Saúde",
-          "url": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/"
+          "nome": "Prefeitura de Indaiatuba - notícia oficial da Habitação, balanço de 2023",
+          "url": "https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/32921/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia oficial sobre o Parque Campo Bonito",
+          "url": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/21426/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2212, 20/12/2021",
+          "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2938, 15/05/2024, Decreto nº 15.182/2024",
+          "url": "https://www.indaiatuba.sp.gov.br/download/63785/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação, EMEB Prof.ª Maria Helena da Costa e Silva, endereço no Parque Campo Bonito",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/maria-helena-da-costa-e-silva/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação, EMEB Prof.ª Walda Maria Stocco Prandini, endereço no Parque Campo Bonito",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/walda-maria-stocco-prandini/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Saúde, UBS XII Campo Bonito",
+          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-xii/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - edital de concurso 02/2019, abrangência da UBS Campo Bonito",
+          "url": "https://indaiatuba.sp.gov.br/download/49808/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - campanha de vacinação contra a raiva, postos rurais",
+          "url": "https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25689/"
+        },
+        {
+          "nome": "Correios - Busca CEP oficial",
+          "url": "https://buscacepinter.correios.com.br/app/clique_retire/index.php"
         }
       ],
       "nao_confirmado": [
-        "limites oficiais do Centro e se é um loteamento único: não confirmado na fonte consultada",
-        "CEP atual de rua em fonte primária dos Correios: não confirmado na fonte consultada",
-        "tipo aberto/fechado: não confirmado na fonte consultada",
-        "decreto e ano de aprovação: não confirmado na fonte consultada",
-        "escola pública em funcionamento dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; escola perto não foi usada)",
-        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
-        "CEPs das demais ruas: não confirmado na fonte consultada; nenhum CEP único do bairro foi afirmado"
+        "Nome oficial na página de mapas de loteamentos da Prefeitura: não confirmado na fonte consultada, pois o Buru não estava nessa lista de mapas conferida em 2026-12-20; por isso nome_oficial_prefeitura fica vazio, mesmo havendo 'BR | BURU' na Lista de Loteamentos e 'Bairro Buru' em documentos oficiais.",
+        "Tipo aberto ou fechado: não confirmado na fonte consultada; bairro histórico, projeto habitacional, gleba e posto rural em campanha não provam aberto/fechado.",
+        "Decreto e ano de aprovação de loteamento ou do bairro: não confirmado na fonte consultada.",
+        "CEPs de ruas do Buru nos Correios ou em documento oficial: não confirmado na fonte consultada; nenhum CEP único do bairro foi afirmado.",
+        "Escola pública dentro do Buru: não confirmado na fonte consultada; as EMEBs encontradas têm endereço no Parque Campo Bonito, entrada própria na Lista de Loteamentos, e perto ou na mesma região não é dentro.",
+        "Saúde pública dentro do Buru: não confirmado na fonte consultada; a UBS XII tem endereço no Campo Bonito e o edital de 2019 só prova abrangência, não unidade dentro do Buru.",
+        "Zoneamento atual de todo o Buru, limites, vizinhos e distâncias: não confirmado na fonte consultada."
       ],
       "estado": "parcial",
       "imoveis_ativos": 2,
       "codigos_ativos": [
-        63,
-        185
+        184,
+        219
       ],
-      "conferido_em": "2026-12-20"
+      "conferido_em": "2026-12-21"
     },
     {
       "bairro": "Cidade Nova I",
@@ -1112,163 +1406,6 @@
       "conferido_em": "2026-12-20"
     },
     {
-      "bairro": "Jardim Residencial Veneza",
-      "apelidos": [],
-      "nome_oficial_prefeitura": "Jardim Residencial Veneza",
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": null,
-      "tipo": null,
-      "tipo_fonte": null,
-      "decreto_aprovacao": null,
-      "ano": null,
-      "ceps": [],
-      "escolas_no_bairro": [
-        {
-          "nome": "EMEB Professora Maria José Arruda Salvadori Martinhão (Complexo Educacional Jardim Residencial Veneza)",
-          "detalhe": "Inaugurada em 2 de março de 2024; 34 salas, até 960 alunos do 1º ao 5º ano do Ensino Fundamental I, 7.255,86 m² em quatro pavimentos, quadra poliesportiva coberta e auditório de 136 lugares. Endereço de rua não confirmado na fonte consultada.",
-          "fonte": "Prefeitura de Indaiatuba - inauguração do Complexo Educacional - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33093/",
-          "data_fonte": "2024-03-02"
-        }
-      ],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [
-        {
-          "fato": "A Prefeitura lista o loteamento como Jardim Residencial Veneza na página de mapas, distinto do Jardim Residencial Nova Veneza, que aparece em item separado. Não confundir os dois.",
-          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
-          "data_fonte": null
-        },
-        {
-          "fato": "Em 2018 leis municipais denominaram ruas do loteamento, entre elas a antiga Rua 3 como Antônio Carlos Borges e a Rua Atílio Pavarina (Lei nº 6.911, de 25 de abril de 2018).",
-          "fonte": "Imprensa Oficial de Indaiatuba, 27/04/2018, edição 1114 - https://www.indaiatuba.sp.gov.br/download/45376/",
-          "data_fonte": "2018-04-27"
-        },
-        {
-          "fato": "Creche Simone Andréa Fortunato, no Jardim Residencial Veneza, foi dada como concluída no balanço da Educação de 2025, com início das atividades previsto para 2026. A fonte consultada não confirma o funcionamento atual; obra concluída/previsão não é serviço confirmado.",
-          "fonte": "Prefeitura de Indaiatuba - Educação, balanço de 2025 - http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35012/",
-          "data_fonte": "2025"
-        },
-        {
-          "fato": "A creche do bairro foi construída na Rua Professora Zoleima Antônio de Almeida, com oito salas e capacidade de até 178 crianças, segundo a Prefeitura ao anunciar a inauguração.",
-          "fonte": "Prefeitura de Indaiatuba - balanço de obras - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34967/",
-          "data_fonte": null
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "nome": "Prefeitura - inauguração do Complexo Educacional Jardim Residencial Veneza",
-          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33093/"
-        },
-        {
-          "nome": "Prefeitura - Educação, balanço de 2025",
-          "url": "http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35012/"
-        },
-        {
-          "nome": "Imprensa Oficial 27/04/2018, edição 1114",
-          "url": "https://www.indaiatuba.sp.gov.br/download/45376/"
-        }
-      ],
-      "nao_confirmado": [
-        "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada",
-        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
-        "CEPs por logradouro: não confirmado em fonte primária dos Correios ou oficial acessível nesta pesquisa; nenhum CEP único do bairro foi afirmado",
-        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
-        "funcionamento atual da Creche Simone Andréa Fortunato: a fonte de 2025 fala em início previsto para 2026, não confirmado na fonte consultada",
-        "endereço de rua da EMEB Professora Maria José Arruda Salvadori Martinhão: não confirmado na fonte consultada"
-      ],
-      "estado": "parcial",
-      "imoveis_ativos": 2,
-      "codigos_ativos": [
-        99,
-        211
-      ],
-      "conferido_em": "2026-12-20"
-    },
-    {
-      "bairro": "Jardim Santiago",
-      "apelidos": [],
-      "nome_oficial_prefeitura": null,
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": "A Prefeitura lista 'Jardim Santhiago' na página de mapas; conferir se é o mesmo. Evidência achada, sem fechar: na Imprensa Oficial de 03/10/2008 o mesmo imóvel (lote 01 da quadra B, Rua Amadeu Schyeinr, 99) é descrito como situado no loteamento 'Jardim Santiago' e, linhas depois, no endereço 'Jardim Santhiago'. Outras páginas da Prefeitura usam 'Jardim Santiago' (Ginásio Municipal, Cata Bagulho 2026). Sem decreto de aprovação ou documento do Cartório, a grafia oficial não foi resolvida aqui e o mapa não deve ser afirmado como sendo deste bairro.",
-      "tipo": null,
-      "tipo_fonte": null,
-      "decreto_aprovacao": null,
-      "ano": null,
-      "ceps": [
-        {
-          "cep": "13339-545",
-          "logradouro": "Rua Pedro Virillo, nº 145 — CEP deste endereço/trecho, não CEP único do bairro",
-          "fonte": "Prefeitura de Indaiatuba, Contrato nº 628/24 - https://indaiatuba.sp.gov.br/administracao/contratos/CONT_2024-628.docx?v=7186",
-          "data_fonte": "2024"
-        }
-      ],
-      "escolas_no_bairro": [],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [
-        {
-          "fato": "Imprensa Oficial de 03/10/2008 descreve o lote 01 da quadra B do loteamento denominado Jardim Santiago, na confluência da Rua Amadeu Schyeinr com a atual Rua 11 de Junho, e o prédio do nº 99 da Rua Amadeu Schyeinr como Jardim Santhiago: as duas grafias no mesmo documento, para o mesmo imóvel.",
-          "fonte": "Imprensa Oficial de Indaiatuba, 03/10/2008, nº 481 - https://indaiatuba.sp.gov.br/download/6397",
-          "data_fonte": "2008-10-03"
-        },
-        {
-          "fato": "A Prefeitura situa o Ginásio Municipal de Esportes na Avenida Visconde de Indaiatuba, 1250 - Jardim Santiago.",
-          "fonte": "Prefeitura de Indaiatuba - Encenação da Paixão de Cristo - https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25329/",
-          "data_fonte": null
-        },
-        {
-          "fato": "No cronograma oficial da Operação Cata Bagulho de 2026 o Jardim Santiago aparece no Setor 07.",
-          "fonte": "Prefeitura de Indaiatuba - Cata Bagulho 2026 - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35011/",
-          "data_fonte": "2026"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "nome": "Imprensa Oficial 03/10/2008, nº 481",
-          "url": "https://indaiatuba.sp.gov.br/download/6397"
-        },
-        {
-          "nome": "Prefeitura - Ginásio Municipal de Esportes, Jardim Santiago",
-          "url": "https://indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/25329/"
-        },
-        {
-          "nome": "Prefeitura - Cata Bagulho 2026",
-          "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35011/"
-        }
-      ],
-      "nao_confirmado": [
-        "nome oficial/grafia do loteamento (Santiago × Santhiago): não confirmado na fonte consultada sem decreto ou Cartório, apesar da evidência de 2008 registrada na dúvida de nome",
-        "mapa deste bairro na página de mapas: não afirmado, porque a lista traz 'Jardim Santhiago'",
-        "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada",
-        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
-        "escola pública dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)",
-        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência)"
-      ],
-      "estado": "parcial",
-      "imoveis_ativos": 2,
-      "codigos_ativos": [
-        136,
-        163
-      ],
-      "conferido_em": "2026-12-20"
-    },
-    {
       "bairro": "Jardins do Império",
       "apelidos": [],
       "nome_oficial_prefeitura": "Jardins do Império",
@@ -1513,27 +1650,118 @@
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
-      "escolas_no_bairro": [],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "ceps": [
+        {
+          "cep": "13332-053",
+          "fonte": "https://transparencia.educacao.sp.gov.br/Home/DetalhesEscola?codesc=909415",
+          "rua": "Rua Ricieri Delboni, 330 (CEP deste endereço/rua, não CEP único do bairro)"
+        }
       ],
-      "estado": "pendente",
+      "escolas_no_bairro": [
+        {
+          "data_fonte": "10/2026",
+          "endereco": "Rua Ricieri Delboni, 330 - Parque Residencial Indaia, CEP 13332-053",
+          "fonte": "https://transparencia.educacao.sp.gov.br/Home/DetalhesEscola?codesc=909415",
+          "nome": "Escola Estadual Carlos Tancler Professor (CIE 909415)"
+        },
+        {
+          "data_fonte": null,
+          "endereco": "Rua Ricieri Delboni, 310 - Parque Residencial Indaiá",
+          "fonte": "https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/26498/",
+          "nome": "EMEB Prof. Antonio Luiz Balaminuti"
+        },
+        {
+          "data_fonte": null,
+          "endereco": "Rua José Fanger, s/n° - Parque Residencial Indaiá",
+          "fonte": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/",
+          "nome": "EMEB / Creche Prof.ª Joanna Gurgel"
+        }
+      ],
+      "saude_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Rua Cristiano Selleguin, 139",
+          "fonte": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-pq.-indaia/",
+          "nome": "Unidade Básica de Saúde - Parque Indaiá (UBS Parque Residencial Indaiá)"
+        }
+      ],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na lista de mapas de loteamentos da Prefeitura consta como 'Parque Residencial Indaia' (sem acento); a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis. Na mesma lista constam, como itens separados, 'Jardim Nova Indaiá' e 'Parque Barnabé'. Nas notícias oficiais da Prefeitura a grafia usada é 'Parque Residencial Indaiá', com acento.",
+          "fonte": "Prefeitura de Indaiatuba - Engenharia, Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2011-06",
+          "fato": "Estudo do SAAE lista 'Loteamento Parque Residencial Indaiá', processo administrativo nº 4.678/1978, com 571 lotes/unidades. É número de processo administrativo, não decreto de aprovação.",
+          "fonte": "SAAE Indaiatuba - Estudo de ampliação do sistema de abastecimento de água, junho de 2011 - https://saae.sp.gov.br/wp-content/uploads/2019/07/Sistema-de-água-MD-BV_rev1.pdf"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A EMEB Prof. Antonio Luiz Balaminuti consta na página de Ensino Fundamental da Prefeitura na Rua Ricieri Delboni, 310, atendimento de segunda a sexta, das 7h às 16h; outra página oficial da Prefeitura situa esse mesmo endereço no Parque Residencial Indaiá.",
+          "fonte": "Prefeitura de Indaiatuba - Educação - https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/antonio-luiz-balaminuti/"
+        },
+        {
+          "data_fonte": "10/2026",
+          "fato": "A escola estadual Carlos Tancler Professor tinha, na atualização de 10/2026 da Secretaria da Educação do Estado, 518 estudantes e 16 turmas, de anos finais e ensino médio.",
+          "fonte": "SEE-SP / SEDUC - Transparência Educação - https://transparencia.educacao.sp.gov.br/Home/DetalhesEscola?codesc=909415"
+        },
+        {
+          "data_fonte": "2026",
+          "fato": "Nos primeiros meses de 2026 a Prefeitura relatou no bairro: sistema binário de trânsito em janeiro nas ruas Ricieri Delboni e Antônio Gaspar Filho; recapeamento finalizado em maio, 1,2 km e 9.700 m2, em trechos das ruas Ricieri Delboni, Antônio Gaspar Filho, José Fanger, Francisco Batista Arvani e Vitório Arvani; 22 novos postes de iluminação LED e nova iluminação do campo de futebol; Praça Darcy Ventaroli no cruzamento das ruas José Fanger e Pedro Batista Apolinário. A duplicação da Estrada Dr. Rafael Elias José Aun estava em andamento desde abril, segundo a mesma notícia - obra em andamento, não obra concluída.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35591/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "SAAE Indaiatuba - Estudo de ampliação do sistema de abastecimento de água (junho de 2011)",
+          "url": "https://saae.sp.gov.br/wp-content/uploads/2019/07/Sistema-de-água-MD-BV_rev1.pdf"
+        },
+        {
+          "nome": "SEE-SP / SEDUC - Transparência Educação, Carlos Tancler Professor",
+          "url": "https://transparencia.educacao.sp.gov.br/Home/DetalhesEscola?codesc=909415"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação, EMEB Prof. Antonio Luiz Balaminuti",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/antonio-luiz-balaminuti/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia oficial, ecoponto do Parque Residencial Indaiá",
+          "url": "https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/26498/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação Infantil, Unidades Escolares",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Saúde, UBS Pq. Indaiá",
+          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-pq.-indaia/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia oficial, melhorias no Parque Residencial Indaiá em 2026",
+          "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35591/"
+        }
+      ],
+      "nao_confirmado": [
+        "Tipo aberto ou fechado: não confirmado na fonte consultada - nenhum documento primário consultado prova portaria, fechamento ou bairro aberto.",
+        "Decreto e ano de aprovação do loteamento: não confirmado na fonte consultada. O SAAE cita apenas o processo administrativo nº 4.678/1978, que não é decreto de aprovação; por isso o ano de aprovação ficou vazio.",
+        "CEPs das demais ruas do bairro: não confirmado na fonte consultada. Só foi confirmado em documento oficial o CEP do endereço Rua Ricieri Delboni, 330; não existe CEP único afirmado aqui.",
+        "Grafias divergentes nas fontes oficiais: mapas da Prefeitura 'Parque Residencial Indaia' sem acento e notícias 'Parque Residencial Indaiá' com acento; EMEB 'Balaminuti' na página da Educação e 'Balaminutti' em notícias da Prefeitura; rua da UBS 'Cristiano Selleguin' na página da Saúde e 'Christiano Seleguin' em notícia de trânsito. Grafia definitiva em documento de registro: não confirmado na fonte consultada.",
+        "Número da UBS: a página atual da Saúde diz Rua Cristiano Selleguin, 139; notícias antigas da Prefeitura citaram o PSF Parque Indaiá no nº 33 da mesma rua, no Parque Residencial Indaiá. A página atual da UBS não traz o nome do bairro depois do endereço; a ligação com o bairro vem do nome da unidade e das notícias oficiais. Mudança ou correção de número: não confirmado na fonte consultada.",
+        "Distâncias, bairros vizinhos e limites do loteamento: não confirmado na fonte consultada.",
+        "Não confundir: 'Jardim Nova Indaiá' e 'Parque Barnabé' são itens separados na lista de mapas da Prefeitura; nenhum dado deles foi usado aqui."
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 2,
       "codigos_ativos": [
         17,
         83
       ],
-      "conferido_em": null
+      "conferido_em": "2026-12-21"
     },
     {
       "bairro": "Parque da Grama",
@@ -1546,27 +1774,111 @@
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
+      "ceps": [
+        {
+          "cep": "13347-417",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Paulo Arlindo Tachinardi (denominação antiga 1)"
+        },
+        {
+          "cep": "13347-410",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Alameda Comendador Dr. Santoro Mirone (na tabela: AL SANTORO MIRONE, COMENDADOR DR.; também lançada com a referência 02 (IDT 368 - Indaiá-Cabreúva))"
+        },
+        {
+          "cep": "13347-413",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "RUA 2 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        },
+        {
+          "cep": "13347-411",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "ET 3 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        },
+        {
+          "cep": "13347-416",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "RUA 3 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        },
+        {
+          "cep": "13347-414",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "RUA 4 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        },
+        {
+          "cep": "13347-412",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "ET 5 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        },
+        {
+          "cep": "13347-415",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "RUA 6 (como consta na tabela do Cadastro; a extração não distingue se o número é denominação atual ou antiga)"
+        }
+      ],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "É loteamento, não parque de lazer, nas fontes oficiais consultadas: a lista de loteamentos da Prefeitura traz PQ - GRAMA, DA, e o Cadastro Imobiliário traz o loteamento código 58, PARQUE DA GRAMA, com ruas e CEPs por rua; a tabela do Cadastro está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba, Lista de Loteamentos e Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/ e https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2001-09-24",
+          "fato": "A Lei nº 4.067, de 24 de setembro de 2001 (Plano Diretor), art. 5º, incluiu o Parque da Grama entre os loteamentos isolados da área urbana, ao lado de Vale do Sol e Estância Hidromineral Santa Elisa; o anexo descreve o perímetro AU-03 a partir da divisa do Loteamento Parque da Grama com a Estrada Municipal Indaiá-Cabreúva, IDT 368, passando pela Estrada Três e pela Estrada Dois, com área de 0,330 km2. É documento de 2001, não prova da situação atual.",
+          "fonte": "Prefeitura de Indaiatuba, Lei nº 4.067/2001 - https://www.indaiatuba.sp.gov.br/download/20"
+        },
+        {
+          "data_fonte": "2010-10-22",
+          "fato": "A Lei Complementar nº 09, de 22 de outubro de 2010, manteve o Parque da Grama entre os loteamentos isolados da área urbana e descreveu o perímetro AU-03 com os mesmos marcos (Estrada Municipal Indaiá-Cabreúva, IDT 368, Estrada Três e Estrada Dois), mas com área de 0,371 km2.",
+          "fonte": "Prefeitura de Indaiatuba, Lei Complementar nº 09/2010 - https://www.indaiatuba.sp.gov.br/download/18110/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Notícia oficial da Prefeitura sobre a liberação de verba para construção de UBS na Vila Florença, região de Itaici, diz que a unidade atenderia, entre outros bairros, o Parque da Grama. A UBS anunciada fica na Vila Florença, não dentro do Parque da Grama, e a notícia trata de obra a construir, sem data exibida na página consultada.",
+          "fonte": "Prefeitura de Indaiatuba, notícias - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/14345/reinaldo-nogueira-assina-liberacao-de-verba-para-construcao-de-ubs-no-itaici"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Lei nº 4.067, de 24 de setembro de 2001",
+          "url": "https://www.indaiatuba.sp.gov.br/download/20"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Lei Complementar nº 09, de 22 de outubro de 2010",
+          "url": "https://www.indaiatuba.sp.gov.br/download/18110/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia da UBS na Vila Florença, região de Itaici",
+          "url": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/14345/reinaldo-nogueira-assina-liberacao-de-verba-para-construcao-de-ubs-no-itaici"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto; menção isolada a condomínio em indicação de vereador não foi tratada como prova)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas na Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no Parque da Grama; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a UBS citada pela Prefeitura é na Vila Florença e atenderia a região; isso não prova inexistência de unidade no bairro)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "denominação atual das vias numeradas: não confirmado na fonte consultada, porque a extração da tabela não distingue denominação atual de denominação antiga nessas linhas",
+        "parque ou área de lazer chamada Parque da Grama: não confirmado na fonte consultada; nas fontes oficiais consultadas o nome designa o loteamento",
+        "área atual do perímetro AU-03: documentos oficiais divergem (0,330 km2 na Lei nº 4.067/2001 e 0,371 km2 na Lei Complementar nº 09/2010, com os mesmos marcos); não usar nenhuma das duas como área atual sem documento vigente"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 2,
       "codigos_ativos": [
         28,
         79
       ],
-      "conferido_em": null
+      "conferido_em": "2026-12-21"
     },
     {
       "bairro": "Quinta do Lago",
@@ -1582,24 +1894,79 @@
       "ceps": [],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como tipo LT, nome QUINTA DO LAGO",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Loteamento Quinta do Lago; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-24",
+          "fato": "Lei nº 8.512, de 15 de junho de 2026, em sua redação original publicada na Imprensa Oficial nº 3632, de 24 de junho de 2026, denominou Antônio Bueno a então Rua 20 do Loteamento Quinta do Lago. Ressalva: o Projeto de Lei nº 125/2026, que altera o artigo 1º dessa lei, foi aprovado na sessão de 10 de agosto de 2026 segundo ata da Câmara, e o texto da alteração não foi recuperado nas fontes consultadas; portanto a denominação da Rua 20 não está confirmada como vigente",
+          "fonte": "Imprensa Oficial de Indaiatuba - http://www.indaiatuba.sp.gov.br/download/72707/"
+        },
+        {
+          "data_fonte": "2026-08-10",
+          "fato": "Ata da 20ª Sessão Ordinária da Câmara, em 10 de agosto de 2026, registra aprovado por unanimidade o Projeto de Lei nº 125/2026, que altera o artigo 1º da Lei nº 8.512/2026 sobre logradouro no Loteamento Quinta do Lago",
+          "fonte": "Câmara Municipal de Indaiatuba - https://sapl.indaiatuba.sp.leg.br/sapl_documentos/ata_sessao/387_ata_sessao.pdf?1791133211.822275"
+        },
+        {
+          "data_fonte": "2024-09-30",
+          "fato": "Projeto de Lei nº 116/2024, que denomina Ana Benite Latorre logradouro do Loteamento Quinta do Lago, consta com tramitação de proposição transformada em lei em 30 de setembro de 2024",
+          "fonte": "Câmara Municipal de Indaiatuba - https://sapl.indaiatuba.sp.leg.br/sapl_documentos/materia/tramitacao/88619_tram.pdf?1733458958.66"
+        },
+        {
+          "data_fonte": "2024-08-05",
+          "fato": "Ata da 19ª Sessão Ordinária da Câmara, em 5 de agosto de 2024, registra aprovados os Projetos de Lei nº 89/2024 e nº 90/2024, de denominação de Rua Suely Maria Packer Jacomino e Rua Lucas Lofrano, logradouros do loteamento Quinta do Lago",
+          "fonte": "Câmara Municipal de Indaiatuba - https://sapl.indaiatuba.sp.leg.br/sapl_documentos/ata_sessao/303_ata_sessao.pdf?1724484761.33"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial de Indaiatuba nº 3632, 24/06/2026",
+          "url": "http://www.indaiatuba.sp.gov.br/download/72707/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Ata 20ª Sessão Ordinária 10/08/2026",
+          "url": "https://sapl.indaiatuba.sp.leg.br/sapl_documentos/ata_sessao/387_ata_sessao.pdf?1791133211.822275"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - PL 116/2024 tramitação",
+          "url": "https://sapl.indaiatuba.sp.leg.br/sapl_documentos/materia/tramitacao/88619_tram.pdf?1733458958.66"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Ata 19ª Sessão Ordinária 05/08/2024",
+          "url": "https://sapl.indaiatuba.sp.leg.br/sapl_documentos/ata_sessao/303_ata_sessao.pdf?1724484761.33"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado não confirmado na fonte consultada: nenhum decreto de loteamento fechado ou lei de concessão de uso das vias foi localizado nas fontes primárias consultadas",
+        "decreto e ano de aprovação do loteamento não confirmados na fonte consultada",
+        "CEPs de ruas não confirmados na fonte consultada: busca nos Correios não retornou resultado indexado e nenhum documento oficial consultado trouxe CEP de rua do bairro",
+        "escola pública dentro do bairro não confirmada na fonte consultada, em buscas na Prefeitura e na SEE-SP",
+        "saúde pública dentro do bairro não confirmada na fonte consultada, em buscas na Prefeitura",
+        "texto vigente do artigo 1º da Lei nº 8.512/2026 após o Projeto de Lei nº 125/2026 não confirmado na fonte consultada"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 2,
       "codigos_ativos": [
         144,
         146
       ],
-      "conferido_em": null
+      "conferido_em": "2026-12-21"
     },
     {
       "bairro": "Residencial Evidências",
@@ -1615,24 +1982,65 @@
       "ceps": [],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Consta como \"Residencial Evidências\" na lista de mapas de loteamentos da Prefeitura de Indaiatuba; a página avisa que os mapas têm caráter meramente informativo e prevalecem as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos - https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2021-12-20",
+          "fato": "Na Imprensa Oficial nº 2212, de 20 de dezembro de 2021, ato datado de 16 de dezembro de 2021 revisou, para fins de IPTU, o valor venal dos lotes do \"Loteamento Residencial Evidências\" para R$ 222,64 por m² e o enquadrou na zona 1 do Anexo II de zoneamento dos imóveis urbanos para fatores de depreciação do valor venal. Isso não é o decreto nem o ano de aprovação do loteamento.",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2212 - https://www.indaiatuba.sp.gov.br/download/55632/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Notícia da Prefeitura, sem data visível na página consultada, informou ajuste experimental da linha 304 a partir de 06/05, sem ano indicado na página: o itinerário segue do Terminal Central até o Residencial Evidências, continua pela rodovia Lix da Cunha até próximo à portaria do Jardins do Golfe, retorna ao Residencial Evidências e segue até o Casablanca.",
+          "fonte": "Prefeitura de Indaiatuba - Departamento de Transporte anuncia mudanças nas linhas 304 e 317 - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33286/"
+        },
+        {
+          "data_fonte": "2026-04-01",
+          "fato": "A Indicação nº 730/2026 da Câmara Municipal, de 1 de abril de 2026, pediu serviços de zeladoria e manutenção na região da Rodovia Lix da Cunha, nas proximidades do Residencial Evidências. É um pedido legislativo, não prova de serviço executado.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Matéria Legislativa 730/2026 - https://sapl.camaraindaiatuba.sp.gov.br/relatorios/50808/etiqueta-materia-legislativa"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos",
+          "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa Oficial nº 2212, 20/12/2021",
+          "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Departamento de Transporte anuncia mudanças nas linhas 304 e 317",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33286/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - SAPL, Matéria Legislativa 730/2026",
+          "url": "https://sapl.camaraindaiatuba.sp.gov.br/relatorios/50808/etiqueta-materia-legislativa"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação, Unidades Escolares do Ensino Fundamental",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+        }
+      ],
+      "nao_confirmado": [
+        "Tipo aberto ou fechado: não confirmado na fonte consultada em documento oficial.",
+        "Decreto de aprovação do loteamento: não confirmado na fonte consultada.",
+        "Ano de aprovação do loteamento: não confirmado na fonte consultada.",
+        "CEPs de ruas nos Correios ou em documento oficial: não confirmado na fonte consultada.",
+        "Escola pública dentro do bairro: não confirmado na fonte consultada.",
+        "Unidade pública de saúde dentro do bairro: não confirmado na fonte consultada."
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 2,
       "codigos_ativos": [
         173,
         174
       ],
-      "conferido_em": null
+      "conferido_em": "2026-12-21"
     },
     {
       "bairro": "Residencial Milano",
@@ -1834,40 +2242,6 @@
       "conferido_em": null
     },
     {
-      "bairro": "Buru",
-      "apelidos": [
-        "Bairro Buru"
-      ],
-      "nome_oficial_prefeitura": null,
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": null,
-      "tipo": null,
-      "tipo_fonte": null,
-      "decreto_aprovacao": null,
-      "ano": null,
-      "ceps": [],
-      "escolas_no_bairro": [],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
-      ],
-      "estado": "pendente",
-      "imoveis_ativos": 1,
-      "codigos_ativos": [
-        184
-      ],
-      "conferido_em": null
-    },
-    {
       "bairro": "Carlos Aldrovandi",
       "apelidos": [
         "Núcleo Residencial Professor Doutor Carlos Aldrovandi"
@@ -1998,10 +2372,8 @@
       "conferido_em": null
     },
     {
-      "bairro": "Cidade Nova",
-      "apelidos": [
-        "Bairro Cidade Nova"
-      ],
+      "bairro": "Cidade Nova II",
+      "apelidos": [],
       "nome_oficial_prefeitura": null,
       "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
@@ -2027,7 +2399,7 @@
       "estado": "pendente",
       "imoveis_ativos": 1,
       "codigos_ativos": [
-        200
+        216
       ],
       "conferido_em": null
     },
@@ -2060,6 +2432,38 @@
       "imoveis_ativos": 1,
       "codigos_ativos": [
         131
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Beija Flor",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        214
       ],
       "conferido_em": null
     },
@@ -2352,6 +2756,38 @@
       "conferido_em": null
     },
     {
+      "bairro": "Jardim Morumbi",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        221
+      ],
+      "conferido_em": null
+    },
+    {
       "bairro": "Jardim Park Real",
       "apelidos": [],
       "nome_oficial_prefeitura": "Jardim Park Real",
@@ -2508,6 +2944,38 @@
       "imoveis_ativos": 1,
       "codigos_ativos": [
         205
+      ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Jardim Residencial Belle Vista",
+      "apelidos": [],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 1,
+      "codigos_ativos": [
+        215
       ],
       "conferido_em": null
     },
@@ -3704,6 +4172,38 @@
       "codigos_ativos": [
         89
       ],
+      "conferido_em": null
+    },
+    {
+      "bairro": "Cidade Nova",
+      "apelidos": [
+        "Bairro Cidade Nova"
+      ],
+      "nome_oficial_prefeitura": null,
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "duvida_nome": null,
+      "tipo": null,
+      "tipo_fonte": null,
+      "decreto_aprovacao": null,
+      "ano": null,
+      "ceps": [],
+      "escolas_no_bairro": [],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [],
+      "fontes": [],
+      "nao_confirmado": [
+        "tipo",
+        "decreto_aprovacao",
+        "ano",
+        "ceps",
+        "escolas_no_bairro",
+        "saude_no_bairro",
+        "fatos_oficiais"
+      ],
+      "estado": "pendente",
+      "imoveis_ativos": 0,
+      "codigos_ativos": [],
       "conferido_em": null
     },
     {

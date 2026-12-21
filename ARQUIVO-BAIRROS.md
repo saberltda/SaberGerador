@@ -75,3 +75,15 @@ Esperança. Centro e Cidade Nova I estão na Lista de Loteamentos
 `nome_oficial_prefeitura` continua vazio para a pauta não afirmar mapa
 que não foi achado. Santiago × Santhiago: a Imprensa Oficial de 2008
 usa as duas grafias para o mesmo imóvel; dúvida mantida sem decreto.
+
+Atualização 2026-12-21 (lote 5): 26 parciais, 67 pendentes, de 93.
+Entraram Buru, Parque Residencial Indaiá, Parque da Grama, Quinta do
+Lago e Residencial Evidências. Buru é bairro histórico amplo (BR BURU
+na Lista, fora da página de mapas; escolas e UBS do Campo Bonito não
+são dele). Parque Residencial Indaiá tem 3 escolas públicas e UBS
+provadas dentro. Parque da Grama é loteamento isolado (leis de 2001 e
+2010, áreas divergentes) com CEP por rua do Cadastro. Quinta do Lago
+e Residencial Evidências: nenhum documento oficial consultado provou
+aberto/fechado, decreto ou CEP — tipo ficou vazio, mesmo com o
+sorteio dizendo condomínio fechado (sem prova de erro, sorteio não
+foi mexido).

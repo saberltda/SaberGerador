@@ -308,7 +308,7 @@ with col_acoes:
 
     st.info("💡 **Como usar:** cole a pauta inteira na inteligência "
             "artificial de sua preferência. Ela já leva as regras de hoje — "
-            "linguagem simples, fato só com fonte, datas reais, cartão do "
+            ficha com faixa de preço, termos do mercado, datas reais, cartão do "
             "meio, lista viva e captura no fim. Antes de publicar, confira "
             "as fontes e olhe a página gerada.")
 

@@ -275,3 +275,22 @@ def test_arquivo_bairros_e_mapa_oficial():
         if not (ficha and ficha.get("nome_oficial_prefeitura")):
             # sem nome na lista, nunca afirmar que o mapa dele esta la
             assert "O mapa oficial do loteamento está" not in md
+
+
+def test_linha_editorial_2026_12_21():
+    # Diego, 2026-12-21, apos a auditoria da madrugada: ficha antes do
+    # texto, um publico, termos do mercado intocaveis, faixa no corpo,
+    # estrutura livre, teste da vergonha. A regra velha nao volta.
+    for seed in range(20):
+        md = gerar_md(seed, "2026-12-21", [])[0]
+        for trecho in ["Ficha obrigatória", "Um texto, um público",
+                       "Termos do mercado intocáveis", "condomínio fechado",
+                       "faixa de preço real e datada", "Estrutura livre",
+                       "Teste da vergonha", "experiência local declarada",
+                       "Jardim Veneza e Jardim Nova Veneza são bairros vizinhos",
+                       "no máximo 3 itens", "Fonte não é relevância"]:
+            assert trecho in md, (seed, trecho)
+        for velha in ["primeira casa, cansada", "cena que dói",
+                      "O que conferir, com hora marcada",
+                      "Para quem não serve` — sempre", "3 a 6 passos"]:
+            assert velha not in md, (seed, velha)

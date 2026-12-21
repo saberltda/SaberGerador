@@ -379,30 +379,27 @@ imoveis:
   whatsapp: "Olá! Li o artigo do blog da Imobiliária Saber e quero saber mais."
 ---
 
-[[Abertura: cena reconhecível, sem imóvel específico e sem caso inventado.]]
+[[Resposta à pergunta do título nas três primeiras linhas, com posição
+de corretor e a faixa de preço datada quando for texto de lugar. Sem
+imóvel específico e sem caso inventado.]]
 
-## [[Título específico da dúvida ou do problema]]
+## [[Título específico do assunto real]]
 
-[[Ideia errada corrigida + fatos conferidos.]]
+[[O que a pessoa ganha primeiro: preço, metragem, taxa de condomínio,
+ruas e critérios da faixa dela, com os fatos da ficha.]]
 
-## [[Título específico dos dois lados]]
+## [[Outro título do assunto, só se o texto pedir]]
 
-[[O que a pessoa ganha e o que perde, dos dois lados.]]
-
-## Para quem não serve
-
-[[Casos concretos, com respeito.]]
-
-## O que conferir, com hora marcada
-
-[[3 a 6 passos observáveis que a pessoa consegue fazer.]]
+[[Estrutura livre (passo 4.5): risco uma vez, corte real e conferência
+só quando existirem. Nenhuma seção é obrigatória.]]
 
 Imobiliária Saber (CRECI/SP 37538-J)
 ```
 
 Os títulos `[[...]]` são função, não texto pronto: escreva títulos do
-assunto real e varie a forma. Só "Para quem não serve" e "O que
-conferir, com hora marcada" são fixos. Ajuste `title`, `category` e
+assunto real e varie a forma. Nenhuma seção é fixa — "Para quem não
+serve" só com corte real, conferência no máximo 3 itens, e o formato
+não repete o do texto anterior. Ajuste `title`, `category` e
 `imoveis:` ao resultado da pesquisa, dentro das regras desta pauta.
 `publishDate` no molde é a data da pauta; aplique a regra 5.4 antes de
 entregar. Página de privacidade não sai deste gerador.
@@ -487,7 +484,11 @@ def _secao_bairro(b):
                "corpo (não é convite, não conta como imóvel): " + frase +
                " Acrescente, com palavras do dia a dia, o aviso da própria "
                "Prefeitura: o mapa é para consultar, e o papel que vale é o "
-               "do Cartório de Registro de Imóveis. Nunca copie o mapa como "
+               "do Cartório de Registro de Imóveis. É serviço, não é o "
+               "assunto nem o fecho do texto, e não substitui preço nem "
+               "opinião. Fato do arquivo acima (escola, saúde, fato oficial) "
+               "só entra se for critério real da faixa daquele texto e "
+               "mudar a decisão. Nunca copie o mapa como "
                "imagem, nunca meça distância nele e nunca tire dele escola, "
                "posto de saúde ou CEP sem outra fonte."]
     return "\n".join(linhas) + "\n"
@@ -539,6 +540,9 @@ Depois do status, nesta ordem:
    grave exatamente esse conteúdo e informe o caminho no lugar do bloco.
 3. `## CONFERÊNCIA` — fora do artigo, com estes itens e nenhum ensaio:
    - `tipo:` novo ou revisão, com o endereço encontrado no passo 4.1;
+   - `ficha:` os cinco itens do passo 4.2 (faixa de preço datada e base
+     dela, quem compra ali, frase da busca, imóveis nossos ou objetivo
+     de captação, três fatos locais);
    - `fontes:` tabela `Afirmação | Fonte (nome + URL) | Data da fonte |
      Conferido em`, uma linha por afirmação factual ou número do artigo;
    - `lista viva:` recorte usado (bairros e, se houver, `secoes`,
@@ -600,30 +604,49 @@ palavras do título-base (inclusive `site:saber.imb.br/blog`).{lista_local}
 Lista pública de imóveis, para o recorte da seção 6:
 https://saber.imb.br/blog/tabela-conferida/
 
-### 4.2 Compatibilidade tema × lugar
+### 4.2 Ficha obrigatória e compatibilidade tema × lugar
 
-Pesquise o lugar antes de escrever. O gate passa apenas se os três
-forem verdade: (a) há fato específico do lugar, com fonte, ligado ao
-problema; (b) o artigo responde à dúvida sem atribuir ao lugar
-característica não provada; (c) trocar o nome do bairro quebraria o
-texto — texto genérico com nome colado não passa.
+Pesquise o lugar antes de escrever e monte a ficha, com os cinco itens:
+(1) faixa de preço real e datada do lugar ou do assunto, com a base
+(nossos imóveis conferidos no dia, tabela da empresa, ou pesquisa de
+mercado do dia registrada — anúncio solto de concorrente não prova
+preço sozinho); (2) quem compra ali de verdade; (3) a frase exata que
+essa pessoa digita no Google; (4) imóveis nossos que o bloco de baixo
+vai mostrar, ou o objetivo de captação; (5) três fatos que só quem
+trabalha em Indaiatuba sabe. Faltou um: `BLOQUEADO` — a pauta morre ou
+vira pesquisa, nunca texto genérico.
+
+Além da ficha, o gate passa apenas se os três forem verdade: (a) há
+fato específico do lugar, com fonte ou experiência local declarada,
+ligado ao problema; (b) o artigo responde à dúvida sem atribuir ao
+lugar característica não provada; (c) trocar o nome do bairro
+quebraria o texto — texto genérico com nome colado não passa.
 Falhou qualquer um: `BLOQUEADO`, dizendo o que a pesquisa mostrou.
 
 ### 4.3 Fontes, antes da primeira frase
 
-Liste as afirmações de que o artigo precisa e ache a fonte de cada uma.
-Prefira fonte primária: Prefeitura, órgão público, cartório, documento
-ou página oficial da empresa. Notícia e site de terceiro só quando não
-houver primária; anúncio de concorrente não prova preço, obra, distância
-nem característica do bairro. Memória do modelo não é fonte de fato local
-ou atual. Registre nome, URL e data da fonte para a tabela da saída.
+Liste as afirmações de que o artigo precisa e ache a base de cada uma.
+Documento e fonte primária para papel, regra e número oficial;
+experiência local declarada como experiência ("na nossa prática",
+"quem compra ali costuma") é fonte legítima para mercado e rotina —
+nunca experiência inventada, caso ou visita que não aconteceu, nem
+número preciso sem base. Memória do modelo não é fonte de fato local
+ou atual. Registre nome, URL e data da fonte para a tabela da saída;
+experiência entra na tabela como experiência local declarada.
+
+Fonte não é relevância: fato oficial só se mudar a decisão e for atual,
+no máximo um por texto, salvo jurídico. Fora: inauguração, coleta de
+lixo, Ecoponto como atrativo, reservatório do SAAE, pedido de vereador,
+corte de grama, horário de repartição, OMS, guia federal, portaria ou
+decreto velho de enfeite. O link do mapa da seção 3.1 é serviço à parte.
 
 Faltou fonte, decida assim, sem exceção:
 - Afirmação acessória: corte e siga.
-- Afirmação central: reformule como pergunta ou item de "o que conferir",
-  sem afirmar. Se o título ou a utilidade do artigo depender dela,
-  `BLOQUEADO`.
-- Número sem fonte ou sem data: corte o número.
+- Essencial desconhecido (faixa de preço, taxa de condomínio,
+  regulamento, comércio, fato central do título): `BLOQUEADO`.
+  Nunca publique confessando que não sabe nem mande o cliente
+  descobrir; afirmação central não vira pergunta nem item de conferir.
+- Número sem base ou sem data: corte o número.
 - Fontes divergem: use a primária mais recente e registre a divergência
   na conferência. Divergência que muda a decisão e não se resolve: não
   publique o dado; se ele for central, `BLOQUEADO`.
@@ -632,28 +655,35 @@ Faltou fonte, decida assim, sem exceção:
 
 ### 4.4 Título e ângulo
 
-Escreva o título com as palavras que a pessoa procura no Google:
-problema + Indaiatuba ou bairro. Parta do título-base e troque-o se a
-pesquisa mostrar dúvida mais exata. O título promete só o que o artigo
-entrega com fonte. Nome interno do tema nunca vira título ou frase.
+Escreva o título com as palavras que a pessoa procura no Google, a
+frase da ficha: problema ou lugar + Indaiatuba. Palavra proibida não
+veta palavra de busca ("home office", "2 dormitórios", "Viracopos",
+"condomínio fechado" ficam). Parta do título-base e troque-o se a
+ficha mostrar busca mais exata. O título promete só o que o artigo
+entrega. Nome interno do tema nunca vira título ou frase.
 
 ### 4.5 Texto
 
-Use formato e tom dentro desta estrutura; em conflito, a estrutura vence:
+Estrutura livre; nenhum formato repetido em textos seguidos, nenhuma
+seção obrigatória. Formato e tom sorteados são direção, não molde.
+O que vale, em qualquer forma:
 
-1. Abertura com a cena que dói. Cena reconhecível pode; pessoa, caso,
-   fala ou visita inventada como se fosse real, nunca.
-2. Uma ideia errada comum, corrigida sem dar lição e sem a frase
-   "a crença comum de que".
-3. Fatos do lugar e do assunto, com nome real de rua, avenida, parque
-   ou serviço apenas quando a fonte sustentar.
-4. Os dois lados: o que a pessoa ganha e o que perde em cada escolha.
-5. `## Para quem não serve` — sempre, com casos concretos e respeito.
-6. `## O que conferir, com hora marcada` — 3 a 6 passos observáveis,
-   com dia e hora quando isso mudar o resultado. O link do mapa oficial
-   da seção 3.1 entra aqui ou nos fatos do lugar, uma vez só.
-7. No máximo uma frase que fica, e só se vier natural.
-8. Assinatura da seção 6. Nenhum convite escrito por você.
+1. Resposta à pergunta do título nas três primeiras linhas, com
+   posição de corretor. Proibido concluir com "depende" ou "não vamos
+   apontar bairro". Cautela depois da resposta, uma vez, curta.
+2. Começar pelo que a pessoa ganha; risco depois, uma vez. Cena do
+   dia a dia só se for real e daquele público; caso, fala ou visita
+   inventada como se fosse real, nunca.
+3. Dinheiro e lugar nomeados: faixa datada, taxa de condomínio e IPTU
+   havendo, metragem, ruas e bairros reais, critérios da faixa da ficha.
+4. "Para quem não serve" só com corte real daquele lugar ou assunto.
+   Dois lados e ideia errada corrigida são ferramentas, não partes fixas.
+5. Conferência no máximo 3 itens, fazíveis numa visita normal,
+   separando o que o cliente olha do que a Imobiliária Saber confere
+   por ele. Nunca mandar cliente a Prefeitura, cartório, CRECI, porta
+   de vizinho ou telhado; sem terça-feira com relógio nem fecho automático.
+6. O link do mapa oficial da seção 3.1, uma vez só, fora do fecho.
+7. Assinatura da seção 6. Nenhum convite escrito por você.
 
 ### 4.6 Montagem e revisão
 
@@ -666,34 +696,52 @@ confira o texto entregue.
 ### 5.1 Língua
 
 - "Você" e "a gente". Frase curta, uma ideia por frase, um assunto por
-  parágrafo, palavra do dia a dia.
-- Teste de cada frase: pessoa simples, primeira casa, cansada, no
-  celular, entende de primeira e sem procurar palavra? Não: reescreva.
-- Palavra técnica só se a pessoa a encontra na vida real, com a
-  explicação na mesma frase. Inglês só nome próprio e palavra já usada,
-  como WhatsApp. Sigla só a do papel, explicada.
-- Não use no artigo: carteira, estoque, portfólio, ficha do imóvel,
-  recorte, amostra, data de conferência, tabela conferida, unidade
-  (para imóvel), liquidez, ativo ou patrimônio (para casa), custo de
-  carregamento, trade-off, checklist, due diligence, protocolo, vetor,
-  fricção, malha urbana, bolsão, adensamento, mobilidade,
-  infraestrutura sozinha, tipologia, metragem, SPE, CAPEX, ROI,
-  retrofit, flipping, downsizing, smart living, oportunidade única,
-  corre que acaba, grátis, condições comerciais, fluxo de pagamento,
-  mediante, outrossim, todavia, haja vista, o leitor, o consumidor,
-  preço anunciado não é preço de venda. Diga a coisa pelo nome comum.
+  parágrafo. Corretor bom falando com o cliente certo: simples sem
+  infantilizar.
+- Um texto, um público: o teste de leitura é pela pessoa da ficha.
+  Primeira casa só em texto de primeira casa. Se ela precisa reler,
+  reescreva a frase — nunca troque o nome da coisa.
+- Termos do mercado intocáveis, nunca "traduzidos": condomínio fechado,
+  loteamento, taxa de condomínio, portaria 24 horas, recuo, regulamento
+  interno, metragem, m², suíte, dormitório, home office, varanda gourmet,
+  compromisso de compra e venda, matrícula, averbação, habite-se,
+  registro de incorporação, alienação fiduciária, ITBI, IPTU,
+  fotovoltaico, cisterna, unidade. Proibido substituto caseiro: "lugar
+  fechado", "lote fechado", "contrato do sinal", "fio e cano", "chuva
+  guardada", "livro de regras". Termo raro para aquele público se explica
+  uma vez, curto, e segue. Inglês que a pessoa usa ou digita fica; inglês
+  de enfeite (smart living, downsizing, flipping) sai, salvo palavra da busca.
+- Não use no artigo só a palavra de escritório: carteira, estoque,
+  portfólio, recorte, amostra, data de conferência, tabela conferida,
+  custo de carregamento, trade-off, due diligence, vetor, fricção, malha
+  urbana, bolsão, adensamento, SPE, CAPEX, ROI, oportunidade única, corre
+  que acaba, grátis, mediante, outrossim, todavia, haja vista, o leitor,
+  o consumidor, preço anunciado não é preço de venda.
 - Aviso é cuidado, não defesa do escritório. Frase que só protege a
   Imobiliária Saber sai ou vira ajuda para decidir.
 - Sem ironia, medo como ferramenta, São Paulo vilã, aluguel como
-  fracasso, piada com bairro ou dinheiro, e sem fé. Bairro popular
-  recebe o mesmo cuidado que condomínio fechado.
+  fracasso, piada com bairro ou dinheiro, e sem fé. Mesmo cuidado
+  nunca vira mesmo texto: cada faixa com os critérios dela.
 
 ### 5.2 Conteúdo
 
-- Número só se ajudar a decidir, na unidade que a pessoa sente: reais
-  por mês, minutos, metros. Nomeie a fonte em palavras simples no texto
-  quando houver número, regra ou data; nunca marca de máquina como
-  `[cite: ...]`. Tabela só com dados reais e comparáveis, nunca adjetivo.
+- Todo texto de lugar traz dinheiro: faixa de preço real e datada e,
+  havendo, taxa de condomínio e IPTU; metragem, quartos e vagas típicos
+  quando decidirem. Faixa datada pode e deve ir no corpo — imóvel
+  específico é que não vai (seção 5.3). Mínimo local: bairros ou ruas
+  nomeados e um número que decide, ou não publica.
+- Relevância por faixa: UBS, ônibus e escola municipal onde forem
+  critério real; escola particular, hospital, segurança, portaria,
+  lazer, comércio e tempo até Viracopos ou São Paulo onde forem.
+- Nunca deprecie bairro com pedido antigo ou obra pontual: defeito só
+  com verificação atual e datada, pensando no proprietário que lê.
+- Jardim Veneza e Jardim Nova Veneza são bairros vizinhos, basta
+  atravessar a avenida: nunca trate a distância entre eles como
+  problema nem comente isso no texto. Vizinhança real não vira
+  obstáculo inventado em lugar nenhum da cidade.
+- Número só se ajudar a decidir, na unidade que decide: reais, reais
+  por mês, m², minutos. Nunca marca de máquina como `[cite: ...]`.
+  Tabela só com dados reais e comparáveis, nunca adjetivo.
 - Obra: diga que ainda não dá para morar, com mês e ano da empresa em
   destaque. Sem data da empresa, diga exatamente isso. Não chute prazo.
 - IPTU: em Indaiatuba, vários imóveis do
@@ -716,7 +764,8 @@ confira o texto entregue.
 
 - Imóvel atual NUNCA no corpo: nenhum código, preço de casa específica,
   quantidade da lista ou "temos uma casa". Imóvel entra só pela lista
-  viva automática.
+  viva automática. Faixa de preço datada do lugar não é imóvel
+  específico e é obrigatória em texto de lugar.
 - Um convite de WhatsApp no total: o da lista viva automática, mostre
   ela o bairro ou o tema. Se ela não aparecer, nenhum convite substituto.
 - Não cole HTML de captação, formulário, script, botão ou as opções de
@@ -743,16 +792,21 @@ confira o texto entregue.
 ## 7. Gates finais — binários
 
 1. Duplicidade conferida; novo de verdade ou revisão no mesmo endereço.
-2. Tema × lugar passou nos três critérios do passo 4.2.
-3. Toda afirmação factual e todo número estão na tabela de fontes;
-   zero fato sem fonte, caso inventado ou dado da nota interna.
-4. Zero palavra proibida, placeholder, comentário de instrução, marca
-   de citação ou frase que exija releitura.
-5. Estrutura 4.5 completa, incluindo para quem não serve e passos
-   observáveis; título entrega o que promete; link do mapa oficial da
-   Prefeitura presente uma vez, na frase honesta da seção 3.1, com o
-   aviso do cartório; zero fato do bairro fora do arquivo e das fontes.
-6. Zero imóvel e zero convite no corpo; `imoveis:` conforme a seção 6
+2. Ficha completa (cinco itens) e tema × lugar nos três critérios do
+   passo 4.2; o texto usa a ficha, com preço e público nomeados.
+3. Toda afirmação factual e todo número estão na tabela de fontes ou
+   declarados como experiência local; zero fato inventado, essencial
+   desconhecido, fato oficial irrelevante ou dado da nota interna.
+4. Zero palavra de escritório, substituto caseiro de termo do mercado,
+   placeholder, marca de citação ou frase que exija releitura da pessoa
+   da ficha. Termo do mercado e palavra da busca nunca reprovam.
+5. Teste da vergonha: resposta nas três primeiras linhas, sem "depende";
+   faixa datada e número que decide; Diego leria em voz alta para o
+   cliente daquela faixa e para um colega corretor; proprietário do
+   bairro entregaria a casa dele; traz cliente ou proprietário; formato
+   diferente do texto anterior, conferência no máximo 3; link do mapa
+   oficial uma vez, na frase honesta da seção 3.1, fora do fecho.
+6. Zero imóvel específico e zero convite no corpo (faixa datada fica); `imoveis:` conforme a seção 6
    (zero hoje passa; removido só com `L=não e T=não`); nenhum formulário,
    script ou `semCaptacao`.
 7. Frontmatter e datas conforme 5.4 e seção 6; pelo menos 2.500

@@ -3,5 +3,8 @@ formulário antigo, categoria removida, 4 camadas) saíram na reforma
 de 2026-12-20. Elas brigavam com a linha editorial atual.
 
 A regra que vale está dentro da pauta gerada por src/gerador.py,
-tirada da linha editorial do blog da Imobiliária Saber de 19/12/2026.
+tirada da linha editorial do blog da Imobiliária Saber de 21/12/2026
+(~/workspace/saber-email/linha-editorial-blog.md: ficha antes do texto,
+um público por texto, termos do mercado intocáveis, faixa de preço
+no corpo, estrutura livre, teste da vergonha).
 Um lugar só, para não existirem duas verdades.

@@ -25,5 +25,70 @@
     "formato": "Os dois lados",
     "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
     "resultado": "revisao publicada PR 37, mesmo endereco Monte Verde"
+  },
+  {
+    "data": "2026-12-21",
+    "seed": 202612210159091,
+    "tema_id": "TEMA_67",
+    "tema": "Lote em condomínio ou em bairro aberto: taxa, regra e dia a dia",
+    "persona_id": "PER_N05",
+    "persona": "Quem pensa em comprar um lote e construir aos poucos",
+    "dor_id": "DOR_57",
+    "dor": "Bairro novo ainda sem comércio e serviço perto",
+    "bairro": "Jardim Residencial Maria Dulce",
+    "formato": "Guia do lugar",
+    "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-21",
+    "seed": 202612210159639,
+    "tema_id": "TEMA_73",
+    "tema": "Perto do trabalho e da escola: medir o trajeto, não a distância no mapa",
+    "persona_id": "PER_N03",
+    "persona": "Quem já mora em Indaiatuba e quer trocar de casa ou de bairro",
+    "dor_id": "DOR_09",
+    "dor": "Logística caótica para rotinas básicas de filhos e escolas",
+    "bairro": "Jardim Residencial Nova Veneza",
+    "formato": "Os dois lados",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-21",
+    "seed": 202612210159631,
+    "tema_id": "TEMA_04",
+    "tema": "Longevidade Ativa aos 40+: A Zona Azul Pessoal e a Caminhabilidade",
+    "persona_id": "PER_19",
+    "persona": "Adeptos da Saúde Integrativa, Yoga & Terapias Holísticas",
+    "dor_id": "DOR_45",
+    "dor": "A dor de viver em estado de sobrevivência em vez de vida plena",
+    "bairro": "Bairro Buru",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-21",
+    "seed": 202612210159348,
+    "tema_id": "TEMA_01",
+    "tema": "A Crise da Dopamina Infantil e o Resgate da Infância ao Ar Livre",
+    "persona_id": "PER_03",
+    "persona": "Família Jovem com Filhos na Primeira Infância",
+    "dor_id": "DOR_29",
+    "dor": "Falta de espaços públicos limpos e seguros para piqueniques e brincadeiras",
+    "bairro": "Jardim Sevilha",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-21",
+    "seed": 202612210159990,
+    "tema_id": "TEMA_37",
+    "tema": "Sustentabilidade Energética Doméstica: Autonomia Fotovoltaica e Reúso de Água",
+    "persona_id": "PER_32",
+    "persona": "Artistas Plásticos, Escultores & Ceramistas",
+    "dor_id": "DOR_36",
+    "dor": "A escassez de água e constantes oscilações no fornecimento público",
+    "bairro": "Aqui Se Vive",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
   }
 ]

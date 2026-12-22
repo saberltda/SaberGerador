@@ -1154,6 +1154,217 @@
       "conferido_em": "2026-12-21"
     },
     {
+      "ano": null,
+      "apelidos": [
+        "Chácara Alvorada",
+        "Chácaras Alvorada"
+      ],
+      "bairro": "Chacaras Alvorada",
+      "ceps": [
+        {
+          "cep": "13337-214",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio do Amaral Campos (denominação antiga 1)"
+        },
+        {
+          "cep": "13337-230",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Orlando Bersan (denominação antiga 2)"
+        },
+        {
+          "cep": "13337-231",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Salvador Petrilli (denominação antiga 3)"
+        },
+        {
+          "cep": "13337-213",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Victório Serafim (denominação antiga 4)"
+        },
+        {
+          "cep": "13337-255",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Esmeralda Fonseca Batista (denominação antiga 5)"
+        },
+        {
+          "cep": "13337-232",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Paulo Provenza (denominação antiga 6)"
+        },
+        {
+          "cep": "13337-235",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Amália Furgeri Amstalden (denominação antiga 7)"
+        },
+        {
+          "cep": "13337-212",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Cirillo Amstalden (denominação antiga 8)"
+        },
+        {
+          "cep": "13337-211",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Atílio Scachetti (denominação antiga 9)"
+        },
+        {
+          "cep": "13337-210",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Osvaldo de Campos (denominação antiga 10)"
+        },
+        {
+          "cep": "13337-253",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Maria Peres Corral (denominação antiga 11)"
+        },
+        {
+          "cep": "13337-252",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Bueno de Camargo (denominação antiga 12)"
+        },
+        {
+          "cep": "13337-251",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Paulino Pinto, Ten. (denominação antiga 13)"
+        },
+        {
+          "cep": "13337-254",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Virgilio Ramos de Oliveira, Sgto (denominação antiga 14)"
+        },
+        {
+          "cep": "13337-240",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Evandro Martins de Camargo (denominação antiga 15)"
+        },
+        {
+          "cep": "13337-250",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Hygino Ferraz Lemos (denominação antiga 16)"
+        },
+        {
+          "cep": "13337-258",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Laerte Mauri (denominação antiga 17)"
+        },
+        {
+          "cep": "13337-259",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Dejair Medelis Rossi (denominação antiga 18)"
+        },
+        {
+          "cep": "13337-257",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Cesar Barnabé (denominação antiga 19)"
+        },
+        {
+          "cep": "13337-256",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Nair Malimpensa Lui (denominação antiga 20)"
+        },
+        {
+          "cep": "13337-260",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Emílio Nolli (denominação antiga 21)"
+        },
+        {
+          "cep": "13337-200",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Estrada Municipal José Costa de Mesquita"
+        },
+        {
+          "cep": "13337-100",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Estrada Municipal do Sapezal"
+        },
+        {
+          "cep": "13337-261",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Travessa 01 da Rua Emílio Nolli (a tabela a registra como 'para Correio', sem denominação antiga)"
+        }
+      ],
+      "codigos_ativos": [
+        24,
+        183
+      ],
+      "conferido_em": "2026-12-22",
+      "decreto_aprovacao": null,
+      "duvida_nome": "Encerrada por decisão de Diego em 2026-12-22: 'Chácara Alvorada' e 'Chácaras Alvorada' são o mesmo bairro, e os dois registros do arquivo foram unidos neste. Vale o nome oficial da Prefeitura: Chacaras Alvorada — página de mapas da Prefeitura (item 'Chacaras Alvorada', mapa em PDF https://www.indaiatuba.sp.gov.br/download/10931/), Lista de Loteamentos (CH | ALVORADA) e Cadastro Imobiliário (loteamento código 6, ALVORADA CH., com os 24 logradouros e CEPs por rua deste registro). Nenhuma fonte oficial traz o nome no singular: o singular 'Chácara Alvorada' (código 24) só existe no catálogo da Imobiliária Saber; o outro nome do catálogo é 'Chácaras Alvorada' (código 183). As leis municipais nº 2.506/1989, nº 2.745/1991 e nº 3.996/2001 escrevem o nome com acento, 'Chácaras Alvorada' — essa grafia fica em apelidos, junto com as duas grafias do catálogo. Detalhe em assets/bairros-arquivo/pesquisa-alvorada-unificacao.json.",
+      "escolas_no_bairro": [],
+      "estado": "parcial",
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como CH, nome ALVORADA.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Chacaras Alvorada; o mapa oficial em PDF deste loteamento abre direto no link https://www.indaiatuba.sp.gov.br/download/10931/, sem passar por outra página (link conferido em 2026-12-22, pela regra de Diego de 2026-12-22). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/ (mapa em PDF direto do loteamento: https://www.indaiatuba.sp.gov.br/download/10931/)"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 6, ALVORADA CH., com 24 logradouros e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "1991-11-05",
+          "fato": "A Lei nº 2.506, de 2 de junho de 1989, denominou Rua Ten. José Paulino Pinto a então Rua 13 do Loteamento Chácaras Alvorada, e a Lei nº 2.745, de 5 de novembro de 1991, denominou Rua Hygino Ferraz Lemos a então Rua 16 do mesmo loteamento — as mesmas denominações antigas 13 e 16 que o Cadastro Imobiliário traz hoje para essas ruas. O loteamento, portanto, já existia em 1989.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.506/1989 e Lei nº 2.745/1991 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
+        },
+        {
+          "data_fonte": "2001-04-11",
+          "fato": "A Lei nº 3.996, de 11 de abril de 2001, tratou de desafetação e permuta de trecho da Rua Hygino Ferraz Lemos do loteamento denominado Chácaras Alvorada, confrontando com a Estrada Municipal do Sapezal — os dois logradouros constam do bloco do loteamento no Cadastro Imobiliário.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 3.996/2001 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/10931/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.506, de 2 de junho de 1989 (Rua Ten. José Paulino Pinto)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.745, de 5 de novembro de 1991 (Rua Hygino Ferraz Lemos)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1546&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 3.996, de 11 de abril de 2001 (desafetação e permuta na Rua Hygino Ferraz Lemos)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
+        }
+      ],
+      "imoveis_ativos": 2,
+      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
+      "mapa_tipo": "bairro",
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (as listas oficiais de unidades escolares da Prefeitura — educação infantil, creches e ensino fundamental — consultadas em 2026-12-22 não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura, consultada em 2026-12-22, não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Chacaras Alvorada",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
       "bairro": "Cidade Nova I",
       "apelidos": [],
       "nome_oficial_prefeitura": null,
@@ -3057,215 +3268,6 @@
     {
       "ano": null,
       "apelidos": [
-        "Chacaras Alvorada"
-      ],
-      "bairro": "Chácara Alvorada",
-      "ceps": [
-        {
-          "cep": "13337-214",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Antonio do Amaral Campos (denominação antiga 1)"
-        },
-        {
-          "cep": "13337-230",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Orlando Bersan (denominação antiga 2)"
-        },
-        {
-          "cep": "13337-231",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Salvador Petrilli (denominação antiga 3)"
-        },
-        {
-          "cep": "13337-213",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Victório Serafim (denominação antiga 4)"
-        },
-        {
-          "cep": "13337-255",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Esmeralda Fonseca Batista (denominação antiga 5)"
-        },
-        {
-          "cep": "13337-232",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Paulo Provenza (denominação antiga 6)"
-        },
-        {
-          "cep": "13337-235",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Amália Furgeri Amstalden (denominação antiga 7)"
-        },
-        {
-          "cep": "13337-212",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Cirillo Amstalden (denominação antiga 8)"
-        },
-        {
-          "cep": "13337-211",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Atílio Scachetti (denominação antiga 9)"
-        },
-        {
-          "cep": "13337-210",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Osvaldo de Campos (denominação antiga 10)"
-        },
-        {
-          "cep": "13337-253",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Maria Peres Corral (denominação antiga 11)"
-        },
-        {
-          "cep": "13337-252",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua João Bueno de Camargo (denominação antiga 12)"
-        },
-        {
-          "cep": "13337-251",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua José Paulino Pinto, Ten. (denominação antiga 13)"
-        },
-        {
-          "cep": "13337-254",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Virgilio Ramos de Oliveira, Sgto (denominação antiga 14)"
-        },
-        {
-          "cep": "13337-240",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Evandro Martins de Camargo (denominação antiga 15)"
-        },
-        {
-          "cep": "13337-250",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Hygino Ferraz Lemos (denominação antiga 16)"
-        },
-        {
-          "cep": "13337-258",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Laerte Mauri (denominação antiga 17)"
-        },
-        {
-          "cep": "13337-259",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Dejair Medelis Rossi (denominação antiga 18)"
-        },
-        {
-          "cep": "13337-257",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Cesar Barnabé (denominação antiga 19)"
-        },
-        {
-          "cep": "13337-256",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Nair Malimpensa Lui (denominação antiga 20)"
-        },
-        {
-          "cep": "13337-260",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Emílio Nolli (denominação antiga 21)"
-        },
-        {
-          "cep": "13337-200",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Estrada Municipal José Costa de Mesquita"
-        },
-        {
-          "cep": "13337-100",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Estrada Municipal do Sapezal"
-        },
-        {
-          "cep": "13337-261",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Travessa 01 da Rua Emílio Nolli (a tabela a registra como 'para Correio', sem denominação antiga)"
-        }
-      ],
-      "codigos_ativos": [
-        24
-      ],
-      "conferido_em": "2026-12-22",
-      "decreto_aprovacao": null,
-      "duvida_nome": "O catálogo da Imobiliária Saber tem também o nome 'Chácaras Alvorada' (código 183) para esta mesma área: as fontes oficiais trazem um único loteamento, CH ALVORADA, código 6 do Cadastro Imobiliário. Os dois registros do arquivo trazem os mesmos fatos oficiais; juntar os nomes no catálogo é decisão de Diego.",
-      "escolas_no_bairro": [],
-      "estado": "parcial",
-      "fatos_oficiais": [
-        {
-          "data_fonte": null,
-          "fato": "Na Lista de Loteamentos da Prefeitura consta como CH, nome ALVORADA.",
-          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "data_fonte": null,
-          "fato": "Na página de mapas de loteamentos da Prefeitura consta Chacaras Alvorada; o mapa oficial em PDF deste loteamento abre direto no link https://www.indaiatuba.sp.gov.br/download/10931/, sem passar por outra página (link conferido em 2026-12-22, pela regra de Diego de 2026-12-22). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
-          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/ (mapa em PDF direto do loteamento: https://www.indaiatuba.sp.gov.br/download/10931/)"
-        },
-        {
-          "data_fonte": "2026-06-01",
-          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 6, ALVORADA CH., com 24 logradouros e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
-          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
-        },
-        {
-          "data_fonte": "1991-11-05",
-          "fato": "A Lei nº 2.506, de 2 de junho de 1989, denominou Rua Ten. José Paulino Pinto a então Rua 13 do Loteamento Chácaras Alvorada, e a Lei nº 2.745, de 5 de novembro de 1991, denominou Rua Hygino Ferraz Lemos a então Rua 16 do mesmo loteamento — as mesmas denominações antigas 13 e 16 que o Cadastro Imobiliário traz hoje para essas ruas. O loteamento, portanto, já existia em 1989.",
-          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.506/1989 e Lei nº 2.745/1991 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
-        },
-        {
-          "data_fonte": "2001-04-11",
-          "fato": "A Lei nº 3.996, de 11 de abril de 2001, tratou de desafetação e permuta de trecho da Rua Hygino Ferraz Lemos do loteamento denominado Chácaras Alvorada, confrontando com a Estrada Municipal do Sapezal — os dois logradouros constam do bloco do loteamento no Cadastro Imobiliário.",
-          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 3.996/2001 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
-          "url": "https://www.indaiatuba.sp.gov.br/download/10931/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
-          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.506, de 2 de junho de 1989 (Rua Ten. José Paulino Pinto)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.745, de 5 de novembro de 1991 (Rua Hygino Ferraz Lemos)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1546&action=download"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 3.996, de 11 de abril de 2001 (desafetação e permuta na Rua Hygino Ferraz Lemos)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
-        }
-      ],
-      "imoveis_ativos": 1,
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
-      "mapa_tipo": "bairro",
-      "nao_confirmado": [
-        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
-        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
-        "escola pública dentro do bairro: não confirmado na fonte consultada (as listas oficiais de unidades escolares da Prefeitura — educação infantil, creches e ensino fundamental — consultadas em 2026-12-22 não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
-        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura, consultada em 2026-12-22, não traz unidade com endereço no bairro; isso não prova inexistência)",
-        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
-      ],
-      "nome_oficial_prefeitura": "Chacaras Alvorada",
-      "saude_no_bairro": [],
-      "tipo": null,
-      "tipo_fonte": null
-    },
-    {
-      "ano": null,
-      "apelidos": [
         "Chácaras Belvedere"
       ],
       "bairro": "Chácara Belvedere",
@@ -3360,215 +3362,6 @@
         "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
       ],
       "nome_oficial_prefeitura": "Chácaras Belvedere",
-      "saude_no_bairro": [],
-      "tipo": null,
-      "tipo_fonte": null
-    },
-    {
-      "ano": null,
-      "apelidos": [
-        "Chacaras Alvorada"
-      ],
-      "bairro": "Chácaras Alvorada",
-      "ceps": [
-        {
-          "cep": "13337-214",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Antonio do Amaral Campos (denominação antiga 1)"
-        },
-        {
-          "cep": "13337-230",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Orlando Bersan (denominação antiga 2)"
-        },
-        {
-          "cep": "13337-231",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Salvador Petrilli (denominação antiga 3)"
-        },
-        {
-          "cep": "13337-213",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Victório Serafim (denominação antiga 4)"
-        },
-        {
-          "cep": "13337-255",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Esmeralda Fonseca Batista (denominação antiga 5)"
-        },
-        {
-          "cep": "13337-232",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Paulo Provenza (denominação antiga 6)"
-        },
-        {
-          "cep": "13337-235",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Amália Furgeri Amstalden (denominação antiga 7)"
-        },
-        {
-          "cep": "13337-212",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Cirillo Amstalden (denominação antiga 8)"
-        },
-        {
-          "cep": "13337-211",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Atílio Scachetti (denominação antiga 9)"
-        },
-        {
-          "cep": "13337-210",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Osvaldo de Campos (denominação antiga 10)"
-        },
-        {
-          "cep": "13337-253",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Maria Peres Corral (denominação antiga 11)"
-        },
-        {
-          "cep": "13337-252",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua João Bueno de Camargo (denominação antiga 12)"
-        },
-        {
-          "cep": "13337-251",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua José Paulino Pinto, Ten. (denominação antiga 13)"
-        },
-        {
-          "cep": "13337-254",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Virgilio Ramos de Oliveira, Sgto (denominação antiga 14)"
-        },
-        {
-          "cep": "13337-240",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Evandro Martins de Camargo (denominação antiga 15)"
-        },
-        {
-          "cep": "13337-250",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Hygino Ferraz Lemos (denominação antiga 16)"
-        },
-        {
-          "cep": "13337-258",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Laerte Mauri (denominação antiga 17)"
-        },
-        {
-          "cep": "13337-259",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Dejair Medelis Rossi (denominação antiga 18)"
-        },
-        {
-          "cep": "13337-257",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Cesar Barnabé (denominação antiga 19)"
-        },
-        {
-          "cep": "13337-256",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Nair Malimpensa Lui (denominação antiga 20)"
-        },
-        {
-          "cep": "13337-260",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Rua Emílio Nolli (denominação antiga 21)"
-        },
-        {
-          "cep": "13337-200",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Estrada Municipal José Costa de Mesquita"
-        },
-        {
-          "cep": "13337-100",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Estrada Municipal do Sapezal"
-        },
-        {
-          "cep": "13337-261",
-          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
-          "rua": "Travessa 01 da Rua Emílio Nolli (a tabela a registra como 'para Correio', sem denominação antiga)"
-        }
-      ],
-      "codigos_ativos": [
-        183
-      ],
-      "conferido_em": "2026-12-22",
-      "decreto_aprovacao": null,
-      "duvida_nome": "O catálogo da Imobiliária Saber tem também o nome 'Chácara Alvorada' (código 24) para esta mesma área: as fontes oficiais trazem um único loteamento, CH ALVORADA, código 6 do Cadastro Imobiliário. Os dois registros do arquivo trazem os mesmos fatos oficiais; juntar os nomes no catálogo é decisão de Diego.",
-      "escolas_no_bairro": [],
-      "estado": "parcial",
-      "fatos_oficiais": [
-        {
-          "data_fonte": null,
-          "fato": "Na Lista de Loteamentos da Prefeitura consta como CH, nome ALVORADA.",
-          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "data_fonte": null,
-          "fato": "Na página de mapas de loteamentos da Prefeitura consta Chacaras Alvorada; o mapa oficial em PDF deste loteamento abre direto no link https://www.indaiatuba.sp.gov.br/download/10931/, sem passar por outra página (link conferido em 2026-12-22, pela regra de Diego de 2026-12-22). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
-          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/ (mapa em PDF direto do loteamento: https://www.indaiatuba.sp.gov.br/download/10931/)"
-        },
-        {
-          "data_fonte": "2026-06-01",
-          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 6, ALVORADA CH., com 24 logradouros e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
-          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
-        },
-        {
-          "data_fonte": "1991-11-05",
-          "fato": "A Lei nº 2.506, de 2 de junho de 1989, denominou Rua Ten. José Paulino Pinto a então Rua 13 do Loteamento Chácaras Alvorada, e a Lei nº 2.745, de 5 de novembro de 1991, denominou Rua Hygino Ferraz Lemos a então Rua 16 do mesmo loteamento — as mesmas denominações antigas 13 e 16 que o Cadastro Imobiliário traz hoje para essas ruas. O loteamento, portanto, já existia em 1989.",
-          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.506/1989 e Lei nº 2.745/1991 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
-        },
-        {
-          "data_fonte": "2001-04-11",
-          "fato": "A Lei nº 3.996, de 11 de abril de 2001, tratou de desafetação e permuta de trecho da Rua Hygino Ferraz Lemos do loteamento denominado Chácaras Alvorada, confrontando com a Estrada Municipal do Sapezal — os dois logradouros constam do bloco do loteamento no Cadastro Imobiliário.",
-          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 3.996/2001 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
-        }
-      ],
-      "fontes": [
-        {
-          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
-          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
-          "url": "https://www.indaiatuba.sp.gov.br/download/10931/"
-        },
-        {
-          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
-          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.506, de 2 de junho de 1989 (Rua Ten. José Paulino Pinto)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1256&action=download"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.745, de 5 de novembro de 1991 (Rua Hygino Ferraz Lemos)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1546&action=download"
-        },
-        {
-          "nome": "Câmara Municipal de Indaiatuba - Lei nº 3.996, de 11 de abril de 2001 (desafetação e permuta na Rua Hygino Ferraz Lemos)",
-          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2809&action=download"
-        }
-      ],
-      "imoveis_ativos": 1,
-      "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/10931/",
-      "mapa_tipo": "bairro",
-      "nao_confirmado": [
-        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
-        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
-        "escola pública dentro do bairro: não confirmado na fonte consultada (as listas oficiais de unidades escolares da Prefeitura — educação infantil, creches e ensino fundamental — consultadas em 2026-12-22 não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
-        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura, consultada em 2026-12-22, não traz unidade com endereço no bairro; isso não prova inexistência)",
-        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
-      ],
-      "nome_oficial_prefeitura": "Chacaras Alvorada",
       "saude_no_bairro": [],
       "tipo": null,
       "tipo_fonte": null

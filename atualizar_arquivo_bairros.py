@@ -118,6 +118,8 @@ PREFEITURA = {
 # Sem isto, o script criaria um registro novo para a grafia velha.
 ALIAS_CATALOGO = {
     "Jardim Santiago": "Jardim Santhiago",
+    "Chácara Alvorada": "Chacaras Alvorada",
+    "Chácaras Alvorada": "Chacaras Alvorada",
 }
 
 # Parecido na lista da Prefeitura, mas NÃO provado que é o mesmo lugar.

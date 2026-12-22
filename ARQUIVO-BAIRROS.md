@@ -41,7 +41,11 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
    Jardim Alpes Suíços (vale o oficial, Jardim Alpes Suíços) e Jardim
    Santiago × Jardim Santhiago (Diego, 2026-12-22: é o mesmo bairro,
    vale a grafia oficial com H, Jardim Santhiago; a grafia antiga
-   fica em `apelidos`).
+   fica em `apelidos`) e Chácara Alvorada × Chácaras Alvorada
+   (Diego, 2026-12-22: é o mesmo bairro; os dois registros foram
+   unidos em Chacaras Alvorada, nome oficial da Prefeitura, e as
+   duas grafias do catálogo ficam em `apelidos` e no
+   `ALIAS_CATALOGO` do script de atualização).
 9. Documento contradisse texto publicado ou anúncio nosso: avisar Diego.
    Anúncio não se corrige em silêncio por causa do arquivo.
 10. **Link do mapa é o PDF direto (Diego, 2026-12-22):** o link do
@@ -220,3 +224,25 @@ o link direto do PDF de cada mapa não foi obtido: os 5 ficaram com
 o mapa completo da cidade (`mapa_tipo: "cidade"`), com o item em
 `nao_confirmado`. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote8.json`.
+
+Atualização 2026-12-22 (unificação Alvorada — decisão de Diego):
+44 parciais, 48 pendentes, de 92. Diego confirmou que Chácara
+Alvorada e Chácaras Alvorada são o mesmo bairro e mandou juntar.
+Nome oficial verificado em fonte primária: Chacaras Alvorada —
+página de mapas da Prefeitura (item "Chacaras Alvorada", PDF
+download/10931), Lista de Loteamentos (CH | ALVORADA) e Cadastro
+Imobiliário (loteamento código 6, ALVORADA CH.). Nenhuma fonte
+oficial traz o nome no singular; o singular só existe no catálogo
+(código 24). Os dois registros viraram um só: códigos ativos 24 e
+183 unidos, 2 imóveis ativos, e todos os dados confirmados dos
+dois (que eram idênticos: 24 CEPs por rua, 5 fatos oficiais, mapa
+do bairro) preservados sem perda. As duas grafias do catálogo
+entram em `apelidos` e no `ALIAS_CATALOGO` do script de
+atualização, para a grafia variante não recriar registro. Uma
+divergência de acento fica registrada: as leis municipais nº
+2.506/1989, nº 2.745/1991 e nº 3.996/2001 escrevem "Chácaras
+Alvorada", com acento, enquanto a página de mapas da Prefeitura
+escreve sem acento; vale a grafia da Prefeitura, que é a fonte do
+campo `nome_oficial_prefeitura`, e a grafia das leis fica em
+`apelidos` e nos fatos oficiais. Detalhe em
+`assets/bairros-arquivo/pesquisa-alvorada-unificacao.json`.

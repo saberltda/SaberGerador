@@ -349,7 +349,6 @@
         }
       ],
       "nao_confirmado": [
-        "se 'Vila Alpes Suíços' (nome do catálogo e do mercado) e 'Jardim Alpes Suíços' (nome de todas as fontes oficiais consultadas) são o mesmo loteamento: não confirmado na fonte consultada; dúvida registrada em duvida_nome",
         "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
         "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
         "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
@@ -619,6 +618,6 @@
       "tipo_fonte": null
     }
   ],
-  "nota": "Lote 6 da fila (pendentes, na ordem de imóveis ativos): Residencial Milano, Vila Almeida, Vila Alpes Suíços, Vila Sfeir, Villa VIC e Aqui Se Vive. Só fonte primária. Vila Alpes Suíços: nome oficial provado é 'Jardim Alpes Suíços' e a dúvida com o nome do catálogo ficou registrada. Villa VIC: não é loteamento nas listas oficiais; é o nome dos condomínios da VIC Engenharia no programa Céu Azul Residencial (fonte: notícia oficial da Prefeitura), e entrou como parcial só com os fatos provados e a dúvida registrada.",
+  "nota": "Lote 6 da fila (pendentes, na ordem de imóveis ativos): Residencial Milano, Vila Almeida, Vila Alpes Suíços, Vila Sfeir, Villa VIC e Aqui Se Vive. Só fonte primária. Vila Alpes Suíços: nome oficial provado é 'Jardim Alpes Suíços' e a dúvida com o nome do catálogo ficou registrada. Villa VIC: não é loteamento nas listas oficiais; é o nome dos condomínios da VIC Engenharia no programa Céu Azul Residencial (fonte: notícia oficial da Prefeitura), e entrou como parcial só com os fatos provados e a dúvida registrada. Atualização de 2026-12-22: Diego confirmou que Vila Alpes Suíços e Jardim Alpes Suíços são o mesmo bairro; vale o nome oficial, Jardim Alpes Suíços. A dúvida de nome foi encerrada no registro do bairro em assets/bairros-arquivo.json (campo duvida_nome) e o item de identidade saiu do nao_confirmado deste detalhe.",
   "pesquisado_em": "2026-12-22"
 }

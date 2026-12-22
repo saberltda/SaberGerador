@@ -104,3 +104,12 @@ no programa Céu Azul Residencial (notícia oficial da Prefeitura de
 Conquista); entrou como parcial só com esses fatos e a dúvida
 registrada, para Diego decidir o nome no cadastro. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote6.json`.
+
+Atualização 2026-12-22 (decisão de Diego — Alpes Suíços): Diego
+confirmou que Vila Alpes Suíços e Jardim Alpes Suíços são o mesmo
+bairro; vale o nome oficial, Jardim Alpes Suíços. A dúvida de nome
+foi encerrada no registro: "Vila Alpes Suíços" segue como nome do
+catálogo (campo `bairro`), o nome oficial fica em
+`nome_oficial_prefeitura`, a decisão está escrita em `duvida_nome`
+e o item de identidade saiu do `nao_confirmado` (também no detalhe
+do lote 6). A contagem não muda: 32 parciais, 61 pendentes, de 93.

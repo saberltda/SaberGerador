@@ -2334,7 +2334,7 @@
       "nome_oficial_prefeitura": "Jardim Alpes Suiços",
       "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": "O catálogo chama 'Vila Alpes Suíços'. Todas as fontes oficiais da Prefeitura consultadas (Lista de Loteamentos, página de mapas, Cadastro Imobiliário) e as leis municipais trazem 'Jardim Alpes Suíços' — no Cadastro, ALPES SUIÇOS JD, código 183 — e nenhuma traz 'Vila Alpes Suíços'. As ruas do Cadastro (Edelweiss, Gerânio e Narciso) são as mesmas dos imóveis do catálogo. Sem documento que prove se é o mesmo loteamento com nome divergente no mercado ou loteamento diverso, a dúvida fica registrada (regra 8).",
+      "duvida_nome": "Diego confirmou em 2026-12-22 que Vila Alpes Suíços é o mesmo bairro; nome oficial que vale: Jardim Alpes Suíços. Dúvida encerrada: 'Vila Alpes Suíços' é o nome do catálogo e do mercado; o nome oficial do loteamento é o das fontes da Prefeitura (Cadastro Imobiliário, código 183), cujas ruas coincidem com as dos imóveis do catálogo.",
       "tipo": null,
       "tipo_fonte": null,
       "decreto_aprovacao": null,
@@ -2423,7 +2423,6 @@
         }
       ],
       "nao_confirmado": [
-        "se 'Vila Alpes Suíços' (nome do catálogo e do mercado) e 'Jardim Alpes Suíços' (nome de todas as fontes oficiais consultadas) são o mesmo loteamento: não confirmado na fonte consultada; dúvida registrada em duvida_nome",
         "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
         "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
         "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",

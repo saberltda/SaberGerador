@@ -90,5 +90,70 @@
     "bairro": "Aqui Se Vive",
     "formato": "Os dois lados",
     "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-22",
+    "seed": 202612220200844,
+    "tema_id": "TEMA_74",
+    "tema": "Primeira casa sem apertar o mês: preço que cabe na vida, não só no banco",
+    "persona_id": "PER_N01",
+    "persona": "Quem está comprando a primeira casa, com orçamento apertado (por exemplo, até perto de R$ 400 mil)",
+    "dor_id": "DOR_55",
+    "dor": "Taxa de condomínio pesando todo mês",
+    "bairro": "Vila Marechal Castelo Branco",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2026-12-22",
+    "seed": 202612220200114,
+    "tema_id": "TEMA_60",
+    "tema": "A Decisão de Migrar: O Momento Exato em que o Estilo de Vida Supera a Inércia",
+    "persona_id": "PER_01",
+    "persona": "Casal Tech Remote-First (Engenheiros de Software & Product Managers)",
+    "dor_id": "DOR_17",
+    "dor": "Descompasso entre o sucesso financeiro e a qualidade de vida real",
+    "bairro": "Jardim Residencial Nova Veneza",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2026-12-22",
+    "seed": 202612220201928,
+    "tema_id": "TEMA_16",
+    "tema": "A Cultura Equestre, o Hipismo e a Conexão com a Natureza Clássica",
+    "persona_id": "PER_13",
+    "persona": "Entusiastas do Mundo Equestre & Praticantes de Hipismo / Polo",
+    "dor_id": "DOR_31",
+    "dor": "Dificuldade crônica de manter rotinas saudáveis e exercícios físicos",
+    "bairro": "Jardim Residencial Helvetia Park",
+    "formato": "Os dois lados",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-22",
+    "seed": 202612220201785,
+    "tema_id": "TEMA_70",
+    "tema": "Casa usada: o que olhar para não comprar reforma escondida",
+    "persona_id": "PER_N03",
+    "persona": "Quem já mora em Indaiatuba e quer trocar de casa ou de bairro",
+    "dor_id": "DOR_52",
+    "dor": "Medo de reforma escondida em casa usada",
+    "bairro": "Jardim São Conrado",
+    "formato": "Guia do lugar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-22",
+    "seed": 202612220201513,
+    "tema_id": "TEMA_42",
+    "tema": "Segurança Psicológica Infantil: Crescer Andando Sozinho na Rua",
+    "persona_id": "PER_35",
+    "persona": "Famílias Praticantes de Educação Domiciliar / Escolas Alternativas (Waldorf / Montessori)",
+    "dor_id": "DOR_02",
+    "dor": "Alerta crônico e medo constante de violência urbana",
+    "bairro": "Vila Brizzola",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Observador Sábio (Profundo e Simples)"
   }
 ]

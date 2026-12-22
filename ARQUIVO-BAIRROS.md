@@ -40,6 +40,16 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
    Alpes Suíços × Jardim Alpes Suiços: dúvida registrada até documento.
 9. Documento contradisse texto publicado ou anúncio nosso: avisar Diego.
    Anúncio não se corrige em silêncio por causa do arquivo.
+10. **Link do mapa é o PDF direto (Diego, 2026-12-22):** o link do
+    mapa de cada bairro, registrado em `mapa_oficial_url`, tem que ser
+    o link direto do PDF do mapa oficial daquele loteamento na
+    Prefeitura — o link que o cliente clica e o download do PDF já
+    começa (os endereços `/download/<número>/` da página de mapas
+    servem o PDF como anexo). Link da página de mapas, que depois
+    leva ao mapa, não serve como link do bairro. Bairro que não está
+    na página de mapas não tem PDF direto: o campo fica vazio e o
+    item entra em `nao_confirmado`. Antes de gravar, conferir que o
+    link abre mesmo o PDF daquele loteamento.
 
 ## Rotina
 
@@ -113,3 +123,33 @@ catálogo (campo `bairro`), o nome oficial fica em
 `nome_oficial_prefeitura`, a decisão está escrita em `duvida_nome`
 e o item de identidade saiu do `nao_confirmado` (também no detalhe
 do lote 6). A contagem não muda: 32 parciais, 61 pendentes, de 93.
+
+Atualização 2026-12-22 (regra do mapa em PDF direto e lote 7):
+40 parciais, 53 pendentes, de 93. Pela regra nova do item 10, os
+32 bairros já pesquisados tiveram o link do mapa conferido um a um:
+26 estavam com o link da página de mapas e foram corrigidos para o
+PDF direto do loteamento (link aberto e conferido, um a um); 6 não
+estão na página de mapas — Jardim Santiago (a página traz Jardim
+Santhiago, não provado ser o mesmo), Centro, Buru, Cidade Nova I,
+Núcleo Habitacional Brigadeiro Faria Lima e Villa VIC — e ficaram
+com o campo do mapa vazio e o item em `nao_confirmado`. Entraram no
+lote 7: Carlos Aldrovandi, Chácara Alvorada, Chácaras Alvorada,
+Chácara Belvedere, Cidade Nova II, Jardim América, Jardim Beija
+Flor e Jardim Bela Vista, já com o PDF direto de cada um. Carlos
+Aldrovandi tem escola e UBS provadas dentro (EMEB Vera Tosca
+Magnusson Belluomini e UBS Jd. Carlos Aldrovandi, os dois na área do
+loteamento pelo Cadastro); Jardim América tem a EMEB Miyoji
+Takahara dentro; Jardim Bela Vista tem creche e UBS dentro (Creche
+Dom Paulo de Tarso Campos e UBS Jd. Bela Vista, na Rua Jorge Alves
+Brown). Chácara Alvorada e Chácaras Alvorada são dois nomes do
+catálogo para o mesmo loteamento oficial (CH ALVORADA, código 6 do
+Cadastro): dúvida registrada nos dois, sem fundir. Cidade Nova II é
+a Gleba 2 (Lista BR CIDADE NOVA GL 2, Cadastro código 35, leis de
+1974/1979 com as ruas do bloco); não está na página de mapas, então
+nome oficial e mapa ficam vazios, como na Cidade Nova I. Jardim
+Bela Vista é o JD BELA VISTA (código 219), distinto do BR BELA
+VISTA (código 510). Detalhe em
+`assets/bairros-arquivo/pesquisa-lote7.json`. Pendentes e registros
+novos do script de atualização ainda nascem com o link da página
+como padrão, e a pauta do gerador (seção 3.1) ainda usa o link da
+página: trocar isso é decisão de Diego.

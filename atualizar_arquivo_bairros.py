@@ -15,10 +15,13 @@ com o aviso de que são meramente informativos e prevalece o Cartório
 de Registro de Imóveis (conferido em 2026-12-20). `nome_oficial_prefeitura`
 só entra quando o nome está naquela lista; parecido não é igual.
 
-Pela regra 10 (Diego, 2026-12-22), `mapa_oficial_url` de um registro
-novo fica vazio. O campo só pode ser gravado pela pesquisa, depois de
-conferir que o endereço é o link direto `/download/<número>/` do PDF
-daquele loteamento. A página de mapas nunca é valor padrão do bairro.
+Pela regra 10 (Diego, 2026-12-22), registro novo nasce com o mapa
+completo da cidade em `mapa_oficial_url`, marcado com
+`mapa_tipo: "cidade"` — bairro sem mapa próprio usa o mapa da cidade
+inteira, sempre distinguível do mapa do bairro. A pesquisa troca o
+campo pelo PDF direto `/download/<número>/` daquele loteamento,
+conferido, e marca `mapa_tipo: "bairro"`. A página de mapas nunca é
+valor do campo.
 """
 import json
 import sqlite3
@@ -28,6 +31,10 @@ BASE = Path(__file__).resolve().parent
 ARQUIVO = BASE / "assets" / "bairros-arquivo.json"
 CRM = BASE.parent / "saber-crm" / "saber.db"
 MAPAS = "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+# Mapa completo da cidade (malha urbana, uso do solo), PDF direto.
+# Decisão de Diego, 2026-12-22: bairro sem mapa próprio usa este link,
+# gravado com mapa_tipo "cidade".
+MAPA_CIDADE = "https://www.indaiatuba.sp.gov.br/download/52649/"
 AVISO_MAPA = ("Mapas meramente informativos; prevalecem as informações "
               "do Cartório de Registro de Imóveis (aviso da Prefeitura).")
 
@@ -85,6 +92,7 @@ PREFEITURA = {
     "Jardim Residencial Helvétia Park II": "Jardim Residencial Helvetia Park II",
     "Jardim Residencial Ravello": "Jardim Residencial Ravello",
     "Jardim Residencial Viena": "Jardim Residencial Viena",
+    "Jardim Santhiago": "Jardim Santhiago",
     "Jardim Turim": "Jardim Turim",
     "Jardim Umuarama": "Jardim Umuarama",
     "Jardim Villa Sapezal": "Villa Sapezal",
@@ -106,9 +114,14 @@ PREFEITURA = {
     "Loteamento Residencial Monte Verde": "Loteamento Residencial Monte Verde",
 }
 
+# Grafia antiga no catálogo -> nome oficial já decidido por Diego.
+# Sem isto, o script criaria um registro novo para a grafia velha.
+ALIAS_CATALOGO = {
+    "Jardim Santiago": "Jardim Santhiago",
+}
+
 # Parecido na lista da Prefeitura, mas NÃO provado que é o mesmo lugar.
 DUVIDA = {
-    "Jardim Santiago": "A Prefeitura lista 'Jardim Santhiago'; conferir se é o mesmo.",
     "Vila Alpes Suíços": "A Prefeitura lista 'Jardim Alpes Suiços'; conferir se é o mesmo.",
     "Jardim Santa Cruz": "A Prefeitura lista 'Vila Santa Cruz'; conferir se é o mesmo.",
     "Vila Maria Helena": "A Prefeitura lista 'Vila Maria Elena'; conferir grafia.",
@@ -125,7 +138,8 @@ def novo(bairro, ativos=0, codigos=None):
         "bairro": bairro,
         "apelidos": [],
         "nome_oficial_prefeitura": PREFEITURA.get(bairro),
-        "mapa_oficial_url": None,
+        "mapa_oficial_url": MAPA_CIDADE,
+        "mapa_tipo": "cidade",
         "mapa_aviso": AVISO_MAPA,
         "duvida_nome": DUVIDA.get(bairro),
         "tipo": None, "tipo_fonte": None,
@@ -154,7 +168,9 @@ def atualizar():
         catalogo = {}
         for bairro, codigo in c.execute(
                 "select bairro,codigo from imoveis where status='ativo' and bairro is not null"):
-            catalogo.setdefault(bairro.strip(), []).append(codigo)
+            nome = bairro.strip()
+            nome = ALIAS_CATALOGO.get(nome, nome)
+            catalogo.setdefault(nome, []).append(codigo)
         for bairro, codigos in catalogo.items():
             if bairro not in por_nome:
                 por_nome[bairro] = novo(bairro)

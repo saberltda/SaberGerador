@@ -36,8 +36,12 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
    da lista recebe o link sem a afirmação de que o mapa dele está lá.
    Nunca copiar o mapa como imagem, nunca medir distância nele, nunca
    tirar dele escola, saúde ou CEP sem outra fonte.
-8. **Parecido não é igual.** Jardim Santiago × Jardim Santhiago, Vila
-   Alpes Suíços × Jardim Alpes Suiços: dúvida registrada até documento.
+8. **Parecido não é igual.** Dúvida de nome parecida se registra até
+   documento ou decisão de Diego. Encerradas: Vila Alpes Suíços ×
+   Jardim Alpes Suíços (vale o oficial, Jardim Alpes Suíços) e Jardim
+   Santiago × Jardim Santhiago (Diego, 2026-12-22: é o mesmo bairro,
+   vale a grafia oficial com H, Jardim Santhiago; a grafia antiga
+   fica em `apelidos`).
 9. Documento contradisse texto publicado ou anúncio nosso: avisar Diego.
    Anúncio não se corrige em silêncio por causa do arquivo.
 10. **Link do mapa é o PDF direto (Diego, 2026-12-22):** o link do
@@ -46,10 +50,20 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
     Prefeitura — o link que o cliente clica e o download do PDF já
     começa (os endereços `/download/<número>/` da página de mapas
     servem o PDF como anexo). Link da página de mapas, que depois
-    leva ao mapa, não serve como link do bairro. Bairro que não está
-    na página de mapas não tem PDF direto: o campo fica vazio e o
-    item entra em `nao_confirmado`. Antes de gravar, conferir que o
-    link abre mesmo o PDF daquele loteamento.
+    leva ao mapa, não serve como link do bairro. Antes de gravar,
+    conferir que o link abre mesmo o PDF daquele loteamento.
+    Registro com o PDF do próprio loteamento leva `mapa_tipo:
+    "bairro"`. **Bairro sem mapa próprio usa o mapa completo da
+    cidade (Diego, 2026-12-22):** quem não está na página de mapas
+    não tem PDF direto; nesse caso o campo guarda o link do mapa
+    completo da cidade de Indaiatuba
+    (https://www.indaiatuba.sp.gov.br/download/52649/, malha urbana,
+    uso do solo), com `mapa_tipo: "cidade"` para ficar sempre
+    distinguível — e a pauta do gerador diz que é o mapa completo da
+    cidade, nunca o mapa do bairro. Registro novo do script de
+    atualização já nasce assim; a pesquisa troca pelo PDF do bairro
+    quando ele existe. O item "mapa próprio não confirmado" continua
+    em `nao_confirmado` nesses registros.
 
 ## Rotina
 
@@ -153,3 +167,30 @@ VISTA (código 510). Detalhe em
 novos do script de atualização ainda nascem com o link da página
 como padrão, e a pauta do gerador (seção 3.1) ainda usa o link da
 página: trocar isso é decisão de Diego.
+
+Atualização 2026-12-22 (gerador trocado para o PDF direto): Diego
+aprovou e o gerador foi trocado — a seção 3.1 usa o PDF direto do
+mapa do bairro quando o arquivo o confirma, e registro novo do
+script nasce sem link de mapa. Testes 17/17.
+
+Atualização 2026-12-22 (decisões de Diego — Santhiago e mapa da
+cidade): duas decisões aplicadas no mesmo dia. (1) Jardim Santiago
+é Jardim Santhiago: Diego confirmou que é o mesmo bairro e que a
+grafia oficial é com H. O registro passou a "Jardim Santhiago",
+com "Jardim Santiago" em `apelidos`, nome oficial preenchido e o
+PDF direto do loteamento (download/35156, arquivo
+122-jardim-santhiago.pdf, conferido) em `mapa_oficial_url` com
+`mapa_tipo: "bairro"`; a dúvida de nome virou registro da decisão,
+com a evidência das Leis nº 3.309/1996 e nº 6.860/2018 (as duas
+grafias para o mesmo imóvel, matrícula 40.778). O detalhe do lote
+4 foi atualizado junto, como no caso Alpes Suíços. (2) Bairro sem
+mapa próprio usa o mapa completo da cidade: Centro, Buru, Cidade
+Nova I, Cidade Nova II, Núcleo Habitacional Brigadeiro Faria Lima
+e Villa VIC receberam o link download/52649 com `mapa_tipo:
+"cidade"`, e os 53 registros pendentes que guardavam o link da
+página de mapas foram convertidos para o mesmo padrão. O gerador
+(seção 3.1) ganhou a frase do mapa da cidade para esses bairros, e
+o script de atualização nasce registros novos já com o mapa da
+cidade. Estado: 34 registros com mapa do bairro, 59 com mapa da
+cidade, de 93; a contagem de parciais e pendentes não muda (40
+parciais, 53 pendentes).

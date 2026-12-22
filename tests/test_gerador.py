@@ -258,45 +258,90 @@ def test_lista_diaria_tema_secoes_sem_apagar_com_zero():
         assert md.count("Jardim Monte Verde") == 1
 
 def test_arquivo_bairros_e_mapa_oficial():
-    # Diego, 2026-12-22: a pauta usa o PDF direto do mapa quando o
-    # arquivo o confirma. Sem PDF direto, nao aponta para a pagina de
-    # mapas e nao inclui link de mapa na secao 3.1.
-    from src.gerador import (MAPAS_PREFEITURA, _mapa_pdf_direto,
+    # Diego, 2026-12-22: a pauta usa o PDF direto do mapa do bairro
+    # quando o arquivo o confirma. Bairro sem mapa proprio usa o mapa
+    # completo da cidade, dito como mapa da cidade inteira. Sem
+    # registro no arquivo, nao entra link de mapa na secao 3.1.
+    from src.gerador import (MAPA_CIDADE, MAPAS_PREFEITURA,
+                             _mapa_da_cidade, _mapa_pdf_direto,
                              _secao_bairro, ficha_do_bairro)
     assert MAPAS_PREFEITURA == "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    assert MAPA_CIDADE == "https://www.indaiatuba.sp.gov.br/download/52649/"
     f = ficha_do_bairro("Loteamento Residencial Monte Verde")
     assert f and f["nome_oficial_prefeitura"] and "Aberto" in f["tipo"]
     url_direta = _mapa_pdf_direto(f)
     assert url_direta == f["mapa_oficial_url"] and "/download/" in url_direta
+    assert _mapa_da_cidade(f) is None
     secao_direta = _secao_bairro({"nome": "Loteamento Residencial Monte Verde"})
     assert (f"[PDF direto do mapa oficial da Prefeitura de Indaiatuba]"
             f"({url_direta})") in secao_direta
     assert f"]({MAPAS_PREFEITURA})" not in secao_direta
-    # Centro tem ficha sem PDF; Jardim Brasil ainda guarda o endereco da
-    # pagina em registro pendente; nenhum dos dois pode virar link.
-    for nome in ("Centro", "Jardim Brasil", "Bairro Que Nao Existe"):
-        assert _mapa_pdf_direto(ficha_do_bairro(nome)) is None
+    # Jardim Santhiago (decisao de Diego, 2026-12-22): Santiago e
+    # Santhiago sao o mesmo bairro, grafia oficial com H, e o mapa e o
+    # PDF proprio do loteamento. A grafia antiga resolve pelo apelido.
+    fs = ficha_do_bairro("Jardim Santhiago")
+    assert fs["bairro"] == "Jardim Santhiago"
+    assert ficha_do_bairro("Jardim Santiago")["bairro"] == "Jardim Santhiago"
+    assert _mapa_pdf_direto(fs) == "https://www.indaiatuba.sp.gov.br/download/35156/"
+    assert _mapa_da_cidade(fs) is None
+    # Centro e Jardim Brasil nao tem mapa proprio: usam o mapa
+    # completo da cidade, sem nunca virar "mapa do bairro".
+    for nome in ("Centro", "Jardim Brasil"):
+        ficha = ficha_do_bairro(nome)
+        assert _mapa_pdf_direto(ficha) is None
+        assert _mapa_da_cidade(ficha) == MAPA_CIDADE
         secao = _secao_bairro({"nome": nome})
-        assert "não inclua link de mapa neste texto" in secao
-        trecho_mapa = secao.rsplit("Mapa no artigo:", 1)[-1]
-        assert "](" not in trecho_mapa and MAPAS_PREFEITURA not in trecho_mapa
+        assert (f"[PDF do mapa completo da cidade, da Prefeitura de "
+                f"Indaiatuba]({MAPA_CIDADE})") in secao
+        assert "mapa completo da cidade" in secao
+        assert "não tem mapa próprio" in secao
+        assert "PDF direto do mapa oficial" not in secao
+        assert f"]({MAPAS_PREFEITURA})" not in secao
+    # Bairro sem registro no arquivo: nenhum link de mapa.
+    assert ficha_do_bairro("Bairro Que Nao Existe") is None
+    assert _mapa_pdf_direto(ficha_do_bairro("Bairro Que Nao Existe")) is None
+    assert _mapa_da_cidade(ficha_do_bairro("Bairro Que Nao Existe")) is None
+    secao = _secao_bairro({"nome": "Bairro Que Nao Existe"})
+    assert "não inclua link de mapa neste texto" in secao
+    trecho_mapa = secao.rsplit("Mapa no artigo:", 1)[-1]
+    assert "](" not in trecho_mapa and MAPAS_PREFEITURA not in trecho_mapa
+    # O mapa da cidade nunca passa por mapa do bairro, e vice-versa.
     assert _mapa_pdf_direto({"mapa_oficial_url": MAPAS_PREFEITURA}) is None
+    assert _mapa_pdf_direto({"mapa_oficial_url": MAPA_CIDADE}) is None
+    assert _mapa_pdf_direto({"mapa_oficial_url": MAPA_CIDADE,
+                             "mapa_tipo": "cidade"}) is None
     assert _mapa_pdf_direto({"mapa_oficial_url": None}) is None
     assert _mapa_pdf_direto(None) is None
-    # Registro novo do script tambem nasce sem link: so a pesquisa pode
-    # gravar um PDF direto conferido.
+    assert _mapa_da_cidade({"mapa_oficial_url": MAPA_CIDADE,
+                            "mapa_tipo": "cidade"}) == MAPA_CIDADE
+    assert _mapa_da_cidade({"mapa_oficial_url": MAPAS_PREFEITURA}) is None
+    assert _mapa_da_cidade(None) is None
+    # Registro novo do script nasce com o mapa completo da cidade,
+    # marcado como mapa da cidade; a pesquisa troca pelo PDF do
+    # bairro quando ele existe.
     from atualizar_arquivo_bairros import novo
-    assert novo("Bairro Novo Para Teste")["mapa_oficial_url"] is None
+    registro_novo = novo("Bairro Novo Para Teste")
+    assert registro_novo["mapa_oficial_url"] == MAPA_CIDADE
+    assert registro_novo["mapa_tipo"] == "cidade"
     for seed in range(40):
         md, c = gerar_md(seed, "2026-12-20", [])
         assert "### 3.1 Arquivo do bairro e mapa oficial" in md
         secao = md.split("### 3.1 Arquivo do bairro e mapa oficial", 1)[1]
         secao = secao.split("\n## 4. Execute nesta ordem", 1)[0]
         assert f"]({MAPAS_PREFEITURA})" not in secao
-        url = _mapa_pdf_direto(ficha_do_bairro(c["bairro"]["nome"]))
+        ficha = ficha_do_bairro(c["bairro"]["nome"])
+        url = _mapa_pdf_direto(ficha)
+        cidade = _mapa_da_cidade(ficha)
         if url:
             assert f"]({url})" in secao
             assert "PDF direto do mapa oficial" in secao
+            assert "Cartório de Registro de Imóveis" in secao
+            assert "nunca meça distância" in secao
+        elif cidade:
+            assert f"]({cidade})" in secao
+            assert "mapa completo da cidade" in secao
+            assert "não tem mapa próprio" in secao
+            assert "PDF direto do mapa oficial" not in secao
             assert "Cartório de Registro de Imóveis" in secao
             assert "nunca meça distância" in secao
         else:

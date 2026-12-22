@@ -409,6 +409,12 @@ entregar. Página de privacidade não sai deste gerador.
 
 MAPAS_PREFEITURA = "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
 
+# Mapa completo da cidade (malha urbana, uso do solo), PDF direto da
+# Prefeitura. Decisão de Diego, 2026-12-22: bairro sem mapa próprio na
+# página de mapas usa este link, sempre dito como mapa da cidade
+# inteira, nunca como mapa do bairro.
+MAPA_CIDADE = "https://www.indaiatuba.sp.gov.br/download/52649/"
+
 
 def _normalizar(s):
     return "".join(c for c in unicodedata.normalize("NFKD", s or "")
@@ -433,18 +439,22 @@ def ficha_do_bairro(nome):
 
 
 def _mapa_pdf_direto(ficha):
-    """URL do PDF direto do mapa, ou None.
+    """URL do PDF direto do mapa DO BAIRRO, ou None.
 
     Regra 10 do arquivo de bairros (Diego, 2026-12-22): só vale o link
     oficial da Prefeitura em `/download/<número>/`, que abre o PDF do
     loteamento. Campo vazio e o endereço da página de mapas não são o
-    link do mapa do bairro."""
+    link do mapa do bairro. O mapa completo da cidade (MAPA_CIDADE,
+    mapa_tipo 'cidade') também não é o mapa do bairro: ele tem função
+    própria, `_mapa_da_cidade`."""
     if not ficha:
         return None
     url = ficha.get("mapa_oficial_url")
     if not isinstance(url, str):
         return None
     url = url.strip()
+    if url == MAPA_CIDADE or ficha.get("mapa_tipo") == "cidade":
+        return None
     partes = urlparse(url)
     if partes.scheme != "https":
         return None
@@ -455,14 +465,34 @@ def _mapa_pdf_direto(ficha):
     return url
 
 
+def _mapa_da_cidade(ficha):
+    """URL do mapa completo da cidade para este bairro, ou None.
+
+    Decisão de Diego, 2026-12-22: bairro sem mapa próprio na página de
+    mapas usa o link do mapa completo da cidade, gravado no registro
+    com mapa_tipo 'cidade'. Só vale quando o campo traz exatamente
+    MAPA_CIDADE; qualquer outro valor não vira link da cidade."""
+    if not ficha:
+        return None
+    url = ficha.get("mapa_oficial_url")
+    if not isinstance(url, str):
+        return None
+    if url.strip() != MAPA_CIDADE:
+        return None
+    return MAPA_CIDADE
+
+
 def _secao_bairro(b):
     """Ficha + mapa oficial, em um lugar só da pauta.
 
     Diego, 2026-12-22: havendo PDF direto confirmado, a frase do artigo
-    usa esse link. Sem PDF direto, a pauta não aponta para a página de
-    mapas nem inclui link de mapa para esse bairro."""
+    usa esse link. Sem PDF próprio, mas com registro no arquivo, a
+    frase usa o mapa completo da cidade, dito como mapa da cidade
+    inteira. Sem registro, a pauta não aponta para a página de mapas
+    nem inclui link de mapa para esse bairro."""
     f = ficha_do_bairro(b["nome"])
     mapa_pdf = _mapa_pdf_direto(f)
+    mapa_cidade = _mapa_da_cidade(f)
     linhas = ["### 3.1 Arquivo do bairro e mapa oficial", ""]
     if f is None:
         linhas.append(f"O arquivo de bairros ainda não tem {b['nome']}. "
@@ -508,6 +538,26 @@ def _secao_bairro(b):
                    "do Cartório de Registro de Imóveis. É serviço, não é o "
                    "assunto nem o fecho do texto, e não substitui preço nem "
                    "opinião. Fato do arquivo acima (escola, saúde, fato oficial) "
+                   "só entra se for critério real da faixa daquele texto e "
+                   "mudar a decisão. Nunca copie o mapa como "
+                   "imagem, nunca meça distância nele e nunca tire dele escola, "
+                   "posto de saúde ou CEP sem outra fonte."]
+    elif mapa_cidade:
+        frase = (f'"O mapa completo da cidade de Indaiatuba está no [PDF '
+                 f'do mapa completo da cidade, da Prefeitura de '
+                 f'Indaiatuba]({mapa_cidade})."')
+        linhas += ["",
+                   "Mapa no artigo, obrigatório e uma vez só, em frase simples no "
+                   "corpo (não é convite, não conta como imóvel): " + frase +
+                   " Este bairro não tem mapa próprio na página de mapas da "
+                   "Prefeitura, por isso o link é o do mapa completo da "
+                   "cidade: deixe isso claro na frase, com palavras do dia "
+                   "a dia, sem nunca dar a entender que é o mapa do bairro. "
+                   "Acrescente o aviso da própria Prefeitura: o mapa é para "
+                   "consultar, e o papel que vale é o do Cartório de "
+                   "Registro de Imóveis. É serviço, não é o assunto nem o "
+                   "fecho do texto, e não substitui preço nem opinião. "
+                   "Fato do arquivo acima (escola, saúde, fato oficial) "
                    "só entra se for critério real da faixa daquele texto e "
                    "mudar a decisão. Nunca copie o mapa como "
                    "imagem, nunca meça distância nele e nunca tire dele escola, "

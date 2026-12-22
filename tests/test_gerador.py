@@ -47,7 +47,7 @@ def test_padrao_atual_do_blog_no_md():
         for trecho in ["captacaoMeioRehypePlugin",
                        "2.500 caracteres", "28% e 72%", "semCaptacao",
                        "src/data/tabela-viva.json", "ImoveisDoTema",
-                       "CaptacaoEmail", "Casa até R$ 400 mil",
+                       "CaptacaoEmail", "Casa em bairro aberto",
                        "Lançamento, ainda em obra",
                        "publishDate: 2026-12-20", 'author: "Imobiliária Saber"',
                        "limite: 6", "ainda não está pronto para morar",
@@ -87,7 +87,9 @@ def test_datas_reais_sem_regra_velha():
 
 def test_opcoes_captacao_exatas_e_condominio_fechado():
     from src.gerador import OPCOES_CAPTACAO, _bairros_de
-    assert OPCOES_CAPTACAO == ("Casa até R$ 400 mil", "Apartamento",
+    # Primeira opcao virou "Casa em bairro aberto" (Diego, 2026-12-22;
+    # nao existe mais opcao por faixa de preco).
+    assert OPCOES_CAPTACAO == ("Casa em bairro aberto", "Apartamento",
         "Casa em condomínio", "Lote em condomínio", "Lançamento, ainda em obra")
     for seed in range(40):
         md = gerar_md(seed, "2026-12-20", [])[0]
@@ -291,8 +293,11 @@ def test_arquivo_bairros_e_mapa_oficial():
         assert _mapa_pdf_direto(ficha) is None
         assert _mapa_da_cidade(ficha) == MAPA_CIDADE
         secao = _secao_bairro({"nome": nome})
-        assert (f"[PDF do mapa completo da cidade, da Prefeitura de "
-                f"Indaiatuba]({MAPA_CIDADE})") in secao
+        # Frase curta do mapa da cidade (Diego, 2026-12-22, texto
+        # mais curto): so a frase de que nao tem mapa disponivel e o
+        # link com o texto "Mapa completo da cidade".
+        assert "Este bairro não tem mapa disponível na Prefeitura." in secao
+        assert f"[Mapa completo da cidade]({MAPA_CIDADE})" in secao
         assert "mapa completo da cidade" in secao
         assert "não tem mapa próprio" in secao
         assert "PDF direto do mapa oficial" not in secao

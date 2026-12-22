@@ -489,8 +489,10 @@ def _secao_bairro(b):
 
     Diego, 2026-12-22: havendo PDF direto confirmado, a frase do artigo
     usa esse link. Sem PDF próprio, mas com registro no arquivo, a
-    frase usa o mapa completo da cidade, dito como mapa da cidade
-    inteira. Sem registro, a pauta não aponta para a página de mapas
+    frase é a curta: diz que o bairro não tem mapa disponível na
+    Prefeitura e o link, com o texto "Mapa completo da cidade", abre
+    o mapa completo da cidade (texto mais curto, Diego, 2026-12-22).
+    Sem registro, a pauta não aponta para a página de mapas
     nem inclui link de mapa para esse bairro. Na frase do mapa da
     cidade, nada de "ainda": bairro sem mapa próprio é em geral
     bairro antigo, que provavelmente nunca terá mapa próprio na
@@ -548,17 +550,19 @@ def _secao_bairro(b):
                    "imagem, nunca meça distância nele e nunca tire dele escola, "
                    "posto de saúde ou CEP sem outra fonte."]
     elif mapa_cidade:
-        frase = (f'"O mapa completo da cidade de Indaiatuba está no [PDF '
-                 f'do mapa completo da cidade, da Prefeitura de '
-                 f'Indaiatuba]({mapa_cidade})."')
+        frase = (f'"Este bairro não tem mapa disponível na Prefeitura. '
+                 f'[Mapa completo da cidade]({mapa_cidade})"')
         linhas += ["",
                    "Mapa no artigo, obrigatório e uma vez só, em frase simples no "
                    "corpo (não é convite, não conta como imóvel): " + frase +
-                   " Este bairro não tem mapa próprio na página de mapas da "
-                   "Prefeitura, por isso o link é o do mapa completo da "
-                   "cidade: deixe isso claro na frase, com palavras do dia "
-                   "a dia, sem nunca dar a entender que é o mapa do bairro. "
-                   "Nada de \"ainda\" nessa explicação: são justamente os "
+                   " Frase curta de propósito (Diego, 2026-12-22, texto "
+                   "mais curto, no lugar da frase comprida anterior): ela "
+                   "diz que o bairro não tem mapa disponível e o link, com "
+                   "o texto \"Mapa completo da cidade\", abre o PDF do "
+                   "mapa completo da cidade. Este bairro não tem mapa "
+                   "próprio na página de mapas da Prefeitura: nunca dê a "
+                   "entender que o link é o mapa do bairro. "
+                   "Nada de \"ainda\" nessa frase: são justamente os "
                    "bairros mais antigos, que provavelmente nunca terão "
                    "mapa próprio na Prefeitura (Diego, 2026-12-22). "
                    "Acrescente o aviso da própria Prefeitura: o mapa é para "

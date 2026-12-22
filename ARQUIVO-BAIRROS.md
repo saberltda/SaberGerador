@@ -73,7 +73,14 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
     próprio na Prefeitura — a frase diz que o bairro não tem mapa
     disponível e pronto, sem dar a entender que o mapa vai chegar um
     dia. Vale para a página de bairros do blog e para a pauta do
-    gerador (seção 3.1).
+    gerador (seção 3.1). **Frase curta do mapa da cidade (Diego,
+    2026-12-22):** na página de bairros do blog e na pauta do
+    gerador, o bairro sem mapa próprio mostra só a frase "Este
+    bairro não tem mapa disponível na Prefeitura." e o link com o
+    texto "Mapa completo da cidade", apontando para o PDF do mapa
+    completo. Saiu a frase do meio ("O link abre o mapa completo
+    da cidade de Indaiatuba.") e o "(Prefeitura)" do texto do
+    link. Motivo: texto mais curto, decisão de Diego.
 
 ## Rotina
 

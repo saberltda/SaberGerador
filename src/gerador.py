@@ -53,10 +53,12 @@ TITULOS = BASE / "titulos-publicados.txt"  # opcional, um título por linha
 TEMAS_RECENTES = 12  # evita repetir tema dos últimos 12 registros, se der
 
 # As CINCO opções reais do formulário do blog/Kit (2026-12-20), fonte
-# única. Não existe opção por faixa de preço além da primeira, e
-# nenhuma IA pode inventar, resumir, trocar ou acrescentar opção.
+# única. Nenhuma IA pode inventar, resumir, trocar ou acrescentar
+# opção. Em 2026-12-22 Diego trocou a primeira: saiu a faixa de
+# preço ("Casa até R$ 400 mil"), entrou "Casa em bairro aberto" —
+# não existe mais opção por faixa de preço.
 OPCOES_CAPTACAO = (
-    "Casa até R$ 400 mil",
+    "Casa em bairro aberto",
     "Apartamento",
     "Casa em condomínio",
     "Lote em condomínio",

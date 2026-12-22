@@ -67,7 +67,13 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
     cidade, nunca o mapa do bairro. Registro novo do script de
     atualização já nasce assim; a pesquisa troca pelo PDF do bairro
     quando ele existe. O item "mapa próprio não confirmado" continua
-    em `nao_confirmado` nesses registros.
+    em `nao_confirmado` nesses registros. **Sem "ainda" na frase do
+    mapa da cidade (Diego, 2026-12-22):** bairro sem mapa próprio é
+    em geral bairro antigo, que provavelmente nunca terá mapa
+    próprio na Prefeitura — a frase diz que o bairro não tem mapa
+    disponível e pronto, sem dar a entender que o mapa vai chegar um
+    dia. Vale para a página de bairros do blog e para a pauta do
+    gerador (seção 3.1).
 
 ## Rotina
 

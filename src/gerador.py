@@ -489,7 +489,10 @@ def _secao_bairro(b):
     usa esse link. Sem PDF próprio, mas com registro no arquivo, a
     frase usa o mapa completo da cidade, dito como mapa da cidade
     inteira. Sem registro, a pauta não aponta para a página de mapas
-    nem inclui link de mapa para esse bairro."""
+    nem inclui link de mapa para esse bairro. Na frase do mapa da
+    cidade, nada de "ainda": bairro sem mapa próprio é em geral
+    bairro antigo, que provavelmente nunca terá mapa próprio na
+    Prefeitura (Diego, 2026-12-22)."""
     f = ficha_do_bairro(b["nome"])
     mapa_pdf = _mapa_pdf_direto(f)
     mapa_cidade = _mapa_da_cidade(f)
@@ -553,6 +556,9 @@ def _secao_bairro(b):
                    "Prefeitura, por isso o link é o do mapa completo da "
                    "cidade: deixe isso claro na frase, com palavras do dia "
                    "a dia, sem nunca dar a entender que é o mapa do bairro. "
+                   "Nada de \"ainda\" nessa explicação: são justamente os "
+                   "bairros mais antigos, que provavelmente nunca terão "
+                   "mapa próprio na Prefeitura (Diego, 2026-12-22). "
                    "Acrescente o aviso da própria Prefeitura: o mapa é para "
                    "consultar, e o papel que vale é o do Cartório de "
                    "Registro de Imóveis. É serviço, não é o assunto nem o "

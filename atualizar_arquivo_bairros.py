@@ -14,6 +14,11 @@ https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/
 com o aviso de que são meramente informativos e prevalece o Cartório
 de Registro de Imóveis (conferido em 2026-12-20). `nome_oficial_prefeitura`
 só entra quando o nome está naquela lista; parecido não é igual.
+
+Pela regra 10 (Diego, 2026-12-22), `mapa_oficial_url` de um registro
+novo fica vazio. O campo só pode ser gravado pela pesquisa, depois de
+conferir que o endereço é o link direto `/download/<número>/` do PDF
+daquele loteamento. A página de mapas nunca é valor padrão do bairro.
 """
 import json
 import sqlite3
@@ -120,7 +125,7 @@ def novo(bairro, ativos=0, codigos=None):
         "bairro": bairro,
         "apelidos": [],
         "nome_oficial_prefeitura": PREFEITURA.get(bairro),
-        "mapa_oficial_url": MAPAS,
+        "mapa_oficial_url": None,
         "mapa_aviso": AVISO_MAPA,
         "duvida_nome": DUVIDA.get(bairro),
         "tipo": None, "tipo_fonte": None,

@@ -258,23 +258,51 @@ def test_lista_diaria_tema_secoes_sem_apagar_com_zero():
         assert md.count("Jardim Monte Verde") == 1
 
 def test_arquivo_bairros_e_mapa_oficial():
-    # Diego, 2026-12-20: arquivo de bairros com documento e, em todo
-    # bairro, o link oficial da Prefeitura com o mapa.
-    from src.gerador import MAPAS_PREFEITURA, ficha_do_bairro
+    # Diego, 2026-12-22: a pauta usa o PDF direto do mapa quando o
+    # arquivo o confirma. Sem PDF direto, nao aponta para a pagina de
+    # mapas e nao inclui link de mapa na secao 3.1.
+    from src.gerador import (MAPAS_PREFEITURA, _mapa_pdf_direto,
+                             _secao_bairro, ficha_do_bairro)
     assert MAPAS_PREFEITURA == "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
     f = ficha_do_bairro("Loteamento Residencial Monte Verde")
     assert f and f["nome_oficial_prefeitura"] and "Aberto" in f["tipo"]
-    assert ficha_do_bairro("Bairro Que Nao Existe") is None
+    url_direta = _mapa_pdf_direto(f)
+    assert url_direta == f["mapa_oficial_url"] and "/download/" in url_direta
+    secao_direta = _secao_bairro({"nome": "Loteamento Residencial Monte Verde"})
+    assert (f"[PDF direto do mapa oficial da Prefeitura de Indaiatuba]"
+            f"({url_direta})") in secao_direta
+    assert f"]({MAPAS_PREFEITURA})" not in secao_direta
+    # Centro tem ficha sem PDF; Jardim Brasil ainda guarda o endereco da
+    # pagina em registro pendente; nenhum dos dois pode virar link.
+    for nome in ("Centro", "Jardim Brasil", "Bairro Que Nao Existe"):
+        assert _mapa_pdf_direto(ficha_do_bairro(nome)) is None
+        secao = _secao_bairro({"nome": nome})
+        assert "não inclua link de mapa neste texto" in secao
+        trecho_mapa = secao.rsplit("Mapa no artigo:", 1)[-1]
+        assert "](" not in trecho_mapa and MAPAS_PREFEITURA not in trecho_mapa
+    assert _mapa_pdf_direto({"mapa_oficial_url": MAPAS_PREFEITURA}) is None
+    assert _mapa_pdf_direto({"mapa_oficial_url": None}) is None
+    assert _mapa_pdf_direto(None) is None
+    # Registro novo do script tambem nasce sem link: so a pesquisa pode
+    # gravar um PDF direto conferido.
+    from atualizar_arquivo_bairros import novo
+    assert novo("Bairro Novo Para Teste")["mapa_oficial_url"] is None
     for seed in range(40):
         md, c = gerar_md(seed, "2026-12-20", [])
         assert "### 3.1 Arquivo do bairro e mapa oficial" in md
-        assert md.count(MAPAS_PREFEITURA) >= 1
-        assert "Cartório de Registro de Imóveis" in md
-        assert "nunca meça distância" in md
-        ficha = ficha_do_bairro(c["bairro"]["nome"])
-        if not (ficha and ficha.get("nome_oficial_prefeitura")):
-            # sem nome na lista, nunca afirmar que o mapa dele esta la
-            assert "O mapa oficial do loteamento está" not in md
+        secao = md.split("### 3.1 Arquivo do bairro e mapa oficial", 1)[1]
+        secao = secao.split("\n## 4. Execute nesta ordem", 1)[0]
+        assert f"]({MAPAS_PREFEITURA})" not in secao
+        url = _mapa_pdf_direto(ficha_do_bairro(c["bairro"]["nome"]))
+        if url:
+            assert f"]({url})" in secao
+            assert "PDF direto do mapa oficial" in secao
+            assert "Cartório de Registro de Imóveis" in secao
+            assert "nunca meça distância" in secao
+        else:
+            assert "não inclua link de mapa neste texto" in secao
+            trecho_mapa = secao.rsplit("Mapa no artigo:", 1)[-1]
+            assert "](" not in trecho_mapa
 
 
 def test_linha_editorial_2026_12_21():

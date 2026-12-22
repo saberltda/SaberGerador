@@ -43,6 +43,7 @@ import random
 import unicodedata
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 BASE = Path(__file__).resolve().parent.parent
@@ -431,13 +432,37 @@ def ficha_do_bairro(nome):
     return None
 
 
+def _mapa_pdf_direto(ficha):
+    """URL do PDF direto do mapa, ou None.
+
+    Regra 10 do arquivo de bairros (Diego, 2026-12-22): só vale o link
+    oficial da Prefeitura em `/download/<número>/`, que abre o PDF do
+    loteamento. Campo vazio e o endereço da página de mapas não são o
+    link do mapa do bairro."""
+    if not ficha:
+        return None
+    url = ficha.get("mapa_oficial_url")
+    if not isinstance(url, str):
+        return None
+    url = url.strip()
+    partes = urlparse(url)
+    if partes.scheme != "https":
+        return None
+    if partes.netloc not in {"www.indaiatuba.sp.gov.br", "indaiatuba.sp.gov.br"}:
+        return None
+    if not partes.path.startswith("/download/"):
+        return None
+    return url
+
+
 def _secao_bairro(b):
     """Ficha + mapa oficial, em um lugar só da pauta.
 
-    Diego, 2026-12-20: em todo bairro, o link oficial da Prefeitura com
-    o mapa. Bairro fora daquela lista recebe o link sem a afirmação de
-    que o mapa dele está lá — link certo, frase honesta."""
+    Diego, 2026-12-22: havendo PDF direto confirmado, a frase do artigo
+    usa esse link. Sem PDF direto, a pauta não aponta para a página de
+    mapas nem inclui link de mapa para esse bairro."""
     f = ficha_do_bairro(b["nome"])
+    mapa_pdf = _mapa_pdf_direto(f)
     linhas = ["### 3.1 Arquivo do bairro e mapa oficial", ""]
     if f is None:
         linhas.append(f"O arquivo de bairros ainda não tem {b['nome']}. "
@@ -470,27 +495,31 @@ def _secao_bairro(b):
             linhas.append("- Não confirmado: " + ", ".join(f["nao_confirmado"]))
         if f.get("conferido_em"):
             linhas.append(f"- Arquivo conferido em {f['conferido_em']}.")
-    if oficial:
-        frase = (f'"O mapa oficial do loteamento está na [página de mapas da '
-                 f'Prefeitura de Indaiatuba]({MAPAS_PREFEITURA}), com o nome '
-                 f'{oficial}."')
+    if mapa_pdf:
+        nome_oficial = f", com o nome {oficial}" if oficial else ""
+        frase = (f'"O mapa oficial do loteamento está no [PDF direto do mapa '
+                 f'oficial da Prefeitura de Indaiatuba]({mapa_pdf})'
+                 f'{nome_oficial}."')
+        linhas += ["",
+                   "Mapa no artigo, obrigatório e uma vez só, em frase simples no "
+                   "corpo (não é convite, não conta como imóvel): " + frase +
+                   " Acrescente, com palavras do dia a dia, o aviso da própria "
+                   "Prefeitura: o mapa é para consultar, e o papel que vale é o "
+                   "do Cartório de Registro de Imóveis. É serviço, não é o "
+                   "assunto nem o fecho do texto, e não substitui preço nem "
+                   "opinião. Fato do arquivo acima (escola, saúde, fato oficial) "
+                   "só entra se for critério real da faixa daquele texto e "
+                   "mudar a decisão. Nunca copie o mapa como "
+                   "imagem, nunca meça distância nele e nunca tire dele escola, "
+                   "posto de saúde ou CEP sem outra fonte."]
     else:
-        frase = (f'"Os mapas oficiais dos loteamentos ficam na [página de mapas '
-                 f'da Prefeitura de Indaiatuba]({MAPAS_PREFEITURA})." Sem afirmar '
-                 "que o mapa deste bairro está lá: ele não foi achado naquela "
-                 "lista quando o arquivo foi conferido.")
-    linhas += ["",
-               "Mapa no artigo, obrigatório e uma vez só, em frase simples no "
-               "corpo (não é convite, não conta como imóvel): " + frase +
-               " Acrescente, com palavras do dia a dia, o aviso da própria "
-               "Prefeitura: o mapa é para consultar, e o papel que vale é o "
-               "do Cartório de Registro de Imóveis. É serviço, não é o "
-               "assunto nem o fecho do texto, e não substitui preço nem "
-               "opinião. Fato do arquivo acima (escola, saúde, fato oficial) "
-               "só entra se for critério real da faixa daquele texto e "
-               "mudar a decisão. Nunca copie o mapa como "
-               "imagem, nunca meça distância nele e nunca tire dele escola, "
-               "posto de saúde ou CEP sem outra fonte."]
+        linhas += ["",
+                   "Mapa no artigo: não inclua link de mapa neste texto. "
+                   "O arquivo não confirma o PDF direto deste bairro, e a "
+                   "página de mapas da Prefeitura não é o link do mapa dele. "
+                   "Fato do arquivo acima (escola, saúde, fato oficial) "
+                   "só entra se for critério real da faixa daquele texto e "
+                   "mudar a decisão."]
     return "\n".join(linhas) + "\n"
 
 

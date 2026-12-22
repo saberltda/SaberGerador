@@ -194,3 +194,29 @@ o script de atualização nasce registros novos já com o mapa da
 cidade. Estado: 34 registros com mapa do bairro, 59 com mapa da
 cidade, de 93; a contagem de parciais e pendentes não muda (40
 parciais, 53 pendentes).
+
+Atualização 2026-12-22 (lote 8): 45 parciais, 48 pendentes, de 93.
+Entraram no lote 8: Jardim Brasil, Jardim Casablanca, Jardim
+Esplanada II, Jardim Hubert e Jardim Itamaracá — os 5 pelo Cadastro
+Imobiliário da Prefeitura (tabela de 01/06/2026), com CEP por rua.
+Jardim Brasil tem escola, creche e UBS provadas dentro (EMEB Dom
+Ildefonso Stehle e Creche Prof.ª Dalva Coltro Denny, na Rua Tereza
+Bonito; UBS Jd. Brasil, na Av. Luiz Carlos Prestes, 305) e decreto
+de viela de 2010. Jardim Esplanada II tem a UBS Jardim Esplanada
+dentro (Rua Pedro Donda, 171) e a sede da Prefeitura fica no bairro;
+escola pública dentro não foi confirmada. Jardim Itamaracá tem
+escola e UBS provadas dentro (EMEB Prof. João Emílio Angelieri, na
+Rua Teotônio Vilela, 136; UBS Itamaracá, na Rua Romário Capossoli,
+86). Jardim Hubert já existia em 2007 (Imprensa Oficial nº 431, de
+14/11/2007); escola e saúde dentro não foram confirmadas, nem no
+Jardim Casablanca. Tipo aberto/fechado e decreto de aprovação não
+foram provados em nenhum dos 5: no Jardim Casablanca, a lista do
+sorteio diz condomínio fechado, mas a página da SEMURB de Coleta
+Domiciliar Urbana 2026 não traz o bairro entre os condomínios
+fechados do programa — sem documento que prove erro, o
+`assets/bairros.json` não foi alterado. Os 5 constam na página de
+mapas da Prefeitura, mas o site não abriu no navegador nesta data e
+o link direto do PDF de cada mapa não foi obtido: os 5 ficaram com
+o mapa completo da cidade (`mapa_tipo: "cidade"`), com o item em
+`nao_confirmado`. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote8.json`.

@@ -1,0 +1,922 @@
+{
+  "bairros": [
+    {
+      "ano": null,
+      "bairro": "Jardim Brasil",
+      "ceps": [
+        {
+          "cep": "13340-111",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Luiz Carlos Prestes (denominação antiga 1)"
+        },
+        {
+          "cep": "13340-102",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Efraim Wolf (denominação antiga 2)"
+        },
+        {
+          "cep": "13340-110",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Benedito Vaciloto (denominação antiga 3)"
+        },
+        {
+          "cep": "13340-102",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Praça José Ephraim Wolf (denominação antiga 3)"
+        },
+        {
+          "cep": "13340-126",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Natale Fiorenzi (denominação antiga 4)"
+        },
+        {
+          "cep": "13340-112",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Edvaldo Alfio Boldrini (denominação antiga 5)"
+        },
+        {
+          "cep": "13340-122",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Afonso Sassi (denominação antiga 6)"
+        },
+        {
+          "cep": "13340-114",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Floriano Amaral de Camargo (Cabeção) (denominação antiga 7)"
+        },
+        {
+          "cep": "13340-115",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Deolinda Maneira Severo, Prof.ª (denominação antiga 8)"
+        },
+        {
+          "cep": "13340-124",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tereza Bonito (denominação antiga 9)"
+        },
+        {
+          "cep": "13340-121",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Ivonette Delboni (denominação antiga 10)"
+        },
+        {
+          "cep": "13340-116",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Lourenço Martim do Amaral (denominação antiga 11)"
+        },
+        {
+          "cep": "13340-120",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Orlando Garrido Medina, Sold. (denominação antiga 12)"
+        },
+        {
+          "cep": "13340-125",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Domingos Tomazetto (denominação antiga 13)"
+        },
+        {
+          "cep": "13330-000",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Miguel Bonito (denominação antiga 14)"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Rua Tereza Bonito, s/nº - Jardim Brasil",
+          "fonte": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/",
+          "nome": "EMEB Dom Ildefonso Stehle"
+        },
+        {
+          "data_fonte": null,
+          "endereco": "Rua Tereza Bonito, 181 - Jardim Brasil",
+          "fonte": "https://saae.sp.gov.br/noticias/noticias-gerais/biodiesel-urbano-descarte-de-oleo-de-cozinha-usado",
+          "nome": "Creche Prof.ª Dalva Coltro Denny"
+        }
+      ],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome BRASIL.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Brasil; o link direto do PDF do mapa deste loteamento não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador em 2026-12-22), então fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 27, BRASIL JD, com 15 logradouros, todos com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2010-08-03",
+          "fato": "O Decreto nº 10.771, de 3 de agosto de 2010, cancelou viela sanitária no loteamento Jardim Brasil (quadra N). O loteamento, portanto, já existia em 2010.",
+          "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial de consulta de decretos de vielas canceladas da Prefeitura relaciona outras vielas canceladas no Jardim Brasil (quadras D, K, M, P, Q e W).",
+          "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A lista oficial de unidades escolares da Prefeitura (ensino fundamental) traz a EMEB Dom Ildefonso Stehle, na Rua Tereza Bonito, s/nº, Jardim Brasil — rua do próprio loteamento no Cadastro Imobiliário (denominação antiga 9, CEP 13340-124).",
+          "fonte": "Prefeitura de Indaiatuba - Educação, unidades escolares do ensino fundamental - https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial da Secretaria Municipal de Saúde traz a Unidade Básica de Saúde - Jd. Brasil, na Avenida Luiz Carlos Prestes, 305 — avenida do próprio loteamento no Cadastro Imobiliário (denominação antiga 1, CEP 13340-111).",
+          "fonte": "Prefeitura de Indaiatuba - Saúde, Atenção Básica, UBS Jd. Brasil - https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-jd.-brasil/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+          "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Educação, unidades escolares do ensino fundamental (EMEB Dom Ildefonso Stehle)",
+          "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+        },
+        {
+          "nome": "SAAE Indaiatuba - Ecopontos (Creche Dalva Coltro Denny, Rua Tereza Bonito, 181 - Jd. Brasil)",
+          "url": "https://saae.sp.gov.br/noticias/noticias-gerais/biodiesel-urbano-descarte-de-oleo-de-cozinha-usado"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Saúde, UBS Jd. Brasil",
+          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-jd.-brasil/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "mapa próprio do loteamento em PDF direto: não confirmado nesta pesquisa (o loteamento consta na página de mapas de loteamentos da Prefeitura, mas o site não abriu no navegador em 2026-12-22 e o link direto do PDF não foi obtido); por decisão de Diego de 2026-12-22, o link de mapa deste registro é o mapa completo da cidade de Indaiatuba (mapa_tipo 'cidade'), que não é o mapa deste bairro"
+      ],
+      "nome_oficial_prefeitura": "Jardim Brasil",
+      "saude_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Avenida Luiz Carlos Prestes, 305 - Jardim Brasil, CEP 13340-111",
+          "fonte": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-jd.-brasil/",
+          "nome": "Unidade Básica de Saúde - Jd. Brasil (UBS Jd. Brasil)"
+        }
+      ],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Jardim Casablanca",
+      "ceps": [
+        {
+          "cep": "13338-201",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Lucia Monteiro Soster (denominação antiga Projetada 01)"
+        },
+        {
+          "cep": "13338-202",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Ignêz Maria de Oliveira (denominação antiga Projetada 02)"
+        },
+        {
+          "cep": "13338-203",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Adailton Michak (denominação antiga Projetada 03)"
+        },
+        {
+          "cep": "13338-204",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Maria Aparecido de Campos (denominação antiga Projetada 04)"
+        },
+        {
+          "cep": "13338-205",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio Soares dos Santos (denominação antiga Projetada 05)"
+        },
+        {
+          "cep": "13338-206",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Douglas Rodrigues Freire (denominação antiga Projetada 06)"
+        },
+        {
+          "cep": "13338-207",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Willian dos Santos Silva (denominação antiga Projetada 07)"
+        },
+        {
+          "cep": "13338-208",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Adelina Giacomini Cavriani (denominação antiga Projetada 08)"
+        },
+        {
+          "cep": "13338-209",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Nicolau Amstalden, Pe. (denominação antiga Projetada 09)"
+        },
+        {
+          "cep": "13338-210",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Estevam Piria Neto (denominação antiga Projetada 10)"
+        },
+        {
+          "cep": "13338-211",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Suely Aragão Rocha (denominação antiga Projetada 11)"
+        },
+        {
+          "cep": "13338-212",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Elza Capanesi Zambonini (denominação antiga Projetada 12)"
+        },
+        {
+          "cep": "13338-213",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Zídio Franco \"Cipó\" (denominação antiga Projetada 13)"
+        },
+        {
+          "cep": "13338-214",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Heleno Severo Alves (denominação antiga Projetada 14)"
+        },
+        {
+          "cep": "13338-215",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José da Silva Bernabé (denominação antiga Projetada 15)"
+        },
+        {
+          "cep": "13338-216",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Paulo Ifanger (denominação antiga Projetada 16)"
+        },
+        {
+          "cep": "13338-217",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Cynira Ifanger, Prof.ª (denominação antiga Projetada 17)"
+        },
+        {
+          "cep": "13338-218",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Avenida Angelo Bertelli Netto (denominação antiga Projetada 18)"
+        },
+        {
+          "cep": "13338-219",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Jorge da Cruz Pereira (Adelito) (denominação antiga Projetada 19)"
+        },
+        {
+          "cep": "13338-220",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Dimas Alberto de Campos (denominação antiga Projetada 20)"
+        },
+        {
+          "cep": "13338-221",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Donizete Vieira Dantas \"GM Dantas\" (denominação antiga Projetada 21)"
+        },
+        {
+          "cep": "13338-222",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Miguel Nicolau Neto (denominação antiga Projetada 22)"
+        },
+        {
+          "cep": "13338-223",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Santo Expedito (denominação antiga Projetada 23)"
+        },
+        {
+          "cep": "13338-224",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Roberto Pires de Camargo (denominação antiga Projetada 24)"
+        },
+        {
+          "cep": "13338-225",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Alfio Mazzoni (denominação antiga Projetada 25)"
+        },
+        {
+          "cep": "13338-226",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Geraldo Rabello Carvalho, Sr. (denominação antiga Projetada 26)"
+        },
+        {
+          "cep": "13338-227",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Orlando Ratti (denominação antiga Projetada 27)"
+        },
+        {
+          "cep": "13338-229",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "ET Municipal Chafic Jose Saif (denominação antiga Av. Projetada 02)"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome CASABLANCA.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim CasaBlanca; o link direto do PDF do mapa deste loteamento não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador em 2026-12-22), então fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 330, CASABLANCA JD, com 31 logradouros: 28 com CEP por rua (as 27 ruas projetadas, hoje com nomes próprios, e a ET Municipal Chafic Jose Saif) e 3 sem CEP no bloco (Acesso, ET Municipal José Costa de Mesquita e Rua Esmeralda Fonseca Batista); a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2021-12-09",
+          "fato": "A Lei nº 7.724, de 9 de dezembro de 2021, denominou Rua Maria Aparecido de Campos o logradouro público do Jardim Casablanca — a denominação antiga Projetada 04 que o Cadastro Imobiliário traz para essa rua.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Leis Ordinárias de 2021, Lei nº 7.724/2021 - https://sapl.indaiatuba.sp.leg.br/consultas/legislacao/leis_ordinarias?ano_norma=2021"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial de consulta de decretos de vielas da Prefeitura relaciona o Jardim Casablanca com instituição de viela (quadra N, lotes 02 e 06; quadra R, lote 04; quadra S, lotes 01, 03 e 06) e vielas em outras quadras (AA, AD, B, O e U).",
+          "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial da SEMURB de Coleta Domiciliar Urbana 2026, que lista os condomínios residenciais fechados integrados ao programa de coleta, não traz o Jardim Casablanca.",
+          "fonte": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+          "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 7.724, de 9 de dezembro de 2021 (Rua Maria Aparecido de Campos)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/legislacao/leis_ordinarias?ano_norma=2021"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana 2026 (lista de condomínios residenciais fechados do programa)",
+          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (a lista do sorteio em assets/bairros.json diz condomínio fechado, mas nenhum documento oficial consultado prova portaria ou fechamento, e a página da SEMURB de Coleta Domiciliar Urbana 2026 não traz o bairro entre os condomínios residenciais fechados do programa; sem documento que prove erro, a zona do sorteio não foi alterada)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "mapa próprio do loteamento em PDF direto: não confirmado nesta pesquisa (o loteamento consta na página de mapas de loteamentos da Prefeitura, mas o site não abriu no navegador em 2026-12-22 e o link direto do PDF não foi obtido); por decisão de Diego de 2026-12-22, o link de mapa deste registro é o mapa completo da cidade de Indaiatuba (mapa_tipo 'cidade'), que não é o mapa deste bairro",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; escola perto não foi usada)",
+        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; unidade perto não foi usada)"
+      ],
+      "nome_oficial_prefeitura": "Jardim CasaBlanca",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Jardim Esplanada II",
+      "ceps": [
+        {
+          "cep": "13331-501",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Avenida Fábio Ferraz Bicudo (denominação antiga 1)"
+        },
+        {
+          "cep": "13331-505",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Pedro Maschietto, Dr. (denominação antiga 17, prolongamento da Rua 4 do Jardim Esplanada)"
+        },
+        {
+          "cep": "13331-580",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Faustina Deny Stifter (denominação antiga 18)"
+        },
+        {
+          "cep": "13331-583",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Guilherme Siebert Magnusson (denominação antiga 19)"
+        },
+        {
+          "cep": "13331-585",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Ernesto Ferrari (denominação antiga 20)"
+        },
+        {
+          "cep": "13331-588",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Thereza D'Alessandro Guidolim (denominação antiga 21)"
+        },
+        {
+          "cep": "13331-591",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Olivio Nicola D'Ercoli (denominação antiga 22)"
+        },
+        {
+          "cep": "13331-594",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio Benedetti (denominação antiga 23)"
+        },
+        {
+          "cep": "13331-597",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Maria Bellato Baddini (denominação antiga 24)"
+        },
+        {
+          "cep": "13331-600",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Olivatto (denominação antiga 25)"
+        },
+        {
+          "cep": "13331-603",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Romão Perez Corral (denominação antiga 26)"
+        },
+        {
+          "cep": "13331-606",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Armando Zanotello (denominação antiga 27)"
+        },
+        {
+          "cep": "13331-610",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio José Carnelos (denominação antiga 28)"
+        },
+        {
+          "cep": "13331-613",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Abrissio Dercoli (Bilim) (denominação antiga 29)"
+        },
+        {
+          "cep": "13331-616",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Rita Bueno de Angeli (denominação antiga 30)"
+        },
+        {
+          "cep": "13331-619",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Julio Luiz Escodro (denominação antiga 31)"
+        },
+        {
+          "cep": "13331-622",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Fernandez (denominação antiga 32)"
+        },
+        {
+          "cep": "13331-625",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Pedro Donda (denominação antiga 33)"
+        },
+        {
+          "cep": "13331-630",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Avenida Eng. Fábio Roberto Barnabé - M.E. e M.D."
+        },
+        {
+          "cep": "13330-000",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Alça Nilson Cardoso Carvalho"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome ESPLANADA II.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Esplanada II; o link direto do PDF do mapa deste loteamento não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador em 2026-12-22), então fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 220, ESPLANADA II, JARDIM, com 21 registros de logradouros, todos com CEP por rua (a Avenida Eng. Fábio Roberto Barnabé aparece nas margens esquerda e direita, com o mesmo CEP 13331-630); a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2003-10-23",
+          "fato": "A Lei nº 4.385, de 23 de outubro de 2003, denominou Maria Bellato Baddini a Rua 24 do Jardim Esplanada II — a denominação antiga 24 que o Cadastro Imobiliário traz hoje para essa rua.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 4.385, de 23 de outubro de 2003"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A sede da Prefeitura de Indaiatuba fica no bairro: Avenida Eng. Fábio Roberto Barnabé, 2.800, Jardim Esplanada II (endereço oficial que a Prefeitura publica no rodapé das suas páginas).",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos (rodapé com o endereço da sede) - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Notícia oficial da Prefeitura cita a UBS Jardim Esplanada, na Rua Pedro Donda, 171 — rua do próprio loteamento no Cadastro Imobiliário (denominação antiga 33, CEP 13331-625).",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa, notícia nº 34056 - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34056/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa, notícia nº 34056 (UBS Jardim Esplanada, Rua Pedro Donda, 171)",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34056/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "mapa próprio do loteamento em PDF direto: não confirmado nesta pesquisa (o loteamento consta na página de mapas de loteamentos da Prefeitura, mas o site não abriu no navegador em 2026-12-22 e o link direto do PDF não foi obtido); por decisão de Diego de 2026-12-22, o link de mapa deste registro é o mapa completo da cidade de Indaiatuba (mapa_tipo 'cidade'), que não é o mapa deste bairro",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; escola perto não foi usada)"
+      ],
+      "nome_oficial_prefeitura": "Jardim Esplanada II",
+      "saude_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Rua Pedro Donda, 171 - Jardim Esplanada II",
+          "fonte": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34056/",
+          "nome": "Unidade Básica de Saúde - Jardim Esplanada (UBS Jardim Esplanada)"
+        }
+      ],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Jardim Hubert",
+      "ceps": [
+        {
+          "cep": "13345-770",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Eduardo Augusto Raimundo (denominação antiga 1)"
+        },
+        {
+          "cep": "13345-773",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Maria do Carmo Pietro Bom (denominação antiga 2)"
+        },
+        {
+          "cep": "13345-776",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Zefiro Mattioni (denominação antiga 3)"
+        },
+        {
+          "cep": "13345-780",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Iolanda Fregnani Sombini (denominação antiga 4)"
+        },
+        {
+          "cep": "13345-783",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Manoel Miranda (denominação antiga 5)"
+        },
+        {
+          "cep": "13345-785",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Caetano Mantoaneli Junior (denominação antiga 6)"
+        },
+        {
+          "cep": "13345-788",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Alcides de Sousa (denominação antiga 7)"
+        },
+        {
+          "cep": "13345-791",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Anthenor de Godoy (denominação antiga 8)"
+        },
+        {
+          "cep": "13345-794",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Laura Tachinardi Maria Netto (denominação antiga 9)"
+        },
+        {
+          "cep": "13345-797",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Leo Amstalden (denominação antiga 10)"
+        },
+        {
+          "cep": "13345-800",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Lino Lui (denominação antiga 11)"
+        },
+        {
+          "cep": "13345-803",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Munhoz (denominação antiga 12)"
+        },
+        {
+          "cep": "13345-806",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Onório Novachi (denominação antiga 13)"
+        },
+        {
+          "cep": "13345-809",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Giaquinto"
+        },
+        {
+          "cep": "13345-815",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Avenida Eng. Fábio Roberto Barnabé - M.D."
+        },
+        {
+          "cep": "13345-812",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Avenida Manoel Ruz Peres"
+        },
+        {
+          "cep": "13348-570",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Paulo Von Ah (o Cadastro traz também o CEP 13348-573 para a mesma rua)"
+        },
+        {
+          "cep": "13330-000",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Praça Rotatória 133ª Subseção da OAB Indaiatuba"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome HUBERT.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Hubert; o link direto do PDF do mapa deste loteamento não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador em 2026-12-22), então fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 207, HUBERT, JARDIM, com 18 logradouros, todos com CEP por rua (a Rua Paulo Von Ah aparece com dois CEPs, 13348-570 e 13348-573); a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2007-11-14",
+          "fato": "A Imprensa Oficial do Município de 14 de novembro de 2007 (nº 431) traz cadastros de imóveis do Jardim Hubert, nas ruas João Munhoz e Laura Tachinardi Maria Netto — denominações antigas 12 e 9 do Cadastro Imobiliário atual. O loteamento, portanto, já existia em 2007.",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa Oficial nº 431, de 14/11/2007 - https://www.indaiatuba.sp.gov.br/download/2831"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial de consulta de decretos de vielas canceladas da Prefeitura relaciona o Jardim Hubert com vielas canceladas nas quadras I e P.",
+          "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+          "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa Oficial nº 431, de 14 de novembro de 2007",
+          "url": "https://www.indaiatuba.sp.gov.br/download/2831"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "mapa próprio do loteamento em PDF direto: não confirmado nesta pesquisa (o loteamento consta na página de mapas de loteamentos da Prefeitura, mas o site não abriu no navegador em 2026-12-22 e o link direto do PDF não foi obtido); por decisão de Diego de 2026-12-22, o link de mapa deste registro é o mapa completo da cidade de Indaiatuba (mapa_tipo 'cidade'), que não é o mapa deste bairro",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; escola perto não foi usada)",
+        "unidade pública de saúde dentro do bairro: não confirmado na fonte consultada (não é afirmação de inexistência; unidade perto não foi usada)"
+      ],
+      "nome_oficial_prefeitura": "Jardim Hubert",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Jardim Itamaracá",
+      "ceps": [
+        {
+          "cep": "13335-540",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tupinquins"
+        },
+        {
+          "cep": "13335-530",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Xavantes"
+        },
+        {
+          "cep": "13335-340",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Guarani"
+        },
+        {
+          "cep": "13335-330",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tupi"
+        },
+        {
+          "cep": "13335-550",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio Pedroso (denominação antiga 1)"
+        },
+        {
+          "cep": "13335-570",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Odacir Junqueira (denominação antiga 2)"
+        },
+        {
+          "cep": "13335-560",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Waldir Ferrari (denominação antiga 3)"
+        },
+        {
+          "cep": "13335-650",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Thomazina Polhese Squilanti (denominação antiga 4)"
+        },
+        {
+          "cep": "13335-660",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Buffo (denominação antiga 5)"
+        },
+        {
+          "cep": "13335-140",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Milanesi (denominação antiga 6)"
+        },
+        {
+          "cep": "13335-640",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Ifanger Junior (denominação antiga 7)"
+        },
+        {
+          "cep": "13335-670",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Santo Escodro (denominação antiga 8)"
+        },
+        {
+          "cep": "13335-580",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Teotonio Vilela (denominação antiga 9)"
+        },
+        {
+          "cep": "13335-630",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Alvaro Lorenzetti (denominação antiga 10)"
+        },
+        {
+          "cep": "13335-620",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Homero Zoppi (denominação antiga 11)"
+        },
+        {
+          "cep": "13335-610",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Antonio de Queiroz Filho, Prof. (denominação antiga 12)"
+        },
+        {
+          "cep": "13335-600",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Romario Capossoli (denominação antiga 13)"
+        },
+        {
+          "cep": "13335-590",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Agostinho Cacão (denominação antiga 14)"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Rua Teotônio Vilela, 136 - Jardim Itamaracá",
+          "fonte": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32832/",
+          "nome": "EMEB Prof. João Emílio Angelieri"
+        }
+      ],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome ITAMARACA.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Itamaracá; o link direto do PDF do mapa deste loteamento não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador em 2026-12-22), então fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 78, ITAMARACA, com 18 logradouros, todos com CEP por rua; é distinto do Loteamento Solar Itamaracá (código 146 do mesmo Cadastro). A tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Notícia oficial da Prefeitura cita a EMEB Prof. João Emílio Angelieri, na Rua Teotônio Vilela, 136 — rua do próprio loteamento no Cadastro Imobiliário (denominação antiga 9, CEP 13335-580).",
+          "fonte": "Prefeitura de Indaiatuba - Imprensa, notícia nº 32832 - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32832/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial da Secretaria Municipal de Saúde (Carteira de Saúde) traz a UBS Itamaracá, na Rua Romário Capossoli, 86 — rua do próprio loteamento no Cadastro Imobiliário (denominação antiga 13, CEP 13335-600).",
+          "fonte": "Prefeitura de Indaiatuba - Saúde, Carteira de Saúde - https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/"
+        },
+        {
+          "data_fonte": "2023-11-21",
+          "fato": "A Câmara Municipal de Indaiatuba registra o Parque Ecológico do Jardim Itamaracá, na Rua José Milanesi (indicação nº 2965/23, Ata da 33ª Sessão Ordinária de 21 de novembro de 2023).",
+          "fonte": "Câmara Municipal de Indaiatuba - Ata da 33ª Sessão Ordinária de 21/11/2023 (indicação nº 2965/23)"
+        },
+        {
+          "data_fonte": null,
+          "fato": "A página oficial de consulta de decretos de vielas canceladas da Prefeitura relaciona o Jardim Itamaracá com vielas canceladas nas quadras D e R.",
+          "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+          "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Imprensa, notícia nº 32832 (EMEB Prof. João Emílio Angelieri)",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32832/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Saúde, Carteira de Saúde (UBS Itamaracá)",
+          "url": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)",
+        "mapa próprio do loteamento em PDF direto: não confirmado nesta pesquisa (o loteamento consta na página de mapas de loteamentos da Prefeitura, mas o site não abriu no navegador em 2026-12-22 e o link direto do PDF não foi obtido); por decisão de Diego de 2026-12-22, o link de mapa deste registro é o mapa completo da cidade de Indaiatuba (mapa_tipo 'cidade'), que não é o mapa deste bairro"
+      ],
+      "nome_oficial_prefeitura": "Jardim Itamaracá",
+      "saude_no_bairro": [
+        {
+          "data_fonte": null,
+          "endereco": "Rua Romário Capossoli, 86 - Jardim Itamaracá",
+          "fonte": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/",
+          "nome": "Unidade Básica de Saúde - Itamaracá (UBS Itamaracá)"
+        }
+      ],
+      "tipo": null,
+      "tipo_fonte": null
+    }
+  ]
+}

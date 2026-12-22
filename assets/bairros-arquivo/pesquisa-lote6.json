@@ -1,0 +1,624 @@
+{
+  "bairros": [
+    {
+      "ano": null,
+      "bairro": "Residencial Milano",
+      "ceps": [
+        {
+          "cep": "13331-180",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Betty Hass de Campos"
+        },
+        {
+          "cep": "13331-181",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Sr. Teobaldo Costa Azevedo"
+        },
+        {
+          "cep": "13331-182",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Herwin Hass (denominação antiga 2, pela Lei nº 7.428/2020)"
+        },
+        {
+          "cep": "13331-183",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Belarmina Trindade Chele (denominação antiga 3, pela Lei nº 7.504/2020)"
+        },
+        {
+          "cep": "13331-184",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Armindo Ribeiro Chele"
+        },
+        {
+          "cep": "13331-185",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Sr. Feliciano Martins Tamajo (denominação antiga 5, pela Lei nº 7.452/2020)"
+        },
+        {
+          "cep": "13331-186",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Andriana Corne Barnabé"
+        },
+        {
+          "cep": "13331-187",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Benjamim Xavier Coelho"
+        },
+        {
+          "cep": "13331-188",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Leocadia de Souza, Sra."
+        },
+        {
+          "cep": "13331-189",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Srª Olga Rodrigues de Toledo (denominação antiga 9, pela Lei nº 7.489/2020)"
+        },
+        {
+          "cep": "13331-190",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Oswaldo Anastácio, Sr."
+        },
+        {
+          "cep": "13331-191",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Alvaro de Oliveira e Silva, Sr."
+        },
+        {
+          "cep": "13331-192",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua José Eduardo Donofrio, Sr."
+        },
+        {
+          "cep": "13331-193",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Renato Eusébio dos Santos"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD RESID, nome MILANO.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Residencial Milano; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 325, MILANO, JD. RESIDENCIAL, com 14 ruas e CEP por rua, de 13331-180 a 13331-193; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "2020-12-17",
+          "fato": "Leis municipais de 2020 denominaram as ruas numeradas do loteamento: Lei nº 7.428, de 24 de setembro de 2020 (Rua 02 passa a Rua Herwin Hass); Lei nº 7.452, de 16 de outubro de 2020 (Rua 05 passa a Rua Sr. Feliciano Martins Tamajo); Lei nº 7.489, de 30 de novembro de 2020 (Rua 09 passa a Rua Srª Olga Rodrigues de Toledo); Lei nº 7.504, de 11 de dezembro de 2020 (Rua 03 passa a Rua Belarmina Trindade Chele); e as Leis nº 7.528 e nº 7.534, de 17 de dezembro de 2020, denominaram logradouros do Jardim Residencial Milano (Benjamim Xavier Coelho e Andriana Corne Barnabé). O loteamento, portanto, já existia com ruas numeradas em 2020.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Leis nº 7.428/2020, 7.452/2020, 7.489/2020, 7.504/2020, 7.528/2020 e 7.534/2020 - https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6745&texto_original=1"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 7.428, de 24 de setembro de 2020 (Rua Herwin Hass)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6745&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 7.452, de 16 de outubro de 2020 (Rua Sr. Feliciano Martins Tamajo)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6773&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 7.489, de 30 de novembro de 2020 (Rua Srª Olga Rodrigues de Toledo)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6817&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 7.504, de 11 de dezembro de 2020 (Rua Belarmina Trindade Chele)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=6834&texto_original=1"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Jardim Residencial Milano",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Vila Almeida",
+      "ceps": [
+        {
+          "cep": "13330-680",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua João Amstalden"
+        },
+        {
+          "cep": "13330-640",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Marajó"
+        },
+        {
+          "cep": "13330-050",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua 11 de Junho (a tabela do Cadastro traz também o CEP 13339-245 para esta rua)"
+        },
+        {
+          "cep": "13330-670",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tocantins (denominação antiga A)"
+        },
+        {
+          "cep": "13330-675",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Xingu (denominação antiga B)"
+        },
+        {
+          "cep": "13330-660",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Araguaia (denominação antiga C)"
+        },
+        {
+          "cep": "13330-650",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Manoel da Nóbrega, Pe. (denominação antiga D)"
+        },
+        {
+          "cep": "13330-060",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua 24 de Maio (denominação antiga I; a tabela do Cadastro traz também o CEP 13339-315 para esta rua)"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como VL, nome ALMEIDA.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Vila Almeida; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 1, ALMEIDA VL, com 8 ruas e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "1986-05-05",
+          "fato": "A Lei nº 1.961, de 13 de abril de 1983, que dispõe sobre desdobro de terrenos urbanos, incluiu a Vila Almeida entre os loteamentos e desmembramentos onde o desdobro era permitido; a Lei nº 2.211, de 5 de maio de 1986, deu nova redação à lista e manteve a Vila Almeida. A vila, portanto, já existia como loteamento em 1983.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 1.961/1983 e Lei nº 2.211/1986 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=711&action=download"
+        },
+        {
+          "data_fonte": "1985-05-16",
+          "fato": "A Lei nº 2.131, de 16 de maio de 1985, desafetou trecho da Rua Marajó situado 'na divisa da Vila Almeida com a Vila Ruz Peres', com início na Rua Araguaia.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.131/1985 - https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=881&texto_original=1"
+        },
+        {
+          "data_fonte": "1988-10-07",
+          "fato": "A Lei nº 2.455, de 7 de outubro de 1988, autorizou permuta envolvendo parte do lote 14 da Quadra A da Vila Almeida, com frente para a Rua Marajó e confrontação com a Rua Solimões, destinada ao alargamento da Rua Marajó.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.455/1988 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1205&action=download"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 1.961, de 13 de abril de 1983 (desdobro)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=711&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.211, de 5 de maio de 1986 (nova redação da lista do desdobro)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=961&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.131, de 16 de maio de 1985 (desafetação na Rua Marajó)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=881&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.455, de 7 de outubro de 1988 (permuta na Quadra A)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1205&action=download"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Vila Almeida",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Vila Alpes Suíços",
+      "ceps": [
+        {
+          "cep": "13333-450",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Armando de Castro Alves, Dr. (denominação antiga 1)"
+        },
+        {
+          "cep": "13333-460",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Judith Campagnoli de Oliveira (denominação antiga 2)"
+        },
+        {
+          "cep": "13333-295",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Edelweiss (denominação antiga 3, pela Lei nº 3.589/1998)"
+        },
+        {
+          "cep": "13333-296",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Gerânio (denominação antiga 4, pela Lei nº 3.589/1998)"
+        },
+        {
+          "cep": "13333-297",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Narciso (denominação antiga 5, pela Lei nº 3.589/1998)"
+        },
+        {
+          "cep": "13330-000",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Bosque Eduardo Ambiel (praça; a tabela do Cadastro usa o CEP 13330-000 também para praças de outros loteamentos, por isso este CEP pede cautela)"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome ALPES SUICOS.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Jardim Alpes Suiços; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 183, ALPES SUIÇOS JD, com 5 ruas e o Bosque Eduardo Ambiel, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "1998-10-28",
+          "fato": "A Lei nº 3.589, de 28 de outubro de 1998, denominou as ruas do Jardim Alpes Suíços: Rua Edelweiss (antiga Rua 03), Rua Gerânio (antiga Rua 04) e Rua Narciso (antiga Rua 05). O loteamento, portanto, já existia em 1998.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 3.589/1998 - https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=2351&texto_original=1"
+        },
+        {
+          "data_fonte": "2009-11-27",
+          "fato": "A Lei nº 5.671, de 27 de novembro de 2009, alterou a Lei nº 4.401, de 12 de novembro de 2003: o sistema de lazer do loteamento Alpes Suíços, antes denominado Praça Eduardo Ambiel, passou a denominar-se Bosque Eduardo Ambiel — o mesmo logradouro que o Cadastro Imobiliário lista dentro do loteamento código 183.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 5.671/2009 - https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=4328&texto_original=1"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 3.589, de 28 de outubro de 1998 (denominação das ruas)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=2351&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 5.671, de 27 de novembro de 2009 (Bosque Eduardo Ambiel)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=4328&texto_original=1"
+        }
+      ],
+      "nao_confirmado": [
+        "se 'Vila Alpes Suíços' (nome do catálogo e do mercado) e 'Jardim Alpes Suíços' (nome de todas as fontes oficiais consultadas) são o mesmo loteamento: não confirmado na fonte consultada; dúvida registrada em duvida_nome",
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Jardim Alpes Suiços",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Vila Sfeir",
+      "ceps": [
+        {
+          "cep": "13330-350",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua 7 de Setembro"
+        },
+        {
+          "cep": "13330-290",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Siqueira Campos"
+        },
+        {
+          "cep": "13330-340",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Anchieta, Pe."
+        },
+        {
+          "cep": "13330-320",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Manoel da Nóbrega, Pe."
+        },
+        {
+          "cep": "13330-310",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Abolição"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como VL, nome SFEIR.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Vila Sfeir; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 123, VL SFEIR, com 5 ruas e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "1988-12-06",
+          "fato": "A Lei nº 2.470, de 6 de dezembro de 1988, ao dar nova redação ao art. 1º da Lei nº 1.961/1983 (desdobro de terrenos urbanos), excluiu a Vila Sfeir dos loteamentos com desdobro permitido na zona 02. A vila, portanto, já existia como loteamento em 1988.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.470/1988 - https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=1220&texto_original=1"
+        },
+        {
+          "data_fonte": "1997-12-19",
+          "fato": "A Lei nº 3.497, de 19 de dezembro de 1997, concedeu direito real de uso do Lote 9UB da Quadra C do Loteamento Vila Sfeir — com frente para a Rua Pe. Manoel da Nóbrega e confrontação com a Rua 7 de Setembro — à Associação dos Engenheiros e Arquitetos de Indaiatuba e ao CREA-SP, pelo prazo de 30 anos.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 3.497/1997 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2255&action=download"
+        },
+        {
+          "data_fonte": "2002-07-03",
+          "fato": "A Lei nº 4.216, de 3 de julho de 2002, autorizou a permuta do Lote 09 UC (remanescente da Municipalidade) do loteamento Vila Sfeir, objeto da matrícula nº 41.966 do Cartório de Registro de Imóveis de Indaiatuba, confrontando com a Rua Abolição e a Rua Siqueira Campos.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 4.216/2002 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=3032&action=download"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.470, de 6 de dezembro de 1988 (desdobro)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_norma_pysc?cod_norma=1220&texto_original=1"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 3.497, de 19 de dezembro de 1997 (concessão de uso no Lote 9UB)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=2255&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 4.216, de 3 de julho de 2002 (permuta do Lote 09 UC)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=3032&action=download"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Vila Sfeir",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    },
+    {
+      "ano": null,
+      "bairro": "Villa VIC",
+      "ceps": [],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": "2024-06-03",
+          "fato": "Notícia oficial da Prefeitura, de 3 de junho de 2024, anunciou a entrega, no dia 8 de junho de 2024, de 520 unidades habitacionais dos condomínios Villa VIC Sicília Marsala (272 unidades) e Villa VIC Sicília Vittoria (248 unidades), do programa Céu Azul Residencial, em frente ao empreendimento na Avenida Senador Romeu Tuma, 101 A – Conjunto Habitacional Residencial Veredas da Conquista.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33383/"
+        },
+        {
+          "data_fonte": "2024-06-03",
+          "fato": "Segundo a mesma notícia oficial, o Céu Azul Residencial é programa habitacional da Administração Municipal em parceria com o Governo Federal, pelo Minha Casa Minha Vida, com financiamento da Caixa Econômica Federal e obra da VIC Engenharia; o programa soma seis condomínios (Bruxelas, Florença, Sardenha, Pisa, Sicília Vittoria e Sicília Marsala), com 1.608 casas sobrepostas previstas em área de 210.343,57 m².",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33383/"
+        },
+        {
+          "data_fonte": "2024-08-02",
+          "fato": "A Indicação nº 1965/2024, da Câmara Municipal, de 2 de agosto de 2024, cita o 'Residencial Villa ViC Sicília Vittoria' e o 'Residencial Villa ViC Bruxelas' como empreendimentos da VIC Engenharia na direção da Rua Octacilio Groff.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Indicação nº 1965/2024 - https://sapl.indaiatuba.sp.leg.br/pysc/download_materia_pysc?cod_materia=NDQyNzM=&texto_original=1"
+        },
+        {
+          "data_fonte": "2026-12-22",
+          "fato": "Busca negativa registrada: 'Villa VIC' não consta na Lista de Loteamentos da Prefeitura, não consta na página de mapas de loteamentos e não consta no Cadastro Imobiliário da Prefeitura (tabela atualizada em 01/06/2026), consultados em 22/12/2026. Ausência nessas listas não prova inexistência do empreendimento, que a notícia oficial acima confirma; prova apenas que não é loteamento/bairro nessas fontes.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/; Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia oficial da entrega dos condomínios Villa VIC Sicília (03/06/2024)",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33383/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Indicação nº 1965/2024",
+          "url": "https://sapl.indaiatuba.sp.leg.br/pysc/download_materia_pysc?cod_materia=NDQyNzM=&texto_original=1"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos (consultada, sem ocorrência de Villa VIC)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (consultado, sem ocorrência de Villa VIC)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
+      ],
+      "nao_confirmado": [
+        "nome de bairro ou loteamento chamado Villa VIC: não confirmado na fonte consultada (não consta na Lista de Loteamentos, na página de mapas nem no Cadastro Imobiliário da Prefeitura)",
+        "decreto e ano de aprovação dos condomínios: não confirmado na fonte consultada",
+        "CEPs por rua dos condomínios: não confirmado na fonte consultada (não há entrada Villa VIC no Cadastro Imobiliário; o CEP do endereço da SPE no cadastro de empresas não é fonte primária de CEP de rua do bairro)",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)"
+      ],
+      "nome_oficial_prefeitura": null,
+      "saude_no_bairro": [],
+      "tipo": "condomínios habitacionais do programa Céu Azul Residencial (assim chamados pela Prefeitura; não é loteamento nas listas oficiais)",
+      "tipo_fonte": "Prefeitura de Indaiatuba - notícia oficial da entrega das unidades, 03/06/2024 - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33383/"
+    },
+    {
+      "ano": null,
+      "bairro": "Aqui Se Vive",
+      "ceps": [
+        {
+          "cep": "13335-390",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Caiapó (denominação antiga 1)"
+        },
+        {
+          "cep": "13335-370",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Caeté (denominação antiga 2)"
+        },
+        {
+          "cep": "13335-530",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Xavantes (denominação antiga 3)"
+        },
+        {
+          "cep": "13335-540",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tupiniquins (denominação antiga 4)"
+        },
+        {
+          "cep": "13335-520",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/",
+          "rua": "Rua Tupinambás"
+        }
+      ],
+      "decreto_aprovacao": null,
+      "escolas_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "data_fonte": null,
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como LT, nome AQUISEVIVE.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "data_fonte": null,
+          "fato": "Na página de mapas de loteamentos da Prefeitura consta Loteamento Aquisevive; a página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+          "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "data_fonte": "2026-06-01",
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 11, AQUISEVIVE, com 5 ruas e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "data_fonte": "1986-05-05",
+          "fato": "A Lei nº 1.961, de 13 de abril de 1983, que dispõe sobre desdobro de terrenos urbanos, incluiu o 'Jardim Aqui-se-Vive' entre os loteamentos onde o desdobro era permitido; a Lei nº 2.211, de 5 de maio de 1986, manteve o Jardim Aquisevive na nova redação da lista. O loteamento, portanto, já existia em 1983.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 1.961/1983 e Lei nº 2.211/1986 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=711&action=download"
+        },
+        {
+          "data_fonte": "1988-03-04",
+          "fato": "A Lei nº 2.369, de 4 de março de 1988, autorizou permuta de terrenos do patrimônio público por outros da Cerâmica Indaiatuba S/A e descreve áreas situadas no 'Loteamento Aquise-Vive' (também grafado 'Subúrbio Aquise-Vive' no texto), com frente para a Rua Caiapó e confrontações com as quadras do loteamento e com a Cerâmica Indaiatuba.",
+          "fonte": "Câmara Municipal de Indaiatuba - SAPL, Lei nº 2.369/1988 - https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1119&action=download"
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Mapas de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 1.961, de 13 de abril de 1983 (desdobro)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=711&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.211, de 5 de maio de 1986 (nova redação da lista do desdobro)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=961&action=download"
+        },
+        {
+          "nome": "Câmara Municipal de Indaiatuba - Lei nº 2.369, de 4 de março de 1988 (permuta com a Cerâmica Indaiatuba)",
+          "url": "https://sapl.indaiatuba.sp.leg.br/consultas/norma_juridica/pasta_digital/pastadigital?cod_norma=1119&action=download"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto ou fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova portaria, fechamento ou loteamento aberto)",
+        "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada",
+        "escola pública dentro do bairro: não confirmado na fonte consultada (buscas nas listas de unidades escolares da Prefeitura/Educação e na SEE-SP não trouxeram unidade com endereço no bairro; isso não prova inexistência)",
+        "saúde pública dentro do bairro: não confirmado na fonte consultada (a lista de unidades básicas de saúde da Prefeitura não traz unidade com endereço no bairro; isso não prova inexistência)",
+        "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua, sem CEP único do bairro)"
+      ],
+      "nome_oficial_prefeitura": "Loteamento Aquisevive",
+      "saude_no_bairro": [],
+      "tipo": null,
+      "tipo_fonte": null
+    }
+  ],
+  "nota": "Lote 6 da fila (pendentes, na ordem de imóveis ativos): Residencial Milano, Vila Almeida, Vila Alpes Suíços, Vila Sfeir, Villa VIC e Aqui Se Vive. Só fonte primária. Vila Alpes Suíços: nome oficial provado é 'Jardim Alpes Suíços' e a dúvida com o nome do catálogo ficou registrada. Villa VIC: não é loteamento nas listas oficiais; é o nome dos condomínios da VIC Engenharia no programa Céu Azul Residencial (fonte: notícia oficial da Prefeitura), e entrou como parcial só com os fatos provados e a dúvida registrada.",
+  "pesquisado_em": "2026-12-22"
+}

@@ -87,3 +87,20 @@ e Residencial Evidências: nenhum documento oficial consultado provou
 aberto/fechado, decreto ou CEP — tipo ficou vazio, mesmo com o
 sorteio dizendo condomínio fechado (sem prova de erro, sorteio não
 foi mexido).
+
+Atualização 2026-12-22 (lote 6): 32 parciais, 61 pendentes, de 93.
+Entraram Residencial Milano, Vila Almeida, Vila Alpes Suíços, Vila
+Sfeir, Villa VIC e Aqui Se Vive. Os cinco loteamentos têm CEP por rua
+do Cadastro Imobiliário da Prefeitura (tabela de 01/06/2026) e leis
+municipais antigas ou de denominação como prova de existência; nenhum
+teve decreto de aprovação, tipo aberto/fechado, escola ou UBS dentro
+provados. Vila Alpes Suíços: todas as fontes oficiais dizem "Jardim
+Alpes Suíços" (Cadastro código 183) e nenhuma diz "Vila"; as ruas
+coincidem com as do catálogo e a dúvida ficou registrada no registro,
+sem fundir os nomes. Villa VIC: não consta na Lista, nos mapas nem no
+Cadastro — é o nome dos condomínios habitacionais da VIC Engenharia
+no programa Céu Azul Residencial (notícia oficial da Prefeitura de
+03/06/2024, entrega no Conjunto Habitacional Residencial Veredas da
+Conquista); entrou como parcial só com esses fatos e a dúvida
+registrada, para Diego decidir o nome no cadastro. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote6.json`.

@@ -259,3 +259,34 @@ escreve sem acento; vale a grafia da Prefeitura, que é a fonte do
 campo `nome_oficial_prefeitura`, e a grafia das leis fica em
 `apelidos` e nos fatos oficiais. Detalhe em
 `assets/bairros-arquivo/pesquisa-alvorada-unificacao.json`.
+
+Atualização 2026-12-23 (lote 9): 49 parciais, 95 pendentes, de 144.
+O script de atualização expandiu o arquivo para 144 registros (o
+catálogo cresceu). Entraram no lote 9 os 5 primeiros pendentes que
+nunca tinham sido pesquisados: Campo Bonito, Jd. Morada do Sol,
+Mato Dentro, Chacaras Alvorada e Jardim Siena — os parciais acima
+deles na fila (Parque Barnabé, Park Gran Reserve, Jardim Bom
+Sucesso e Jardim das Araras) são do lote 1, de 2026-12-20, e não
+foram refeitos. Campo Bonito é o loteamento Parque Campo Bonito do
+Cadastro (código 304, 22 CEPs por rua), com EMEB Maria Helena da
+Costa e Silva e UBS do Campo Bonito provadas dentro; a Prefeitura o
+localiza no bairro Buru, e a dúvida de nome ficou registrada.
+Jd. Morada do Sol (Cadastro código 95) tem 3 escolas e 3 UBS
+provadas dentro, com endereços da Educação e da Saúde da
+Prefeitura; não consta na página de mapas, então ficou com o mapa
+da cidade. Mato Dentro é bairro amplo (BR na Lista, Cadastro
+código 503, 5 logradouros), com a Creche Vera Lúcia Tachinardi
+Mizurini provada dentro; UBS em funcionamento dentro não foi
+confirmada. Jardim Siena (Cadastro código 336) foi concluído em
+2024 segundo a notícia oficial do IPTU 2025; só 3 ruas têm CEP na
+tabela e o tipo aberto/fechado não foi provado — a lista de
+condomínios fechados da SEMURB não o traz, o que sozinho não prova
+que é aberto, e o sorteio não foi mexido. Chacaras Alvorada foi
+reaplicado da pesquisa do lote 7 e da unificação de 2026-12-22,
+porque a atualização do catálogo o recriou vazio como pendente.
+O site da Prefeitura não abriu no navegador ao vivo nesta data
+(conexão reiniciada), como no lote 8: os itens da página de mapas
+foram conferidos na cópia da página e os links diretos dos PDFs de
+Campo Bonito e Jardim Siena não foram obtidos, ficando o mapa
+completo da cidade nos dois. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote9.json`.

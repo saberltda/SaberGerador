@@ -194,5 +194,35 @@
     "bairro": "Jardim Indaiatuba Golf",
     "formato": "Dúvida de quem compra",
     "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-23",
+    "seed": 202612231000130,
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardins do Império",
+    "persona_id": "PER_38",
+    "persona": "Casais Jovens sem Filhos Planejando o Primeiro Bebê",
+    "dor_id": "DOR_57",
+    "dor": "Bairro novo ainda sem comércio e serviço perto",
+    "bairro": "Jardins do Império",
+    "formato": "Guia do lugar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)",
+    "cluster_id": "guia_bairro",
+    "resultado": "publicado na rodada extra de 2026-12-23, PR 67 do blog"
+  },
+  {
+    "data": "2026-12-23",
+    "seed": 202612231000405,
+    "tema_id": "MD_COMPARATIVO",
+    "tema": "Comparativo de bairros de Indaiatuba: preço, perfil e liquidez",
+    "persona_id": "PER_32",
+    "persona": "Artistas Plásticos, Escultores & Ceramistas",
+    "dor_id": "DOR_16",
+    "dor": "Dificuldade de acesso a alimentos frescos e produtores de verdade",
+    "bairro": "Jardim Marina",
+    "formato": "Guia do lugar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)",
+    "cluster_id": "mercado_dados",
+    "resultado": "publicado na rodada extra de 2026-12-23, PR 67 do blog"
   }
 ]

@@ -37,6 +37,21 @@ tema+bairro já no histórico continua proibido.
 Limite honesto: o bairro sorteado é lugar para CONFERIR, não prova de
 que o bairro tem o que o tema promete. O MD manda parar se a pesquisa
 mostrar que não combina.
+
+Redesign SEO (2026-12-23, pesquisa em
+~/workspace/research_notes/seo-blogs-imobiliarios-mundo-20261223-1231/report.md):
+o sorteio sorteia o CLUSTER primeiro (assets/taxonomy/clusters.json,
+pesos 35/30/20/10/5), com random.Random derivado da seed. Os temas de
+estilo de vida viraram o cluster vida_cidade (peso 10) e mantêm
+EXATAMENTE o comportamento acima. Os temas NÃO têm mais conclusão
+pronta (o campo premissa_universal foi apagado do banco): a pauta
+entrega perguntas a responder e dados a buscar, nunca a resposta.
+Toda pauta nova carrega as seções bloqueantes da seção 4A do MD
+(resposta direta, tabela de dados, links internos, captura, foto,
+autor/revisor, Who/How/Why). Escolha manual (qualquer eixo) segue o
+caminho clássico de hoje, que é o cluster vida_cidade. Modo refresh:
+gerar_md(..., refresh=True) devolve o roteiro de atualização de texto
+já publicado, sem sortear pauta nova.
 """
 import json
 import random
@@ -93,8 +108,12 @@ def _ler(caminho):
     return json.loads(Path(caminho).read_text(encoding="utf-8"))
 
 
+FILA_REFRESH = BASE / "assets" / "fila-refresh.json"
+
+
 def carregar():
     return {
+        "clusters": _ler(TAX / "clusters.json"),
         "temas": _ler(TAX / "macro_temas.json"),
         "personas": _ler(TAX / "personas.json"),
         "dores": _ler(TAX / "dores_metropolitanas.json"),
@@ -246,6 +265,375 @@ def sortear(seed, historico=None, dados=None, escolhas=None):
         "tom": m.get("tom") or rng.choice(dados["tons"]),
         "escolhas_manuais": {e: _rotulo(e, i) for e, i in m.items()},
     }
+
+
+# ------------------------------------------------------------------
+# Redesign SEO 2026-12-23: sorteio por cluster.
+#
+# O sorteio sorteia o cluster primeiro (pesos de clusters.json) e
+# dentro do cluster segue a regra dele. vida_cidade é o comportamento
+# clássico de sortear() acima, sem nenhuma mudança. Os outros clusters
+# montam um tema sintético (guia, satélite, tipo de mercado, tema de
+# obra) que NÃO entra em macro_temas.json: vive em clusters.json.
+# Nenhum tema, de nenhum cluster, carrega conclusão pronta.
+# ------------------------------------------------------------------
+
+def _clusters(dados):
+    bruto = dados.get("clusters") or {}
+    return {c["id"]: c for c in bruto.get("clusters", [])}
+
+
+def sortear_cluster(seed, dados=None):
+    """Cluster da pauta, ponderado pelos pesos de clusters.json.
+
+    random.Random derivado só da seed: mesma seed + mesmo clusters.json
+    = mesmo cluster, sempre (determinístico, como o resto do gerador)."""
+    dados = dados or carregar()
+    lista = (dados.get("clusters") or {}).get("clusters", [])
+    ids = [c["id"] for c in lista]
+    if not ids:
+        raise ValueError("clusters.json está vazio ou sem clusters. "
+                         "Nada foi sorteado: confira assets/taxonomy/clusters.json.")
+    rng = random.Random(f"saber-cluster:{seed}")
+    return rng.choices(ids, weights=[c["peso"] for c in lista], k=1)[0]
+
+
+_GRUPOS_CLUSTER = {
+    "guia_bairro": ["familia", "casa", "comunidade"],
+    "compra_financiamento": ["dinheiro", "casa"],
+    "mercado_dados": ["dinheiro", "casa"],
+    "lancamentos_obra": ["casa", "dinheiro"],
+}
+
+
+def _combinacao_cluster(cluster_id, seed, historico, dados):
+    """Combinação de um cluster que não é vida_cidade.
+
+    Âncoras: guia_bairro ancora no bairro (um guia por bairro; bairro
+    que já tem guia no histórico é pulado). compra_financiamento
+    ancora no satélite do mapa fechado (satélite já no histórico é
+    pulado; mapa completo sem --tema é erro honesto, nunca tema
+    inventado). mercado_dados sorteia o tipo (relatório é recorrente
+    por desenho — mesma página atualizada —, então o tipo não é
+    barrado pelo histórico). lancamentos_obra sorteia o tema de obra
+    (já no histórico é pulado). Pessoa, dor, formato e tom saem dos
+    bancos de hoje, pelos grupos do cluster."""
+    cluster = _clusters(dados)[cluster_id]
+    historico = historico or []
+    rng = random.Random(f"saber:{seed}:{cluster_id}")
+    pares = {(h["tema_id"], h["bairro"]) for h in historico}
+    ids_hist = {h["tema_id"] for h in historico}
+    item = None
+
+    if cluster_id == "guia_bairro":
+        candidatos = [b for b in dados["bairros"]
+                      if ("GUIA_BAIRRO", b["nome"]) not in pares]
+        if not candidatos:
+            raise ValueError("Todos os bairros com moradia já têm guia no "
+                             "histórico. Nada foi forçado: revise o histórico "
+                             "ou atualize o guia que já existe (modo refresh).")
+        bairro = rng.choice(candidatos)
+        tema = {"id": "GUIA_BAIRRO",
+                "titulo": f"Guia do bairro {bairro['nome']}",
+                "titulo_busca": f"Morar em {bairro['nome']}, Indaiatuba: guia completo do bairro",
+                "categoria": "cluster guia_bairro", "grupos": _GRUPOS_CLUSTER[cluster_id]}
+        ancora = f"o bairro {bairro['nome']} (guia definitivo; um guia por bairro)"
+    elif cluster_id == "compra_financiamento":
+        livres = [s for s in cluster["satelites"] if s["id"] not in ids_hist]
+        if not livres:
+            raise ValueError("Todos os satélites do cluster de compra e "
+                             "financiamento já estão no histórico: o mapa está "
+                             "completo. Nada foi inventado: atualize um satélite "
+                             "(modo refresh) ou revise o histórico.")
+        item = rng.choice(livres)
+        tema = {"id": item["id"], "titulo": item["titulo"],
+                "titulo_busca": item.get("titulo_busca", ""),
+                "categoria": "cluster compra_financiamento",
+                "grupos": _GRUPOS_CLUSTER[cluster_id]}
+        bairro = None
+        ancora = f"o satélite “{item['titulo']}”, do mapa fechado do cluster"
+    elif cluster_id == "mercado_dados":
+        item = rng.choice(cluster["tipos"])
+        tema = {"id": item["id"], "titulo": item["titulo"],
+                "titulo_busca": item.get("titulo_busca", ""),
+                "categoria": "cluster mercado_dados",
+                "grupos": _GRUPOS_CLUSTER[cluster_id]}
+        bairro = None
+        ancora = (f"o tipo “{item['titulo']}” (relatório é recorrente por "
+                  "desenho: mesma página, edição nova com dado novo)")
+    elif cluster_id == "lancamentos_obra":
+        livres = [s for s in cluster["temas_obra"] if s["id"] not in ids_hist]
+        if not livres:
+            raise ValueError("Todos os temas de obra já estão no histórico. "
+                             "Nada foi forçado: atualize um texto de obra "
+                             "(modo refresh) ou revise o histórico.")
+        item = rng.choice(livres)
+        tema = {"id": item["id"], "titulo": item["titulo"],
+                "titulo_busca": item.get("titulo_busca", ""),
+                "categoria": "cluster lancamentos_obra",
+                "grupos": _GRUPOS_CLUSTER[cluster_id]}
+        bairro = None
+        ancora = f"o tema de obra “{item['titulo']}”"
+    else:
+        raise ValueError(f"Cluster sem regra de combinação: {cluster_id!r}.")
+
+    if bairro is None:
+        livres = [b for b in dados["bairros"] if (tema["id"], b["nome"]) not in pares]
+        bairro = rng.choice(livres or dados["bairros"])
+
+    personas = _personas_de(tema, dados)
+    dores = _dores_de(tema, dados)
+    if not personas or not dores:
+        raise ValueError(f"O cluster {cluster_id} ficou sem pessoa ou sem dor "
+                         "pelos grupos dele. Nada foi forçado: revise os "
+                         "grupos do cluster em clusters.json.")
+    return {
+        "tema": tema,
+        "persona": rng.choice(personas),
+        "dor": rng.choice(dores),
+        "bairro": bairro,
+        "formato": rng.choice(dados["formatos"]),
+        "tom": rng.choice(dados["tons"]),
+        "escolhas_manuais": {},
+        "item_cluster": item,
+        "ancora_cluster": ancora,
+    }
+
+
+def _captacao_do_cluster(cluster_id, cluster, combinacao):
+    """A opção de captura (uma das OPCOES_CAPTACAO) mapeada pelo cluster.
+
+    guia_bairro mapeia pelo bairro: condomínio (fechado ou de chácaras)
+    vira “Casa em condomínio”; o resto, “Casa em bairro aberto”.
+    compra_financiamento mapeia pelo satélite. mercado_dados e
+    lancamentos_obra trazem a opção fixa do cluster. vida_cidade
+    devolve None: vale a regra atual da seção 6, sem mudança."""
+    regra = cluster.get("captacao")
+    if regra == "pelo_bairro" or cluster_id == "guia_bairro":
+        zona = combinacao["bairro"].get("zona", "")
+        return "Casa em condomínio" if zona.startswith("Condomínio") else "Casa em bairro aberto"
+    if regra == "pelo_satelite":
+        opcao = (combinacao.get("item_cluster") or {}).get("captacao")
+        return opcao if opcao in OPCOES_CAPTACAO else None
+    if regra in OPCOES_CAPTACAO:
+        return regra
+    return None
+
+
+def _perguntas_do_cluster(cluster_id, cluster, combinacao):
+    """As perguntas que o texto precisa responder, por cluster/grupo.
+
+    A pauta NÃO traz conclusão de tema (o campo de conclusão pronta foi
+    apagado do banco em 2026-12-23): traz a pergunta. A resposta nasce
+    da pesquisa dos passos 4.2 e 4.3, com fonte e data."""
+    item = combinacao.get("item_cluster") or {}
+    if cluster_id == "guia_bairro":
+        nome = combinacao["bairro"]["nome"]
+        return [q.replace("{bairro}", nome) for q in cluster.get("perguntas", [])]
+    if item.get("perguntas"):
+        return list(item["perguntas"])
+    if cluster_id == "vida_cidade":
+        banco = cluster.get("perguntas_por_grupo", {})
+        perguntas = []
+        for g in combinacao["tema"].get("grupos", []):
+            perguntas += banco.get(g, [])
+        perguntas.append(
+            f"A dúvida real por trás de “{combinacao['tema']['titulo']}”, nas "
+            "palavras de quem compra em Indaiatuba, é qual — e o texto a "
+            "responde nas três primeiras linhas?")
+        perguntas.append(
+            "A tese do texto é verdade na prática? Qual é o motivo real nº 1 "
+            "de quem compra este tipo de imóvel — ele é o centro do texto?")
+        return perguntas
+    return list(cluster.get("perguntas", []))
+
+
+def _consulta_do_cluster(cluster_id, cluster, combinacao):
+    item = combinacao.get("item_cluster") or {}
+    consulta = item.get("consulta") or cluster.get("consulta", "")
+    return consulta.replace("{bairro}", combinacao["bairro"]["nome"])
+
+
+def _secao_cluster(cluster_id, cluster, combinacao, perguntas):
+    """Seção 4A do MD: os bloqueios do redesign, na ordem (0) a (7).
+
+    Bloqueante quer dizer: slot sem preencher devolve STATUS:
+    BLOQUEADO na parte que depende dele. As seções somam exigência;
+    não substituem as regras duras da seção 5 nem os gates da seção 7."""
+    consulta = _consulta_do_cluster(cluster_id, cluster, combinacao)
+    opcao = _captacao_do_cluster(cluster_id, cluster, combinacao)
+    if opcao:
+        linha_captacao = (f"A opção de captura desta pauta, mapeada pelo "
+                          f"cluster: **{opcao}**.")
+    else:
+        linha_captacao = ("Nesta pauta vale a regra atual: a opção é a que "
+                          "combina com o tema e com o recorte da seção 6, "
+                          "escolhida da lista oficial abaixo, sem inventar opção.")
+    bloqueio = cluster.get("bloqueio_dado")
+    linha_bloqueio = f"\n**BLOQUEIO DE DADO:** {bloqueio}\n" if bloqueio else ""
+    ymyl = cluster.get("ymyl")
+    linha_ymyl = (
+        "\n- **REVISÃO HUMANA OBRIGATÓRIA antes de publicar**: este cluster "
+        "é tema de dinheiro e de lei (YMYL). Nenhum texto dele publica só "
+        "com revisão da IA; o revisor humano confere cada número, cada "
+        "regra e cada prazo contra a fonte primária do dia."
+        if ymyl else "")
+    return f"""## 4A. Cluster e bloqueios (redesign SEO 2026-12-23)
+
+Estas seções são bloqueantes: slot sem preencher = `STATUS: BLOQUEADO`
+na parte que depende dele. Elas somam exigência às regras duras da
+seção 5 e aos gates da seção 7; não substituem nenhum dos dois.
+
+### (0) Cluster e intenção de busca
+
+- Cluster sorteado: **{cluster["nome"]}** (`{cluster_id}`, peso {cluster["peso"]} no sorteio de clusters).
+- Âncora da pauta: {combinacao.get("ancora_cluster", "o tema sorteado, pelas regras de hoje")}.
+- Pilar do cluster: {cluster["pilar"]}.
+- Intenção de busca — a consulta real do comprador, escrita por
+  extenso: “{consulta}”. Título e abertura respondem a ESTA consulta,
+  não ao nome interno do tema.
+
+### (1) Resposta direta obrigatória
+
+Preencha ANTES de escrever o resto do texto, a partir da pesquisa dos
+passos 4.2 e 4.3. Sem este bloco preenchido, não publica: é este
+trecho, autocontido, que a busca e a IA citam.
+
+> [[2 a 4 frases que respondem à consulta do item (0), com pelo
+> menos um número que decide]]
+> Número central: [[valor]] — fonte: [[nome + URL]] — data: [[mês e ano da fonte]]
+
+### (2) Tabela de dados obrigatória
+
+{cluster["tabela_dados"]}{linha_bloqueio}
+Monte a tabela no corpo só com dado conferido do passo 4.3, cada
+linha com fonte e data. Linha sem fonte e sem data sai da tabela.
+
+### (3) Links internos obrigatórios
+
+Preencha os três slots antes de entregar. Endereço que não existe no
+blog vira item de conferência, nunca link inventado:
+
+- Pilar do cluster: [[endereço do pilar — {cluster["pilar"]}]]
+- Texto irmão 1 do mesmo cluster: [[endereço de texto já publicado do cluster]]
+- Texto irmão 2 do mesmo cluster: [[endereço de texto já publicado do cluster]]
+- Página do bairro: [[endereço do guia/página do bairro, quando a pauta tiver bairro-âncora]]
+
+### (4) Convite de captura
+
+{linha_captacao}
+As opções oficiais são só as cinco da seção 6: não crie, troque nem
+acrescente opção, nem faixa de preço. O convite em si continua sendo
+o das peças automáticas do blog (seção 5.3); esta seção só fixa QUAL
+opção combina com esta pauta.
+
+### (5) Foto
+
+Foto real do bairro ou da obra, da Imobiliária Saber ou da fonte
+oficial do empreendimento. Banco de imagem só entra identificado como
+ilustrativo, nunca como se fosse o lugar; imagem de projeto é
+ilustrativa e se diz isso (seção 5.2).
+
+### (6) Quem assina e quem revisa
+
+- Autor responsável: [[nome do corretor que atua neste assunto/bairro]].
+  A assinatura pública continua sendo só a da seção 6 (Imobiliária
+  Saber, CRECI/SP 37538-J); o nome aqui é o responsável interno pelo
+  texto, para a conferência saber quem responde por ele.
+- Revisor: [[nome de quem conferiu número por número antes de publicar]]
+- Fonte de cada número: a tabela de fontes da seção 1, item por item,
+  sem número órfão.{linha_ymyl}
+
+### (7) Teste Who/How/Why
+
+Três linhas, escritas na conferência, sem copiar de outra pauta:
+
+- Who (quem fez): [[o corretor autor do item (6), que atua em Indaiatuba]]
+- How (como foi feito): a partir dos dados e das fontes desta pauta,
+  com a revisão do item (6); automação e IA declaradas aqui, sem
+  fingir o contrário.
+- Why (por que existe): ajudar quem compra em Indaiatuba a decidir
+  com dado local de verdade — não encher o blog de volume.
+"""
+
+
+def _md_refresh(seed, data, refresh_de=None):
+    """Pauta de refresh: roteiro de atualização de texto já publicado.
+
+    Título vem de --refresh-de ou, sem ele, do sorteio (pela seed) da
+    fila assets/fila-refresh.json (lista de títulos exatos já
+    publicados; item pode ser texto ou objeto com a chave "titulo").
+    Fila vazia e sem --refresh-de: erro honesto, nada é sorteado."""
+    titulo = (refresh_de or "").strip() or None
+    origem = "título passado por --refresh-de"
+    if titulo is None:
+        fila = _ler(FILA_REFRESH) if FILA_REFRESH.exists() else []
+        titulos = []
+        for item in fila:
+            t = item if isinstance(item, str) else (item or {}).get("titulo")
+            if t and str(t).strip():
+                titulos.append(str(t).strip())
+        if not titulos:
+            raise ValueError(
+                "Modo refresh sem título: a fila assets/fila-refresh.json "
+                "está vazia e nenhum --refresh-de foi passado. Alimente a "
+                "fila com os títulos exatos dos textos já publicados (um "
+                "item por título) ou rode com --refresh-de \"<título>\". "
+                "Nada foi sorteado.")
+        titulo = random.Random(f"saber-refresh:{seed}").choice(titulos)
+        origem = "sorteado da fila assets/fila-refresh.json, pela seed da pauta"
+    md = f"""# INSTRUÇÃO PARA IA — REFRESH de artigo do blog da Imobiliária Saber
+
+Metadados: seed {seed} · data da pauta {data} · modo refresh (redesign
+SEO 2026-12-23). Texto a atualizar: **{titulo}** ({origem}).
+
+Refresh não é texto novo: é o MESMO texto, no MESMO endereço,
+reconferido contra o dia de hoje. Execute o roteiro na ordem. A saída
+segue o formato da seção 1 das pautas novas (status, arquivo,
+conferência com fontes e gates), com o arquivo no endereço que já
+existe.
+
+## Roteiro de refresh
+
+1. **Ache e leia o texto inteiro** no blog (https://saber.imb.br/blog/),
+   no endereço que já existe. Sem acesso ao texto atual: `STATUS:
+   BLOQUEADO`. Não reescreva de memória nem presuma o conteúdo.
+2. **Confira, um por um, contra fonte do dia:** faixa de preço e todo
+   número do texto; taxa de condomínio e IPTU citados; lei, regra e
+   programa citados (FGTS, Minha Casa Minha Vida, ITBI, regra de
+   banco); data de entrega e estágio de obra; nomes de rua, bairro e
+   serviço. Cada item conferido entra na tabela de fontes com nome,
+   URL e data da fonte.
+3. **Escreva o que mudou (o diff) ANTES de republicar:** lista
+   `antes → depois`, uma linha por mudança, na conferência. Diff
+   vazio não é refresh: se nada mudou de fato, devolva `STATUS:
+   BLOQUEADO` com o motivo "sem mudança real" e NÃO mexa no texto
+   nem na data.
+4. **Data só com mudança real:** mantenha o `publishDate` ORIGINAL e
+   acrescente `updateDate` com o dia real deste refresh, somente
+   havendo mudança de fato reconferida (regra 5.4 das pautas novas).
+   Trocar a data sem mudar o conteúdo é proibido.
+5. **Verifique os links internos:** pilar do cluster, textos irmãos
+   e página do bairro, quando houver. Link quebrado se corrige para
+   o endereço real ou sai do texto; link para texto que não existe
+   mais não fica.
+6. **Confira as seções bloqueantes (seção 4A das pautas novas):** a
+   resposta direta continua verdadeira e datada? A tabela de dados
+   está com os números de hoje? A foto continua sendo do lugar?
+   Preencha o que estiver faltando, com fonte e data.
+7. **Texto fraco demais não se republica:** se a tese estiver errada
+   na prática, o essencial estiver sem fonte ou o assunto já estiver
+   melhor coberto por outro texto do blog, NÃO republique este.
+   Marque-o para **consolidar** com o texto mais forte do mesmo
+   assunto (um endereço só sobrevive; o outro sai pela rotina do
+   blog) e devolva `STATUS: BLOQUEADO` com a proposta de consolidação:
+   qual texto fica, qual sai e o que se aproveita do que sai.
+8. **Releia o artigo inteiro** depois das mudanças e pontue os gates
+   da linha editorial (teste da vergonha) antes de entregar, como
+   numa pauta nova. Gate em `FALHA` sem correção possível: `STATUS:
+   BLOQUEADO`, sem republicar.
+"""
+    return md, {"refresh": True, "titulo": titulo, "seed": seed, "data": data}
 
 
 MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho",
@@ -585,7 +973,8 @@ def _secao_bairro(b):
     return "\n".join(linhas) + "\n"
 
 
-def gerar_md(seed, data, historico=None, escolhas=None):
+def gerar_md(seed, data, historico=None, escolhas=None, refresh=False,
+             refresh_de=None):
     """A pauta/comando completo. É a única saída do sistema.
 
     Higiene para IA (Diego, 2026-12-20): a pauta é instrução de execução,
@@ -593,11 +982,37 @@ def gerar_md(seed, data, historico=None, escolhas=None):
     passos, regras duras, molde, gates — imperativo, uma regra em um
     lugar só e critério binário onde dá. A aba formatada da tela continua
     existindo para Diego ler; ela mostra esta mesma string.
+
+    Redesign 2026-12-23: sem escolhas manuais, o cluster é sorteado
+    primeiro (sortear_cluster) e a pauta ganha a seção 4A com os
+    bloqueios do cluster. Com qualquer escolha manual, vale o caminho
+    clássico (cluster vida_cidade), sem mudar uma letra do
+    comportamento anterior. refresh=True devolve o roteiro de refresh
+    (ver _md_refresh) e nenhuma pauta nova é sorteada.
     """
     d_data = _data_real(data)
     mes_ano = f"{MESES[d_data.month-1]} de {d_data.year}"
     dados = carregar()
-    c = sortear(seed, historico, dados, escolhas)
+    if refresh:
+        return _md_refresh(seed, data, refresh_de)
+    historico = historico or []
+    if escolhas:
+        c = sortear(seed, historico, dados, escolhas)
+        cluster_id = "vida_cidade"
+    else:
+        cluster_id = sortear_cluster(seed, dados)
+        if cluster_id == "vida_cidade":
+            c = sortear(seed, historico, dados, None)
+        else:
+            c = _combinacao_cluster(cluster_id, seed, historico, dados)
+    c["cluster_id"] = cluster_id
+    cluster = _clusters(dados)[cluster_id]
+    perguntas = _perguntas_do_cluster(cluster_id, cluster, c)
+    bloco_perguntas = "\n".join(f"    - {q}" for q in perguntas)
+    bloco_dados = "\n".join(
+        f"    - [ ] {fonte} — fonte: ____ · data: ____"
+        for fonte in cluster.get("fontes_de_dado", []))
+    secao_cluster = _secao_cluster(cluster_id, cluster, c, perguntas)
     t, p, d, b, f, tom = (c[k] for k in ("tema", "persona", "dor", "bairro", "formato", "tom"))
     titulo_base = t.get("titulo_busca") or f"Morar em {b['nome']}, Indaiatuba: o que conferir antes de comprar"
     manuais = c.get("escolhas_manuais") or {}
@@ -612,7 +1027,7 @@ def gerar_md(seed, data, historico=None, escolhas=None):
 
 Execute as seções na ordem. Não resuma esta pauta, não peça confirmação
 e não comece a escrever antes de concluir os passos 4.1 a 4.3.
-Metadados: seed {seed} · data da pauta {data} · grupo {", ".join(t["grupos"])}.
+Metadados: seed {seed} · data da pauta {data} · grupo {", ".join(t["grupos"])} · cluster {cluster_id} (redesign SEO 2026-12-23).
 
 ## 1. Saída exata
 
@@ -668,7 +1083,15 @@ difícil, afirmação, número, vilã ou promessa deles para o artigo, e
 nunca os trate como fonte.
 
 {linha_manual}- **Tema ({t["id"]}) — ângulo a traduzir para uma dúvida real:** {t["titulo"]}
-  - Ideia por trás: {t["premissa_universal"]}
+  - Perguntas que o texto precisa responder (a pauta NÃO traz
+    conclusão pronta — conclusão de tema foi apagada do gerador no
+    redesign de 2026-12-23. A resposta nasce da pesquisa dos passos
+    4.2 e 4.3, com fonte e data; pergunta sem resposta conferida
+    bloqueia a parte que depende dela):
+{bloco_perguntas}
+  - Dados que precisam ser buscados, com fonte e data (preencher na
+    conferência; dado sem fonte e sem data não entra no texto):
+{bloco_dados}
 - **Pessoa ({p["id"]}) — leitor principal:** {p["nome"]}
   - O que importa: {p["valores_centrais"]}
   - Dia a dia que ela quer: {p["rotina_desejada"]}
@@ -782,6 +1205,7 @@ Monte o arquivo da seção 6. Depois releia o artigo inteiro, corrija e
 só então pontue os gates da seção 7. Não pontue gate por intenção:
 confira o texto entregue.
 
+{secao_cluster}
 ## 5. Regras duras
 
 ### 5.1 Língua
@@ -920,6 +1344,7 @@ def registrar(combinacao, seed, data, caminho=HISTORICO):
     hist = ler_historico(caminho)
     registro = {
         "data": data, "seed": seed,
+        "cluster_id": combinacao.get("cluster_id"),
         "tema_id": combinacao["tema"]["id"], "tema": combinacao["tema"]["titulo"],
         "persona_id": combinacao["persona"]["id"], "persona": combinacao["persona"]["nome"],
         "dor_id": combinacao["dor"]["id"], "dor": combinacao["dor"]["resumo"],

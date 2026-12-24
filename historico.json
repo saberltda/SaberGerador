@@ -224,5 +224,48 @@
     "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)",
     "cluster_id": "mercado_dados",
     "resultado": "publicado na rodada extra de 2026-12-23, PR 67 do blog"
+  },
+  {
+    "data": "2026-12-24",
+    "seed": 202612240159430,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Vila Vitória",
+    "persona_id": "PER_16",
+    "persona": "Mulheres Executivas & Mães Solo de Alta Carreira",
+    "dor_id": "DOR_57",
+    "dor": "Bairro novo ainda sem comércio e serviço perto",
+    "bairro": "Vila Vitória",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-24",
+    "seed": 202612240159698,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Park Gran Reserve",
+    "persona_id": "PER_38",
+    "persona": "Casais Jovens sem Filhos Planejando o Primeiro Bebê",
+    "dor_id": "DOR_48",
+    "dor": "Medo de a entrada juntada não bastar",
+    "bairro": "Park Gran Reserve",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-24",
+    "seed": 202612240200103,
+    "tema_id": "TEMA_14",
+    "tema": "Segurança Preventiva Silenciosa e a Recuperação da Confiança Pública",
+    "persona_id": "PER_09",
+    "persona": "Família Multigeracional (Pais, Avós e Filhos Integrados)",
+    "dor_id": "DOR_20",
+    "dor": "Viver cercado por blindagens, cancelas e paranoia comunitária",
+    "bairro": "Lagos de Shanadu",
+    "formato": "Guia do lugar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)",
+    "cluster_id": "vida_cidade",
+    "resultado": "publicado na madrugada de 2026-12-24, PR do blog (ver relatorio-madrugada-blog.md)"
   }
 ]

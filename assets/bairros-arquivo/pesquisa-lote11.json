@@ -1,0 +1,465 @@
+{
+ "lote": 11,
+ "pesquisado_em": "2026-12-25",
+ "nota": "Primeiros 5 registros em estado pendente (nunca pesquisados) na ordem do arquivo após rodar atualizar_arquivo_bairros.py em 2026-12-25: Chácara Colinas de Indaiatuba (1 imóvel, cód. 262), Chácara Recreio Campestre (1, cód. 263), Jardim Amstalden (1, cód. 229), Jardim Juliana (1, cód. 227) e Jardim Laguna (1, cód. 29). Os registros parciais acima deles na fila já foram pesquisados em lotes anteriores e não foram refeitos, como nos lotes 9 e 10. Fontes só primárias: Prefeitura de Indaiatuba (página de mapas, Lista de Loteamentos, Cadastro Imobiliário download/72605 atualizado em 01/06/2026, SEMURB Coleta Domiciliar Urbana 2026, Educação, Saúde, Imprensa Oficial, leis e consulta de vielas canceladas) — nenhum anúncio de concorrente foi usado como fonte. O site da Prefeitura não abriu no navegador ao vivo nesta data (conexão reiniciada, ERR_CONNECTION_RESET, como nos lotes 8 e 9): os itens da página de mapas foram conferidos na cópia da página e os links diretos dos PDFs dos mapas de Jardim Amstalden Residence, Jardim Juliana e Jardim Laguna não foram obtidos, ficando o mapa completo da cidade nos três, com o item em nao_confirmado. Divergências para Diego: (1) 'Chácara Colinas de Indaiatuba' e 'Chácara Recreio Campestre' não aparecem com esse nome em nenhuma fonte oficial — há loteamentos parecidos (Colinas de Indaiatuba I e II; Recreio Campestre Jóia e Recreio Campestre Internacional de Viracopos) e, sem endereço dos imóveis cód. 262 e 263 no CRM, não foi provado qual deles é o do catálogo; dúvida registrada nos dois registros, nada fundido nem corrigido no cadastro. (2) Jardim Laguna: a lista do sorteio (assets/bairros.json) diz condomínio fechado, mas a lista de condomínios fechados da SEMURB não traz o bairro; sem documento que prove erro, o sorteio não foi mexido. Jardim Amstalden Residence: o sorteio diz condomínio fechado e a SEMURB confirma, sem divergência.",
+ "bairros": [
+  {
+   "bairro": "Chácara Colinas de Indaiatuba",
+   "apelidos": [],
+   "nome_oficial_prefeitura": null,
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa 'Chácara Colinas de Indaiatuba'. Nenhuma fonte oficial consultada traz esse nome: a Prefeitura traz dois loteamentos distintos, 'Colinas de Indaiatuba' (Lista de Loteamentos: LT COL INDAIATUBA; Cadastro Imobiliário código 37) e 'Colinas de Indaiatuba II' (LT COL INDAIATUBA II; Cadastro código 38), e os dois estão na página de mapas. O imóvel do catálogo (cód. 262) não tem endereço registrado no CRM, então não foi provado qual dos dois loteamentos é o do catálogo. Por isso nome oficial, CEPs e mapa próprio ficam sem preenchimento: os CEPs dos códigos 37 e 38 não foram atribuídos a este registro.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "No loteamento Colinas de Indaiatuba I, a área de lazer 'Aldo Benedicto France', entre as ruas Guerino Lui, Jacob Pecht e Ariovaldo Pinto (ruas do Cadastro código 37), foi inaugurada em 25/08/2018, com dois lagos, quadra poliesportiva, quadra de tênis, academia ao ar livre, playground acessível e pista de caminhada. Fato sobre o loteamento candidato, sem afirmar que ele é o bairro do catálogo.",
+     "fonte": "Prefeitura de Indaiatuba, notícia 'Prefeitura inaugura área de lazer do Colinas de Indaiatuba I no dia 25 de agosto' - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/26831/",
+     "data_fonte": "2018-08-25"
+    },
+    {
+     "fato": "No loteamento Colinas de Indaiatuba II, a pavimentação das ruas foi concluída pelo Plano Comunitário de Melhorias (PCM), beneficiando 71 imóveis em quatro ruas (Maria Izabel Garcia Squilanti, Sonia Tereza Magnusson Guizo, Rua Três e Uichi Miyake, ruas do Cadastro código 38); a Lei nº 6.483, de 16/09/2015, tratou da contribuição de melhoria dessa obra. Fato sobre o loteamento candidato, sem afirmar que ele é o bairro do catálogo.",
+     "fonte": "Prefeitura de Indaiatuba, notícia 'Ruas do loteamento Colinas de Indaiatuba II já estão pavimentadas' - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/23840/",
+     "data_fonte": "2016-03-01"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "nome oficial na Prefeitura não confirmado na fonte consultada (dúvida de nome registrada: Colinas de Indaiatuba ou Colinas de Indaiatuba II)",
+    "tipo aberto/fechado não confirmado na fonte consultada",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "CEPs não confirmados na fonte consultada para este nome do catálogo",
+    "escola pública dentro do bairro não confirmada na fonte consultada",
+    "saúde pública dentro do bairro não confirmada na fonte consultada",
+    "mapa próprio do loteamento não confirmado na fonte consultada (o site da Prefeitura não abriu no navegador ao vivo nesta data, conexão reiniciada; o registro fica com o mapa completo da cidade)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    262
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "bairro": "Chácara Recreio Campestre",
+   "apelidos": [],
+   "nome_oficial_prefeitura": null,
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa 'Chácara Recreio Campestre'. Nenhuma fonte oficial consultada traz esse nome sozinho: a Prefeitura traz o 'Loteamento Recreio Campestre Jóia' (Lista: LT RECREIO CAMPESTRE JOIA; Cadastro Imobiliário código 79), o 'Loteamento Recreio Campestre Internacional de Viracopos' em glebas (página de mapas, glebas 1 a 10) e o 'Loteamento Recanto Campestre Viracopos'. O imóvel do catálogo (cód. 263) não tem endereço registrado no CRM, então não foi provado qual desses loteamentos é o do catálogo. Por isso nome oficial, CEPs e mapa próprio ficam sem preenchimento.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "A Imprensa Oficial do Município traz, em editais de limpeza de imóveis, o 'Loteamento Recreio Campestre Joia' com ruas como Turmalina, Platina, Jade, Macassit e Opala (ruas do Cadastro código 79). Fato sobre o loteamento candidato, sem afirmar que ele é o bairro do catálogo.",
+     "fonte": "Prefeitura de Indaiatuba, Imprensa Oficial nº 2070, de 13/07/2021 - https://indaiatuba.sp.gov.br/download/54240/",
+     "data_fonte": "2021-07-13"
+    },
+    {
+     "fato": "No balanço de obras de 2025, a Prefeitura registrou o início, em março de 2025, da pavimentação das ruas Maritaca, Bico de Lacre e Guarita, no Recreio Campestre Internacional Viracopos, zona norte da cidade. Fato sobre o loteamento candidato, sem afirmar que ele é o bairro do catálogo.",
+     "fonte": "Prefeitura de Indaiatuba, notícia 'Balanço do primeiro ano da gestão' (obras de 2025) - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34967/",
+     "data_fonte": "2025-12-01"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "nome oficial na Prefeitura não confirmado na fonte consultada (dúvida de nome registrada: Recreio Campestre Jóia, Recreio Campestre Internacional de Viracopos ou outro)",
+    "tipo aberto/fechado não confirmado na fonte consultada",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "CEPs não confirmados na fonte consultada para este nome do catálogo",
+    "escola pública dentro do bairro não confirmada na fonte consultada",
+    "saúde pública dentro do bairro não confirmada na fonte consultada",
+    "mapa próprio do loteamento não confirmado na fonte consultada (o site da Prefeitura não abriu no navegador ao vivo nesta data, conexão reiniciada; o registro fica com o mapa completo da cidade)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    263
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "bairro": "Jardim Amstalden",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Amstalden Residence",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa a forma curta 'Jardim Amstalden'. Todas as fontes oficiais consultadas usam o nome completo 'Jardim Amstalden Residence': Lista de Loteamentos (JD AMSTALDEN RESIDENCE), Cadastro Imobiliário (código 241), página de mapas e as Leis nº 5.305/2008 e nº 5.364/2008, que denominam ruas desse loteamento. O nome oficial fica no campo próprio e a forma do catálogo fica como está no cadastro.",
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Jd. Amstalden Residence' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Daniel Paes (denominação antiga 1)",
+     "cep": "13331-651",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sérgio Vieira de Mello (denominação antiga 2)",
+     "cep": "13331-652",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Almerinda José dos Reis (denominação antiga 3)",
+     "cep": "13331-653",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ovídio Bortoleto (denominação antiga 4)",
+     "cep": "13331-654",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Dante Antônio Careta (denominação antiga 5)",
+     "cep": "13331-655",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Lauro Benedito Quinteiro (denominação antiga 6)",
+     "cep": "13331-656",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Florinda Escobar de Toledo (denominação antiga 7)",
+     "cep": "13331-657",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Genoveva Marques (denominação antiga 8)",
+     "cep": "13331-658",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Orlando Sargentelli (denominação antiga 9)",
+     "cep": "13331-659",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "A Lei nº 5.305, de 17/03/2008, denomina Rua Daniel Paes a Rua 1 do Jardim Amstalden Residence; a rua é a primeira do Cadastro Imobiliário (código 241), com CEP 13331-651.",
+     "fonte": "Prefeitura de Indaiatuba, Imprensa Oficial nº 453, de 20/03/2008 (Lei nº 5.305/2008) - https://www.indaiatuba.sp.gov.br/download/3963",
+     "data_fonte": "2008-03-20"
+    },
+    {
+     "fato": "A Lei nº 5.364, de 20/05/2008, denomina Rua Sérgio Vieira de Mello a Rua 02 do Jardim Amstalden Residence; a rua é a segunda do Cadastro Imobiliário (código 241), com CEP 13331-652.",
+     "fonte": "Prefeitura de Indaiatuba, Imprensa Oficial nº 463, de 30/05/2008 (Lei nº 5.364/2008) - https://www.indaiatuba.sp.gov.br/download/4537/",
+     "data_fonte": "2008-05-30"
+    },
+    {
+     "fato": "Na página da SEMURB de Coleta Domiciliar Urbana 2026, o 'Cond. Jd. Amstalden Residence' aparece na lista dos condomínios residenciais fechados integrados ao programa de coleta porta a porta.",
+     "fonte": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026-07-15"
+    },
+    {
+     "fato": "Na consulta de decretos de vielas canceladas da Prefeitura, o Jardim Amstalden Residence aparece com viela cancelada na quadra F, lotes 01 a 08.",
+     "fonte": "Prefeitura de Indaiatuba, Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/",
+     "data_fonte": "2026-12-04"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF não foi obtido nesta data (o site não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    229
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "bairro": "Jardim Juliana",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Juliana",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Avenida Antônio Estanislau do Amaral, Cel.",
+     "cep": "13340-480",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Theodoro Mantoanelli",
+     "cep": "13340-560",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Laura Fahl Correa (denominação antiga 1)",
+     "cep": "13340-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Pozzan (denominação antiga 2)",
+     "cep": "13340-452",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Candido Benedito dos Santos (denominação antiga 3)",
+     "cep": "13340-451",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Alameda Ezequiel Mantoanelli (denominação antiga Tombadouro, do)",
+     "cep": "13340-350",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Em 30/07/2025, a Secretaria de Obras e Vias Públicas alterou o sentido da Rua José Pozzan, no Jardim Juliana, para mão única, da Alameda Ezequiel Mantoanelli até a Rua Laura Fahl Côrrea (ruas do Cadastro Imobiliário, código 81).",
+     "fonte": "Prefeitura de Indaiatuba, notícia 'Secretaria de Obras e Vias Públicas realiza a alteração de sentido no Jardim Juliana' - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34470/",
+     "data_fonte": "2025-07-30"
+    },
+    {
+     "fato": "Na Operação Cata Bagulho da Prefeitura, o Jardim Juliana faz parte do Setor 20, com coleta programada nas datas do setor (calendários de 2026 e 2027).",
+     "fonte": "Prefeitura de Indaiatuba, Operação Cata Bagulho - http://www.indaiatuba.sp.gov.br/urbanismo/operacao-cata-bagulho/",
+     "data_fonte": "2026-12-20"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios fechados da SEMURB consultada não traz o bairro, o que sozinho não prova que é aberto)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF não foi obtido nesta data (o site não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    227
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "bairro": "Jardim Laguna",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Laguna",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Betty Hass de Campos (denominação antiga 1)",
+     "cep": "13331-160",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Augusto Stipp Stefen, Prof. Dr. (denominação antiga 2)",
+     "cep": "13331-162",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Clarice Rocha de Souza (denominação antiga 3)",
+     "cep": "13331-164",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Diva Ribeira Pucinelli (denominação antiga 4)",
+     "cep": "13331-165",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Thereza Agostini Penteado (denominação antiga 5)",
+     "cep": "13331-166",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedito Valério da Silva (denominação antiga 6)",
+     "cep": "13331-168",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Edilene Petenão (denominação antiga 7)",
+     "cep": "13331-169",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Bernadeti Wolf Verdin (denominação antiga 8)",
+     "cep": "13331-170",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Maritan Neto (denominação antiga 9)",
+     "cep": "13331-172",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sergio Monaro (denominação antiga 10)",
+     "cep": "13331-173",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Mario Monaro (denominação antiga 11)",
+     "cep": "13331-174",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nair Paratelli Stein (denominação antiga 12)",
+     "cep": "13331-176",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vera Ferigatti Brunetti (denominação antiga 13)",
+     "cep": "13331-177",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [
+    {
+     "nome": "Creche Prof.ª Amélia Augusta Pinto da Cunha",
+     "endereco": "Rua Betty Hass de Campos, s/n, Jardim Laguna",
+     "fonte": "https://www.indaiatuba.sp.gov.br/administracao/contratos/TERMO_2024-739.pdf?v=2548"
+    }
+   ],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "A planta topográfica do loteamento Jardim Laguna, de 31/03/2014, registra o imóvel no Bairro Mato Dentro (Gleba MUA), matrícula 89.897 do Cartório de Registro de Imóveis de Indaiatuba, proprietário Jardim Laguna Empreendimento Imobiliário Ltda.",
+     "fonte": "Prefeitura de Indaiatuba, planta do loteamento Jardim Laguna (download/43883) - https://www.indaiatuba.sp.gov.br/download/43883/",
+     "data_fonte": "2014-03-31"
+    },
+    {
+     "fato": "O Decreto nº 12.656, de 2016, cancelou a viela sanitária dos lotes 01 a 12 e 15 da quadra C do Jardim Laguna, conforme a planta do loteamento e a consulta de vielas canceladas da Prefeitura. Este decreto é de viela, não é o decreto de aprovação do loteamento.",
+     "fonte": "Prefeitura de Indaiatuba, Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/",
+     "data_fonte": "2016-01-01"
+    },
+    {
+     "fato": "A Creche Prof.ª Amélia Augusta Pinto da Cunha fica na área institucional do Jardim Laguna, na Rua Betty Hass de Campos (rua 1 do loteamento no Cadastro, código 309); a obra foi executada por empreendedor local dentro do projeto Céu Azul Residencial e a operação escolar começou no 2º semestre de 2025.",
+     "fonte": "Prefeitura de Indaiatuba, notícias 32560 e 35012 - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32560/ e http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35012/",
+     "data_fonte": "2025-12-01"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista do sorteio diz condomínio fechado, mas a lista de condomínios fechados da SEMURB consultada não traz o bairro; sem documento que prove erro, o assets/bairros.json não foi alterado)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF não foi obtido nesta data (o site não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    29
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ]
+}

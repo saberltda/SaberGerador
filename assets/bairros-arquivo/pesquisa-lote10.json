@@ -1,0 +1,570 @@
+{
+ "lote": 10,
+ "pesquisado_em": "2026-12-24",
+ "nota": "Primeiros 5 registros em estado pendente (nunca pesquisados) na ordem do arquivo após rodar atualizar_arquivo_bairros.py em 2026-12-24: Terra Magna (2 imóveis), Vila Brizzola (2), Vila Paradiso (2), (Quadra V / Lote 15) (1) e Alto de Itaici (1). Os registros parciais acima deles na fila já foram pesquisados em lotes anteriores e não foram refeitos, como no lote 9. Fontes só primárias: Prefeitura de Indaiatuba (página de mapas, Lista de Loteamentos, Cadastro Imobiliário download/72605 atualizado em 01/06/2026, SEMURB Coleta Domiciliar Urbana 2026, Educação, Obras, Imprensa Oficial e leis) — nenhum anúncio de concorrente foi usado como fonte. Os PDFs diretos dos mapas de Vila Brizzola (download/58611), Jardim Vila Paradiso (download/52581) e Jardim Residencial Alto de Itaici (download/3475) foram abertos e conferidos como PDF. Terra Magna e (Quadra V / Lote 15) não estão na página de mapas e ficam com o mapa completo da cidade. Divergência para Diego: o registro '(Quadra V / Lote 15)' não é bairro — é quadra/lote gravado no campo bairro do cód. 252, cujo título no CRM diz Jardim Casablanca (que já tem registro próprio); nada foi corrigido no cadastro nem em anúncio.",
+ "bairros": [
+  {
+   "bairro": "Terra Magna",
+   "nome_oficial_prefeitura": null,
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "duvida_nome": "O nome 'Terra Magna' não consta na Lista de Loteamentos, na página de mapas de loteamentos nem no Cadastro Imobiliário da Prefeitura consultados nesta pesquisa. A Prefeitura usa o nome em páginas de serviço (SEMURB, Coleta Domiciliar Urbana 2026: 'Cond. Terra Magna'), sem grafar nome de loteamento. Sem documento de loteamento, o nome oficial fica vazio e a dúvida fica registrada, sem afirmar que o lugar não existe.",
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Terra Magna' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na página da SEMURB de Coleta Domiciliar Urbana 2026, o 'Cond. Terra Magna' aparece na lista dos condomínios residenciais fechados integrados ao programa de coleta porta a porta, e também na tabela de alterações de programação de 2026 (de terça/quinta/sábado à noite para terça/quinta/sábado de dia, a partir de 15/07/2026).",
+     "fonte": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026-07-15"
+    },
+    {
+     "fato": "Em notícia oficial sobre prevenção da Febre Maculosa, a Prefeitura listou o Terra Magna entre os condomínios que receberiam a ação de orientação aos moradores, ao lado de Terracota, Jardim Panorama, Colinas do Mosteiro, Vale das Laranjeiras, Jardim dos Lagos, Shanadu e London Park.",
+     "fonte": "Prefeitura de Indaiatuba - Prefeitura de Indaiatuba realiza ações de orientação para prevenção da Febre Maculosa - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/34663/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Terra Magna não está na página de mapas de loteamentos da Prefeitura: fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22. A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+     "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    }
+   ],
+   "nao_confirmado": [
+    "nome oficial de loteamento na Prefeitura: não confirmado na fonte consultada (não consta na Lista de Loteamentos, na página de mapas nem no Cadastro Imobiliário consultados; não é afirmação de inexistência)",
+    "mapa próprio do loteamento na Prefeitura: não confirmado na fonte consultada; fica o mapa completo da cidade",
+    "decreto de aprovação do loteamento: não confirmado na fonte consultada",
+    "ano de aprovação: não confirmado na fonte consultada",
+    "CEPs: não confirmado em fonte primária consultada (o Cadastro Imobiliário da Prefeitura não traz o Terra Magna; nenhum CEP único do bairro foi afirmado)",
+    "escola pública dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+    "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+   ]
+  },
+  {
+   "bairro": "Vila Brizzola",
+   "nome_oficial_prefeitura": "Vila Brizzola",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/58611/",
+   "mapa_tipo": "bairro",
+   "duvida_nome": "A grafia oficial nas fontes da Prefeitura é 'Vila Brizzola', com dois Z e um L (Lista de Loteamentos: VL BRIZZOLA; página de mapas: Vila Brizzola; Cadastro Imobiliário código 28, BRIZZOLA). Notícias e documentos oficiais antigos também escrevem 'Vila Brizola' e 'Vila Brizolla' para o mesmo bairro (por exemplo, a notícia da praça Ana Maria Ambiel Barnabé e a página de Obras da Prefeitura); vale a grafia das listas oficiais, e as variantes ficam registradas aqui, sem fundir nomes.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua dos Indaiás",
+     "cep": "13343-495",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisca Lucinda Bueno, Prof.",
+     "cep": "13344-400",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Odilon de Oliveira Cordeiro",
+     "cep": "13344-190",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Praça Kely Cristina Aliberti",
+     "cep": "13344-290",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Praça Ana Maria Ambiel Barnabé",
+     "cep": "13344-280",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Luiz Teixeira de Camargo (denominação antiga 1)",
+     "cep": "13344-221 e 13344-675",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joana de Bernardin Brizolla (denominação antiga 1)",
+     "cep": "13344-260",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cristina Von Zuben Amstalden (denominação antiga 2)",
+     "cep": "13343-500",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Silvio Talli (denominação antiga 3)",
+     "cep": "13344-241",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Mário de Almeida (denominação antiga 4)",
+     "cep": "13343-510",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Cecília Ifanger, Prof. (denominação antiga 5)",
+     "cep": "13344-210",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Walter Pimentel (denominação antiga 6)",
+     "cep": "13344-330",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alberto Ferrarezzi (denominação antiga 7)",
+     "cep": "13343-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Ceccon (denominação antiga 8)",
+     "cep": "13344-250",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adelino Ribeiro, Sgto. (denominação antiga 9)",
+     "cep": "13343-480",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Angelo Civolani (denominação antiga 10)",
+     "cep": "13344-270",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Zelindo Bernardinetti (denominação antiga 11)",
+     "cep": "13343-470",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Teruo Imanishi (denominação antiga 12)",
+     "cep": "13344-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Afonso Bonito (denominação antiga 13)",
+     "cep": "13343-460",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Gedeão Ramos (denominação antiga 14)",
+     "cep": "13344-230",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alexandre Ratti (denominação antiga 15)",
+     "cep": "13343-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Julio Nicolau (denominação antiga 16)",
+     "cep": "13344-500",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alzira Barnabé (denominação antiga 18)",
+     "cep": "13344-658",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Praça Juvenal Limeira",
+     "cep": "13330-000",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [
+    {
+     "nome": "EMEB/Creche Prof.ª Janette Vieira Vaqueiro",
+     "endereco": "Rua Alexandre Ratti, 28 - Vila Brizzola",
+     "fonte": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/creche/janette-vieira-vaqueiro/",
+     "data_fonte": null
+    },
+    {
+     "nome": "EMEB Prof.ª Maria João de Campos",
+     "endereco": "Praça Ana Maria Ambiel Barnabé, s/n - Vila Brizzola",
+     "fonte": "https://indaiatuba.sp.gov.br/obras/obras-publicas/obras/obras-da-cidade/",
+     "data_fonte": null
+    },
+    {
+     "nome": "EMEB Prof. Sérgio Mário de Almeida",
+     "endereco": "Rua Cristina Von Zuben Amstalden, 141 - Vila Brizzola",
+     "fonte": "https://indaiatuba.sp.gov.br/obras/obras-publicas/obras/obras-da-cidade/",
+     "data_fonte": null
+    }
+   ],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como VL, nome BRIZZOLA, e na página de mapas de loteamentos consta o item Vila Brizzola, com PDF direto do mapa do loteamento (https://www.indaiatuba.sp.gov.br/download/58611/, aberto e conferido como PDF nesta pesquisa). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+     "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 28, BRIZZOLA, com 24 logradouros e CEP por rua; a tabela está marcada como atualizada em 01/06/2026. Uma das ruas do cadastro se escreve 'Joana de Bernardin Brizolla', com a grafia antiga do nome.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 15.748, de 16 de julho de 2026, autorizou o cancelamento da viela sanitária sobre lotes da quadra H8 do loteamento denominado 'Vila Brizzola' (matrículas citadas no decreto, do Cartório de Registro de Imóveis de Indaiatuba). Este decreto não é o decreto de aprovação do loteamento.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 22/07/2026, nº 3658 - https://www.indaiatuba.sp.gov.br/download/72792/",
+     "data_fonte": "2026-07-16"
+    },
+    {
+     "fato": "A Prefeitura entregou em 24/02/2024 a revitalização da Praça Ana Maria Ambiel Barnabé, na Vila Brizzola, entre as ruas Silvio Talli, Júlio Nicolau e Joana de Bernardin Brizola, ao lado da EMEB Maria João de Campos, com quadra society, meia quadra de basquete e Academia ao Ar Livre.",
+     "fonte": "Prefeitura de Indaiatuba - Prefeitura entrega revitalização da praça Ana Maria Ambiel Barnabé neste sábado (24/02) - https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/33054/",
+     "data_fonte": "2024-02-24"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/58611/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Educação, Creche Janette Vieira Vaqueiro",
+     "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/creche/janette-vieira-vaqueiro/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Obras da Cidade (endereços das EMEBs Maria João de Campos e Sérgio Mário de Almeida)",
+     "url": "https://indaiatuba.sp.gov.br/obras/obras-publicas/obras/obras-da-cidade/"
+    },
+    {
+     "nome": "Imprensa Oficial 22/07/2026 nº 3658 (Decreto nº 15.748/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72792/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada (a lista do sorteio em assets/bairros.json diz bairro residencial aberto, mas nenhum documento oficial consultado usa essa classificação; sem documento que prove erro, a zona do sorteio não foi alterada)",
+    "decreto de aprovação do loteamento: não confirmado na fonte consultada",
+    "ano de aprovação: não confirmado na fonte consultada",
+    "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+   ]
+  },
+  {
+   "bairro": "Vila Paradiso",
+   "nome_oficial_prefeitura": "Jardim Vila Paradiso",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52581/",
+   "mapa_tipo": "bairro",
+   "duvida_nome": "O catálogo usa 'Vila Paradiso'. Nas fontes oficiais da Prefeitura, o nome completo é 'Jardim Vila Paradiso' (Lista de Loteamentos: JD VILA PARADISO; página de mapas: Jardim Vila Paradiso; Cadastro Imobiliário código 203, JD VILA PARADISO). O nome do catálogo fica como está; o nome oficial fica neste campo.",
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Jd. Vl. Paradiso' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Viale Italia (denominação antiga 1)",
+     "cep": "13331-530",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Venezia (denominação antiga 2)",
+     "cep": "13331-533",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Verona (denominação antiga 3)",
+     "cep": "13331-536",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Mantova (denominação antiga 4)",
+     "cep": "13331-539",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Piacenza (denominação antiga 5)",
+     "cep": "13331-542",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Napoli (denominação antiga 6)",
+     "cep": "13331-545",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Milano (denominação antiga 7)",
+     "cep": "13331-548",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Parma (denominação antiga 8)",
+     "cep": "13331-551",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Roma (denominação antiga 9)",
+     "cep": "13331-554",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Palermo (denominação antiga 10)",
+     "cep": "13331-557",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Torino (denominação antiga 11)",
+     "cep": "13331-560",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Firenze (denominação antiga 12)",
+     "cep": "13331-563",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Genova (denominação antiga 13)",
+     "cep": "13331-566",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Treviso (denominação antiga 14)",
+     "cep": "13331-569",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Via Trento (denominação antiga 15)",
+     "cep": "13331-572",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rodovia João Ceccon",
+     "cep": "13331-400",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome VILA PARADISO, e na página de mapas de loteamentos consta o item Jardim Vila Paradiso, com PDF direto do mapa do loteamento (https://www.indaiatuba.sp.gov.br/download/52581/, aberto e conferido como PDF nesta pesquisa). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+     "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 203, JD VILA PARADISO, com 16 logradouros e CEP por rua (15 ruas internas de nomes italianos e a Rodovia João Ceccon); a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Lei nº 4.067, de 24 de setembro de 2001 (Plano Diretor de 2001), já citava a divisa do 'Loteamento Jardim Vila Paradiso' na descrição do perímetro urbano, o que prova que o loteamento já existia com esse nome em 2001. A lei não é o decreto de aprovação do loteamento.",
+     "fonte": "Prefeitura de Indaiatuba - Lei nº 4.067/2001 - https://www.indaiatuba.sp.gov.br/download/20",
+     "data_fonte": "2001-09-24"
+    },
+    {
+     "fato": "Em notícia oficial, a Prefeitura chamou o lugar de 'condomínio Jardim Vila Paradiso': o traçado do prolongamento da Avenida Domingos Ferrarezzi começa entre os condomínios Amstalden Residence e Jardim Vila Paradiso, ligando a Rodovia João Ceccon à Avenida Fábio Ferraz Bicudo.",
+     "fonte": "Prefeitura de Indaiatuba - Obra da via de interligação da rodovia João Ceccon com avenida Fábio Ferraz Bicudo é iniciada - https://www.indaiatuba.sp.gov.br/relacoes-institucionais/imprensa/noticias/32663/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/52581/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - SEMURB, Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Lei nº 4.067/2001 (Plano Diretor)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/20"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação do loteamento: não confirmado na fonte consultada (a Lei nº 4.067/2001 prova que ele já existia em 2001, mas não é o ato de aprovação)",
+    "ano de aprovação: não confirmado na fonte consultada",
+    "escola pública dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+    "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (não é afirmação de inexistência)"
+   ]
+  },
+  {
+   "bairro": "(Quadra V / Lote 15)",
+   "nome_oficial_prefeitura": null,
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "duvida_nome": "Este registro não é nome de bairro: '(Quadra V / Lote 15)' é a posição do lote dentro de um loteamento, gravada no campo bairro do catálogo no imóvel código 252. No CRM interno, o título desse mesmo imóvel diz 'Casa ... no Jardim Casablanca' (fonte: página de detalhe da Masotti Revendas, 2026-12-23), e o Jardim Casablanca já tem registro próprio neste arquivo (pesquisado no lote 8, em 2026-12-22). Nenhuma fonte oficial da Prefeitura traz '(Quadra V / Lote 15)' como bairro ou loteamento. A correção do campo bairro no cadastro é decisão de Diego/cadastro, não deste arquivo; o registro fica parcial só com esta dúvida registrada, sem dado de bairro inventado.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Nas três fontes de loteamentos da Prefeitura consultadas (Lista de Loteamentos, página de mapas e Cadastro Imobiliário), não há bairro nem loteamento com o nome '(Quadra V / Lote 15)': o texto é quadra e lote, não nome de lugar. Fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22, sem afirmar que ele é o mapa deste lugar.",
+     "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "nao_confirmado": [
+    "nome oficial na Prefeitura: não confirmado na fonte consultada (o registro não é nome de bairro; ver duvida_nome)",
+    "mapa próprio: não confirmado na fonte consultada; fica o mapa completo da cidade",
+    "tipo, decreto de aprovação, ano, CEPs, escola pública dentro e unidade de saúde pública dentro: não confirmados na fonte consultada, porque o registro não identifica um bairro (não é afirmação de inexistência de bairro no lugar do imóvel)"
+   ]
+  },
+  {
+   "bairro": "Alto de Itaici",
+   "nome_oficial_prefeitura": "Jardim Residencial Alto de Itaici",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/3475/",
+   "mapa_tipo": "bairro",
+   "duvida_nome": "O catálogo usa 'Alto de Itaici'. Nas fontes oficiais da Prefeitura, o nome completo é 'Jardim Residencial Alto de Itaici' (Lista de Loteamentos: JD RESID ALTO DE ITAICI; página de mapas: Jardim Residencial Alto de Itaici; Cadastro Imobiliário código 260, JD RESIDENCIAL ALTO DE ITAICI; e o decreto de aprovação usa esse nome). O nome do catálogo fica como está; o nome oficial fica neste campo.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": "Decreto nº 9.166, de 29 de dezembro de 2006 - aprova o plano de arruamento e loteamento denominado 'Jardim Residencial Alto de Itaici' (citado no Decreto nº 10.330, de 23 de julho de 2009, que prorrogou prazo do art. 2º, inciso III, do decreto de aprovação; Processo Administrativo nº 26.111/2004)",
+   "ano": 2006,
+   "ceps": [
+    {
+     "rua": "Avenida Resedá (denominação antiga 1)",
+     "cep": "13341-126",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Grevílea (denominação antiga 1)",
+     "cep": "13341-128",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Uvaia (denominação antiga 2)",
+     "cep": "13341-120",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sabará (denominação antiga 3)",
+     "cep": "13341-121",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Murta (denominação antiga 4)",
+     "cep": "13341-122",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Mulungu (denominação antiga 5)",
+     "cep": "13341-123",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Aldrago (denominação antiga 6)",
+     "cep": "13341-124",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Alameda Torres",
+     "cep": "13342-263",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID ALTO DE ITAICI, e na página de mapas de loteamentos consta o item Jardim Residencial Alto de Itaici, com PDF direto do mapa do loteamento (https://www.indaiatuba.sp.gov.br/download/3475/, aberto e conferido como PDF nesta pesquisa; o próprio projeto do mapa traz 'Projeto de Arruamento e Loteamento - Jardim Residencial Alto de Itaici' e local Alameda Torres, s/nº, Bairro Itaici). A página avisa que os mapas têm caráter meramente informativo, prevalecendo as informações do Cartório de Registro de Imóveis.",
+     "fonte": "Prefeitura de Indaiatuba - Mapas de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 260, JD RESIDENCIAL ALTO DE ITAICI, com 8 logradouros e CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 10.330, de 23 de julho de 2009, prorrogou até 14/08/2009 o prazo do art. 2º, inciso III, do Decreto nº 9.166/2006, que aprova o plano de arruamento e loteamento denominado 'Jardim Residencial Alto de Itaici'.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 31/07/2009, nº 529 - https://indaiatuba.sp.gov.br/download/10809/",
+     "data_fonte": "2009-07-23"
+    },
+    {
+     "fato": "A UBS de Itaici foi construída na Vila Florença, região de Itaici, e a notícia oficial da liberação da verba lista o Jardim Residencial Alto de Itaici entre os bairros atendidos por ela. A unidade fica na Vila Florença, não dentro do Alto de Itaici, por isso não entra em saude_no_bairro: perto/atendido não é dentro.",
+     "fonte": "Prefeitura de Indaiatuba - Reinaldo Nogueira assina liberação de verba para construção de UBS no Itaici - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/14345/reinaldo-nogueira-assina-liberacao-de-verba-para-construcao-de-ubs-no-itaici",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/3475/"
+    },
+    {
+     "nome": "Imprensa Oficial 31/07/2009 nº 529 (Decreto nº 10.330/2009, que cita o Decreto nº 9.166/2006)",
+     "url": "https://indaiatuba.sp.gov.br/download/10809/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada (o decreto de aprovação consultado aprova o plano de arruamento e loteamento sem a classificação aberto/fechado no trecho lido, e a página da SEMURB de Coleta Domiciliar Urbana 2026 não traz o Alto de Itaici entre os condomínios residenciais fechados do programa, o que sozinho não prova que é aberto; a lista do sorteio em assets/bairros.json diz condomínio residencial fechado, sem documento que prove erro, então a zona do sorteio não foi alterada)",
+    "escola pública dentro do bairro: não confirmado em fonte da Prefeitura Educação/SEE-SP consultada (não é afirmação de inexistência)",
+    "unidade de saúde pública dentro do bairro: não confirmado em fonte da Prefeitura Saúde consultada (a UBS de Itaici fica na Vila Florença e só atende o bairro; não é afirmação de inexistência)"
+   ]
+  }
+ ]
+}

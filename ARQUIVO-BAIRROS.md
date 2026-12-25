@@ -290,3 +290,73 @@ foram conferidos na cópia da página e os links diretos dos PDFs de
 Campo Bonito e Jardim Siena não foram obtidos, ficando o mapa
 completo da cidade nos dois. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote9.json`.
+
+Atualização 2026-12-24 (lote 10): 54 parciais, 90 pendentes, de 144.
+Entraram Terra Magna, Vila Brizzola, Vila Paradiso, (Quadra V /
+Lote 15) e Alto de Itaici — os 5 primeiros pendentes nunca
+pesquisados na ordem do arquivo. Terra Magna e Jardim Vila
+Paradiso tiveram o tipo provado pela página da SEMURB de Coleta
+Domiciliar Urbana 2026 (os dois na lista de condomínios
+residenciais fechados); Terra Magna não consta na Lista, nos
+mapas nem no Cadastro, então nome oficial, decreto, ano e CEP
+ficaram sem prova. Vila Brizzola tem 3 escolas públicas provadas
+dentro (Creche Janette Vieira Vaqueiro, EMEB Maria João de Campos
+e EMEB Sérgio Mário de Almeida) e 24 CEPs por rua do Cadastro
+(código 28); saúde dentro não foi confirmada. Vila Paradiso é o
+Jardim Vila Paradiso do Cadastro (código 203, 16 CEPs por rua) e
+já existia na Lei nº 4.067/2001. Alto de Itaici é o Jardim
+Residencial Alto de Itaici, com decreto de aprovação provado:
+Decreto nº 9.166, de 29/12/2006 (citado no Decreto nº 10.330/2009,
+Imprensa Oficial nº 529, de 31/07/2009), 8 CEPs por rua do
+Cadastro (código 260) e tipo sem prova (a UBS de Itaici fica na
+Vila Florença, só atende o bairro). Os PDFs diretos dos mapas de
+Brizzola (download/58611), Paradiso (download/52581) e Alto de
+Itaici (download/3475) foram abertos e conferidos. (Quadra V /
+Lote 15) não é bairro: é quadra/lote gravado no campo bairro do
+cód. 252, cujo título no CRM diz Jardim Casablanca (que já tem
+registro próprio) — dúvida registrada no registro, nada corrigido
+no cadastro, e Diego avisado no relatório do dia. Testes do
+gerador 27/27. A subida ao GitHub saberltda/SaberGerador NÃO foi
+feita: o conector custom.github-saberltda respondeu 401 na
+leitura de prova (é o bloqueio já registrado da troca da chave
+para a conta do blog, dps-maker); os arquivos estão gravados e
+conferidos localmente, aguardando a resolução do lado saberltda.
+Detalhe em `assets/bairros-arquivo/pesquisa-lote10.json`.
+
+Atualização 2026-12-25 (lote 11): 59 parciais, 87 pendentes, de 146.
+O script de atualização expandiu o arquivo para 146 registros.
+Entraram Chácara Colinas de Indaiatuba, Chácara Recreio Campestre,
+Jardim Amstalden, Jardim Juliana e Jardim Laguna — os 5 primeiros
+pendentes nunca pesquisados na ordem do arquivo. Jardim Amstalden é
+o Jardim Amstalden Residence das fontes oficiais (Cadastro código
+241, 9 CEPs por rua) e o tipo condomínio residencial fechado foi
+provado pela página da SEMURB de Coleta Domiciliar Urbana 2026, o
+que confirma a zona do sorteio, sem alteração no assets/bairros.json.
+Jardim Juliana tem 6 CEPs por rua do Cadastro (código 81). Jardim
+Laguna tem 13 CEPs por rua (código 309) e a Creche Prof.ª Amélia
+Augusta Pinto da Cunha provada dentro (Rua Betty Hass de Campos,
+s/n, Termo de Colaboração nº 739/2024; operação escolar iniciada no
+2º semestre de 2025); o Decreto nº 12.656/2016 é de cancelamento de
+viela, não de aprovação. No Jardim Laguna, o sorteio diz condomínio
+fechado e a lista de fechados da SEMURB não traz o bairro — sem
+documento que prove erro, o sorteio não foi mexido. Chácara Colinas
+de Indaiatuba e Chácara Recreio Campestre não aparecem com esse
+nome em nenhuma fonte oficial: há loteamentos parecidos (Colinas
+de Indaiatuba I e II, códigos 37 e 38; Recreio Campestre Jóia,
+código 79, e Recreio Campestre Internacional de Viracopos) e, sem
+endereço dos imóveis cód. 262 e 263 no CRM, não foi provado qual
+deles é o do catálogo — dúvida registrada nos dois registros, sem
+fundir nomes nem atribuir CEPs. Saúde pública dentro não foi
+confirmada em nenhum dos 5. O site da Prefeitura não abriu no
+navegador ao vivo nesta data (conexão reiniciada), como nos lotes
+8 e 9: os PDFs diretos dos mapas de Amstalden Residence, Juliana e
+Laguna não foram obtidos e os três ficaram com o mapa completo da
+cidade, com o item em nao_confirmado. Testes do gerador 27/27. A
+subida ao GitHub saberltda/SaberGerador NÃO foi feita: o conector
+custom.github-saberltda respondeu que as credenciais não estão
+disponíveis nesta sessão (403 da política do conector) e o conector
+custom.github, que leu a conta saberltda com sucesso, é só de
+leitura; a leitura de conferência mostrou o arquivo remoto ainda
+na versão antiga. Os arquivos estão gravados e conferidos
+localmente, aguardando a resolução do acesso. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote11.json`.

@@ -267,5 +267,50 @@
     "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)",
     "cluster_id": "vida_cidade",
     "resultado": "publicado na madrugada de 2026-12-24, PR do blog (ver relatorio-madrugada-blog.md)"
+  },
+  {
+    "data": "2026-12-25",
+    "seed": 202612250159407,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardins di Roma",
+    "persona_id": "PER_05",
+    "persona": "Empreendedor Serial & Fundador Digital",
+    "dor_id": "DOR_44",
+    "dor": "A erosão da criatividade pela repetição de rotinas estéreis",
+    "bairro": "Jardins di Roma",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "publicado na madrugada de 2026-12-25, PR 81 do blog"
+  },
+  {
+    "data": "2026-12-25",
+    "seed": 202612250159859,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Residencial Village Prado",
+    "persona_id": "PER_25",
+    "persona": "Expatriados & Executivos Internacionais Retornando ao Brasil",
+    "dor_id": "DOR_19",
+    "dor": "Impossibilidade de cultivar hobbies manuais e projetos autorais",
+    "bairro": "Jardim Residencial Village Prado",
+    "formato": "Os dois lados",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "publicado na madrugada de 2026-12-25, PR 81 do blog"
+  },
+  {
+    "data": "2026-12-25",
+    "seed": 202612250200066,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Bréscia",
+    "persona_id": "PER_21",
+    "persona": "Veterinários & Tutores Apaixonados por Animais de Grande Porte e Pets",
+    "dor_id": "DOR_28",
+    "dor": "A cultura da ostentação metropolitana e pressão por status vazio",
+    "bairro": "Jardim Bréscia",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "publicado na madrugada de 2026-12-25, PR 81 do blog"
   }
 ]

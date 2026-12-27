@@ -372,5 +372,61 @@
     "formato": "Guia do lugar",
     "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
     "resultado": "publicado na madrugada de 2026-12-26, PR do blog (ver relatorio-madrugada-blog.md)"
+  },
+  {
+    "data": "2026-12-27",
+    "seed": 202612270200122,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Residencial Duas Marias",
+    "persona_id": "PER_17",
+    "persona": "Gamers Profissionais, Streamers & Criadores de Conteúdo Audiovisual",
+    "dor_id": "DOR_12",
+    "dor": "A angústia do tempo roubado com quem realmente importa",
+    "bairro": "Residencial Duas Marias",
+    "formato": "Os dois lados",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2026-12-27",
+    "seed": 202612270200349,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Residencial Portal das Flores",
+    "persona_id": "PER_30",
+    "persona": "Líderes de ONGs, Filantropos & Gestores de Sustentabilidade",
+    "dor_id": "DOR_27",
+    "dor": "Ambientes de trabalho doméstico improvisados e sem ventilação",
+    "bairro": "Residencial Portal das Flores",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2026-12-27",
+    "seed": 202612270200930,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Bela Vista",
+    "persona_id": "PER_28",
+    "persona": "Empresários do Agronegócio (Holding Rural & Gestão Familiar)",
+    "dor_id": "DOR_56",
+    "dor": "Vender a casa e ficar sem onde morar",
+    "bairro": "Jardim Bela Vista",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2026-12-27",
+    "seed": 202612270201809,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Rêmulo Zoppi",
+    "persona_id": "PER_40",
+    "persona": "Famílias Apaixonadas por Esportes Náuticos e Lazer Aquático (Remo, Caiaque, SUP)",
+    "dor_id": "DOR_57",
+    "dor": "Bairro novo ainda sem comércio e serviço perto",
+    "bairro": "Jardim Rêmulo Zoppi",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
   }
 ]

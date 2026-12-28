@@ -1,0 +1,1529 @@
+{
+ "lote": 12,
+ "pesquisado_em": "2026-12-28",
+ "nota": "Primeiros 5 registros em estado pendente (nunca pesquisados) na ordem do arquivo após rodar atualizar_arquivo_bairros.py em 2026-12-28: Residencial London Park (2 imóveis, códs. 112 e 303), Jardim Montreal Residence (1, cód. 170), Jardim Morada do Sol (1, cód. 74), Jardim Morumbi (1, cód. 221) e Jardim Park Gran Reserve (1, cód. 230). Os registros parciais acima deles na fila já foram pesquisados em lotes anteriores e não foram refeitos, como nos lotes 9, 10 e 11. Fontes só primárias: Prefeitura de Indaiatuba (página de mapas, Lista de Loteamentos, Cadastro Imobiliário download/72605 atualizado em 01/06/2026, SEMURB Coleta Domiciliar Urbana 2026, Educação, Saúde, Imprensa Oficial, consulta de vielas canceladas) e SAAE Indaiatuba — nenhum anúncio de concorrente foi usado como fonte. Os PDFs diretos dos mapas de Jardim Residencial London Park (download/43753) e Jardim Montreal Residence (download/23235) foram abertos e conferidos pelo título. Jardim Morada do Sol reaplicou a pesquisa do lote 9 do registro 'Jd. Morada do Sol' (mesmo loteamento, código 95 do Cadastro) e Jardim Park Gran Reserve reaplicou a do lote 1 do registro 'Park Gran Reserve' (mesmo loteamento), com os CEPs por rua do Cadastro código 318 acrescentados. Divergências para Diego: nenhuma contradição com texto publicado ou anúncio nosso foi encontrada. Pontos de atenção: (1) o catálogo tem nomes repetidos do mesmo loteamento em registros separados (London Park/Residencial London Park; Montreal/Montreal Residence/Jardim Montreal Residence; Jd. Morada do Sol/Jardim Morada do Sol; Jd. Morumbi/Jardim Morumbi; Park Gran Reserve/Jardim Park Gran Reserve/Loteamento Park Gran Reserve) — os registros foram mantidos separados, porque juntar é decisão de cadastro; (2) Jardim Montreal Residence: a lista do sorteio diz condomínio fechado e a SEMURB chama o local de 'Cond.' na tabela de alterações da coleta, mas ele não consta na lista de condomínios fechados integrados ao programa — sem documento que feche a prova, o tipo ficou sem preenchimento e o sorteio não foi mexido; (3) Jardim Morumbi consta na página de mapas, mas o link direto do PDF não foi obtido nesta pesquisa, então ficou com o mapa completo da cidade. O assets/bairros.json não foi alterado: nenhum documento provou erro na zona do sorteio dos 5 (London Park e Park Gran Reserve tiveram o 'condomínio fechado' do sorteio confirmado pela SEMURB).",
+ "bairros": [
+  {
+   "bairro": "Residencial London Park",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Residencial London Park",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/43753/",
+   "mapa_tipo": "bairro",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa 'Residencial London Park' e também 'London Park' (outro registro, cód. 55). As fontes oficiais usam 'Jardim Residencial London Park' (Lista de Loteamentos: JD RESID LONDON PARK; página de mapas: Jardim Residencial London Park; Cadastro Imobiliário código 324, LONDON PARK, JD RESIDENCIAL). Os registros do catálogo foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo.",
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: 'Cond. London Park' na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Avenida José Michaluca (denominação antiga 1)",
+     "cep": "13340-820",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua sem denominação atual, registrada no Cadastro como 'será desafetada (segundo cartografia)' (denominação antiga 1)",
+     "cep": "13340-821",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Dirce Bernardinelli (denominação antiga 2)",
+     "cep": "13340-822",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nair Barreto de Moraes Silva (denominação antiga 3)",
+     "cep": "13340-823",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Socorro da Silva Mano (denominação antiga 4)",
+     "cep": "13340-824",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Raccosta Brizolla (denominação antiga 5)",
+     "cep": "13340-825",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Chain Miguel Ferreira (denominação antiga 6)",
+     "cep": "13340-826",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ides Zaghi (denominação antiga 7)",
+     "cep": "13340-827",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antônio Fernando Bueno de Godoy (denominação antiga 8)",
+     "cep": "13340-828",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Umberto José da Cunha (denominação antiga 9)",
+     "cep": "13340-829",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Manoel da Costa Laranjeira (denominação antiga 10)",
+     "cep": "13340-830",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Júlio Cesar Coelho (denominação antiga 11)",
+     "cep": "13340-831",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Alexandre Bortolucci Bisso (denominação antiga 12)",
+     "cep": "13340-832",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua sem denominação atual (denominação antiga 13)",
+     "cep": "13340-833",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiz José de Brito (denominação antiga 14)",
+     "cep": "13340-834",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ida Magri Laranjeira (denominação antiga 15)",
+     "cep": "13340-835",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Alameda Ezequiel Mantoanelli (denominação antiga Ezequiel Mantoanelli)",
+     "cep": "13340-837",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID LONDON PARK, e na página de mapas de loteamentos consta 'Jardim Residencial London Park', com PDF próprio do loteamento (download/43753, conferido: o PDF traz o título JARDIM RESIDENCIAL LONDON PARK).",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 324, LONDON PARK, JD RESIDENCIAL, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Lei nº 8.548, de 10/08/2026, denomina 'Walter Justo da Silva' um logradouro do loteamento Jardim Residencial London Park: em 2026 o loteamento já tinha logradouros sendo nomeados por lei.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 12/08/2026, nº 3680 - http://indaiatuba.sp.gov.br/download/72960/",
+     "data_fonte": "2026-08-12"
+    },
+    {
+     "fato": "Na programação de coleta domiciliar urbana de 2026 da SEMURB, o 'Cond. London Park' está na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta, com vigência a partir de 15/07/2026.",
+     "fonte": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/43753/"
+    },
+    {
+     "nome": "Imprensa Oficial 12/08/2026 nº 3680 (Lei nº 8.548/2026)",
+     "url": "http://indaiatuba.sp.gov.br/download/72960/"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (o edital de concurso da Prefeitura de 2019 põe o Jardim Residencial London Park na área da UBS Itaici, que fica em Itaici: unidade que atende a área não é unidade dentro do bairro)",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 2,
+   "codigos_ativos": [
+    112,
+    303
+   ],
+   "conferido_em": "2026-12-28"
+  },
+  {
+   "bairro": "Jardim Montreal Residence",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Montreal Residence",
+   "mapa_oficial_url": "https://vpn.indaiatuba.sp.gov.br/download/23235/",
+   "mapa_tipo": "bairro",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa também 'Montreal' (cód. 242) e 'Montreal Residence' (cód. 48) em outros registros. As fontes oficiais usam 'Jardim Montreal Residence' (Lista de Loteamentos: JD MONTREAL RESIDENCE; página de mapas: Jardim Montreal Residence; Cadastro Imobiliário código 282, MONTREAL RESIDENCE). Os registros do catálogo foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Winnipeg (denominação antiga 1)",
+     "cep": "13332-111",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Saint Denis (denominação antiga 2)",
+     "cep": "13332-112",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Quebec (denominação antiga 3)",
+     "cep": "13332-113",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Mont Royal (denominação antiga 4)",
+     "cep": "13332-114",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Toronto (denominações antigas 05 e 11)",
+     "cep": "13332-115",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ontario (denominação antiga 6)",
+     "cep": "13332-116",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Montague (denominação antiga 7)",
+     "cep": "13332-117",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ottawa (denominação antiga 8)",
+     "cep": "13332-118",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Saint Paul (denominação antiga 9)",
+     "cep": "13332-119",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vancouver (denominação antiga 10)",
+     "cep": "13332-120",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Saint Laurent (denominação antiga 12)",
+     "cep": "13332-121",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Victoria (denominação antiga 13)",
+     "cep": "13332-122",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Du Parc (denominação antiga 14)",
+     "cep": "13332-123",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vernon (denominação antiga 15)",
+     "cep": "13332-124",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome MONTREAL RESIDENCE, e na página de mapas consta 'Jardim Montreal Residence', com PDF próprio do loteamento (download/23235, conferido: o PDF traz o título JARDIM MONTREAL RESIDENCE).",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 282, MONTREAL RESIDENCE, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "Na consulta de decretos de vielas canceladas da Prefeitura, o Jardim Montreal Residence aparece com a viela sanitária 06. A consulta não traz o número do decreto neste item.",
+     "fonte": "Prefeitura de Indaiatuba - Engenharia, Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O estudo do SAAE de junho de 2011 para o novo interceptor de esgoto lista o Loteamento Jardim Montreal Residence com o Processo Administrativo nº 7.920/2008 e 731 lotes/unidades privativas. São números do estudo de 2011, não prova da configuração final aprovada.",
+     "fonte": "SAAE Indaiatuba - Estudo de implantação de novo interceptor de esgoto (junho de 2011) - https://saae.sp.gov.br/wp-content/uploads/2019/07/Interceptor-PRI.pdf",
+     "data_fonte": "2011-06"
+    },
+    {
+     "fato": "Na tabela de alterações da coleta domiciliar urbana de 2026, a SEMURB chama o local de 'Cond. Montreal Residence' e muda a coleta dele para terça, quinta e sábado à noite, a partir de 15/07/2026.",
+     "fonte": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/download/23235/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a SEMURB chama o local de 'Cond. Montreal Residence' na tabela de alterações da coleta, mas o bairro não consta na lista de condomínios residenciais fechados integrados ao programa; sem documento que feche a prova, o tipo ficou vazio e a lista do sorteio, que diz condomínio fechado, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    170
+   ],
+   "conferido_em": "2026-12-28"
+  },
+  {
+   "bairro": "Jardim Morada do Sol",
+   "apelidos": [],
+   "nome_oficial_prefeitura": null,
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa este nome por extenso, 'Jardim Morada do Sol' (cód. 74), e a forma abreviada 'Jd. Morada do Sol' em outro registro. É o mesmo loteamento oficial (Lista de Loteamentos: JD MORADA DO SOL; Cadastro Imobiliário código 95, MORADA DO SOL): os dados provados na pesquisa do lote 9 (2026-12-23) foram reaplicados aqui, como no caso Chacaras Alvorada. Os dois registros foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo. Não confundir com Jardim do Sol nem Jardim Portal do Sol.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Praça Darcy Barnabe",
+     "cep": "13348-540",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Fabio Roberto Barnabe, Eng. - M.D./M.E.",
+     "cep": "13348-385",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Ario Barnabe (denominação antiga 1)",
+     "cep": "13348-503",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vitantonio Scisci (denominação antiga 1)",
+     "cep": "13346-360",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Lucio Fernandes Filho, Dr. (denominação antiga 2)",
+     "cep": "13346-370",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Olimpio Pinto da Cunha (denominação antiga 3)",
+     "cep": "13346-380",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Rosaria Pires da Cunha (denominação antiga 4)",
+     "cep": "13346-390",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose da Silva Maciel (denominação antiga 5)",
+     "cep": "13348-493",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose da Silva Maciel (denominação antiga 43)",
+     "cep": "13346-410",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose da Silva Maciel (denominação antiga 43)",
+     "cep": "13348-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose da Silva Maciel (denominação antiga 43)",
+     "cep": "13348-493",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ricardo Bergamini (denominação antiga 6)",
+     "cep": "13346-420",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Batista Nunes Beccari (denominação antiga 7)",
+     "cep": "13346-430",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ivete Vargas, Dep. (denominação antiga 8)",
+     "cep": "13346-440",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cesar Zoppi (denominação antiga 9)",
+     "cep": "13346-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Walsh Costa (denominação antiga 10)",
+     "cep": "13346-460",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Walsh Costa (denominação antiga 10)",
+     "cep": "13348-430",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Walsh Costa (denominação antiga 10)",
+     "cep": "13348-433",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jacob Lyra (denominação antiga 11)",
+     "cep": "13346-402",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jacob Lyra (denominação antiga 11)",
+     "cep": "13346-404",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jacob Lyra (denominação antiga 11)",
+     "cep": "13346-406",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ataides Costa, Rev. (denominação antiga 12)",
+     "cep": "13346-408",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ataides Costa, Rev. (denominação antiga 12)",
+     "cep": "13346-412",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco de P C Vasconcellos, Pe. (denominação antiga 13)",
+     "cep": "13346-414",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco de P C Vasconcellos, Pe. (denominação antiga 13)",
+     "cep": "13346-416",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Renato Riggio, Dr. (denominação antiga 14)",
+     "cep": "13346-418",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Renato Riggio, Dr. (denominação antiga 14)",
+     "cep": "13346-422",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose Carlos Wolf (denominação antiga 15)",
+     "cep": "13346-424",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose Carlos Wolf (denominação antiga 15)",
+     "cep": "13346-426",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Roberto Tomazelli (denominação antiga 17)",
+     "cep": "13348-600",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Frederico Fortunato Brollo (denominação antiga 18)",
+     "cep": "13348-590",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Walter Gut (denominação antiga 19)",
+     "cep": "13348-580",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Walter Gut (denominação antiga 19)",
+     "cep": "13348-583",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Paulo Von Ah (denominação antiga 20)",
+     "cep": "13348-570",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Paulo Von Ah (denominação antiga 20)",
+     "cep": "13348-573",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Laura Fachini Tomaseto (denominação antiga 21)",
+     "cep": "13348-560",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedito de Campos (Dito Pintado) (denominação antiga 22)",
+     "cep": "13348-550",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedito de Campos (Dito Pintado) (denominação antiga 22)",
+     "cep": "13348-553",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Brunetti (denominação antiga 23)",
+     "cep": "13348-530",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Brunetti (denominação antiga 23)",
+     "cep": "13348-533",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Octacilio Furlan (denominação antiga 24)",
+     "cep": "13348-520",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Octacilio Furlan (denominação antiga 24)",
+     "cep": "13348-523",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Jose Assis Lyra (denominação antiga 25)",
+     "cep": "13348-510",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Jose Assis Lyra (denominação antiga 25)",
+     "cep": "13348-513",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Julio Pereira de Brum, Cel (denominação antiga 26 e 44)",
+     "cep": "13348-470",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Julio Pereira de Brum, Cel (denominação antiga 26 e 44)",
+     "cep": "13348-473",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao de Campos Bueno (denominação antiga 27 e 45)",
+     "cep": "13348-460",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao de Campos Bueno (denominação antiga 27 e 45)",
+     "cep": "13348-463",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Carlos Alberto Garcia (denominação antiga 28 e 46)",
+     "cep": "13348-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Carlos Alberto Garcia (denominação antiga 28 e 46)",
+     "cep": "13348-453",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sergio Mario de Almeida, Dr. (denominação antiga 29)",
+     "cep": "13348-440",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sergio Mario de Almeida, Dr. (denominação antiga 29)",
+     "cep": "13348-443",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adelia Philomena Mattioni (denominação antiga 30)",
+     "cep": "13348-420",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adelia Philomena Mattioni (denominação antiga 30)",
+     "cep": "13348-423",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Silvio Candello (denominação antiga 70)",
+     "cep": "13348-347",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Silvio Candello (denominação antiga 70)",
+     "cep": "13348-348",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Seraphin Gilberto Candello (denominação antiga 32)",
+     "cep": "13348-338",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Seraphin Gilberto Candello (denominação antiga 32)",
+     "cep": "13348-339",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Estanislau Ambiel (denominação antiga 33)",
+     "cep": "13348-328",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Estanislau Ambiel (denominação antiga 33)",
+     "cep": "13348-329",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Zephiro Puccinelli (denominação antiga 34)",
+     "cep": "13348-062",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Zephiro Puccinelli (denominação antiga 34)",
+     "cep": "13348-064",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Zephiro Puccinelli (denominação antiga 34)",
+     "cep": "13348-066",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Helio Pistoni (denominação antiga 36)",
+     "cep": "13348-480",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Aristoteles Pereira dos Santos (denominação antiga 38)",
+     "cep": "13348-610",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Magnusson (denominação antiga 39)",
+     "cep": "13348-620",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Martini (denominação antiga 40 e 71)",
+     "cep": "13348-358",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Martini (denominação antiga 40 e 71)",
+     "cep": "13348-352",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Raul David do Valle, Dr. (denominação antiga 41 e 72)",
+     "cep": "13348-368",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Raul David do Valle, Dr. (denominação antiga 41 e 72)",
+     "cep": "13348-369",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Constantino Denny (denominação antiga 42)",
+     "cep": "13348-010",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Constantino Denny (denominação antiga 42)",
+     "cep": "13348-012",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Constantino Denny (denominação antiga 42)",
+     "cep": "13348-014",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jeronymo Perucci (denominação antiga 47)",
+     "cep": "13346-470",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Genaro França (denominação antiga 48)",
+     "cep": "13346-480",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Xavier de A Campos (denominação antiga 49)",
+     "cep": "13346-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vicente de Genaro (denominação antiga 50)",
+     "cep": "13346-500",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Cavalli (denominação antiga 51)",
+     "cep": "13346-510",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Aurelio Garletti (denominação antiga 52)",
+     "cep": "13346-520",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Guarin Joao Badin (denominação antiga 53)",
+     "cep": "13348-310",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Guarin Joao Badin (denominação antiga 53)",
+     "cep": "13348-313",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Durvalino Fonseca (denominação antiga 54)",
+     "cep": "13346-540",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Peron (denominação antiga 55)",
+     "cep": "13346-550",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adolfo Brizolla (denominação antiga 56)",
+     "cep": "13346-560",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Germano Sthal (denominação antiga 57)",
+     "cep": "13346-570",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Custodio Candido Carneiro (denominação antiga 58)",
+     "cep": "13346-573",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Custodio Candido Carneiro (denominação antiga 58)",
+     "cep": "13348-260",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Custodio Candido Carneiro (denominação antiga 58)",
+     "cep": "13348-263",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Masaharu Tanigushi, Prof. (denominação antiga 59)",
+     "cep": "13348-250",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Masaharu Tanigushi, Prof. (denominação antiga 59)",
+     "cep": "13348-253",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Angelo Ratti (denominação antiga 60)",
+     "cep": "13348-020",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Augusto Candido Carmelo (denominação antiga 61)",
+     "cep": "13348-030",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Bega (denominação antiga 62)",
+     "cep": "13348-040",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cleante Lanconi (denominação antiga 63)",
+     "cep": "13348-050",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jorge Scachetti (denominação antiga 64)",
+     "cep": "13348-200",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Fortunato Ré (denominação antiga 65)",
+     "cep": "13348-190",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Balduino Campos Penteado (denominação antiga 66)",
+     "cep": "13348-180",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Emilio Agostine (denominação antiga 67)",
+     "cep": "13348-091",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Estanislau Brozoski (denominação antiga 68)",
+     "cep": "13348-090",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Pedro Antonio Garletti (denominação antiga 69)",
+     "cep": "13348-170",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Martinho Lutero (denominação antiga 73)",
+     "cep": "13348-076",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Martinho Lutero (denominação antiga 73)",
+     "cep": "13348-078",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Oscar Ribeira (denominação antiga 74)",
+     "cep": "13348-410",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Oscar Ribeira (denominação antiga 74)",
+     "cep": "13348-413",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jordalino Pietro Bom (denominação antiga 75)",
+     "cep": "13348-400",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jordalino Pietro Bom (denominação antiga 75)",
+     "cep": "13348-403",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Cantelli (denominação antiga 76)",
+     "cep": "13348-390",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Cantelli (denominação antiga 76)",
+     "cep": "13348-393",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Cantelli (denominação antiga 77)",
+     "cep": "13348-380",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Cantelli (denominação antiga 77)",
+     "cep": "13348-383",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose de Campos (denominação antiga 78)",
+     "cep": "13348-370",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose de Campos (denominação antiga 78)",
+     "cep": "13348-373",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Angelo Stocco (denominação antiga 79)",
+     "cep": "13348-300",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Angelo Stocco (denominação antiga 79)",
+     "cep": "13348-303",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Angelino Rossi (denominação antiga 80)",
+     "cep": "13348-290",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Angelino Rossi (denominação antiga 80)",
+     "cep": "13348-293",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Narezzi (denominação antiga 81)",
+     "cep": "13348-280",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Narezzi (denominação antiga 81)",
+     "cep": "13348-283",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Rossi (denominação antiga 82)",
+     "cep": "13348-270",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Rossi (denominação antiga 82)",
+     "cep": "13348-273",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Lourenco Rossi (denominação antiga 83)",
+     "cep": "13348-240",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Lourenco Rossi (denominação antiga 83)",
+     "cep": "13348-243",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nagib Simao (denominação antiga 84)",
+     "cep": "13348-230",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nagib Simao (denominação antiga 84)",
+     "cep": "13348-233",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Orlando Barnabe (denominação antiga 85)",
+     "cep": "13348-220",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Orlando Barnabe (denominação antiga 85)",
+     "cep": "13348-223",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Irineu Rocha Ribeiro (denominação antiga 86)",
+     "cep": "13348-210",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Irineu Rocha Ribeiro (denominação antiga 86)",
+     "cep": "13348-213",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Marchi (denominação antiga 87)",
+     "cep": "13348-120",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiz Bergamo (denominação antiga 88)",
+     "cep": "13348-110",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose Pioli (denominação antiga 89)",
+     "cep": "13348-100",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose Martinhao (denominação antiga 90)",
+     "cep": "13348-080",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joao Moraes Rosa (denominação antiga 91)",
+     "cep": "13348-140",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Andre Angelo Marachini (denominação antiga 92)",
+     "cep": "13348-150",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Fernandes da Silva (denominação antiga 93)",
+     "cep": "13348-160",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nelson Nazario (denominação antiga 95)",
+     "cep": "13348-130",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Artes e Oficios (denominação antiga Artes e Oficios)",
+     "cep": "13348-621",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rodovia Marginal Sul da Rodovia SP-75 (denominação antiga SP-79)",
+     "cep": "13330-000",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [
+    {
+     "nome": "EMEB Prof. Leonel José Vitorino Ribeiro",
+     "endereco": "Rua Ângelo Stocco, 513 (antiga Rua 79) - Jardim Morada do Sol",
+     "fonte": "https://vpn.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-supletivo/eja/",
+     "data_fonte": null
+    },
+    {
+     "nome": "EMEB do Complexo Educacional Prof. Nízio Vieira - Unidade Infantil",
+     "endereco": "Rua Jordalino Pietrobom, 297 - Jardim Morada do Sol",
+     "fonte": "https://vpn.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/nizio-vieira/",
+     "data_fonte": null
+    },
+    {
+     "nome": "EMEB Prof.ª Elizabeth de Lourdes C. Sigrist",
+     "endereco": "Rua Irineu Rocha Ribeiro, 95 - Jardim Morada do Sol",
+     "fonte": "https://vpn.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/elizabeth-de-l.-c.-sigrist/",
+     "data_fonte": null
+    }
+   ],
+   "saude_no_bairro": [
+    {
+     "nome": "UBS IV (Morada do Sol)",
+     "endereco": "Rua Cel. Júlio Pereira de Brum, 193 - Jardim Morada do Sol",
+     "fonte": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/",
+     "data_fonte": null
+    },
+    {
+     "nome": "UBS VII",
+     "endereco": "Rua José de Campos, 709 - Jardim Morada do Sol",
+     "fonte": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/25706/",
+     "data_fonte": null
+    },
+    {
+     "nome": "UBS Parque Corolla",
+     "endereco": "Rua Dr. Nelson Nazário, 80 - Jardim Morada do Sol",
+     "fonte": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/",
+     "data_fonte": null
+    }
+   ],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome MORADA DO SOL. Não consta na página de mapas de loteamentos conferida em 2026-12-23; fica o mapa completo da cidade (https://www.indaiatuba.sp.gov.br/download/52649/) com mapa_tipo 'cidade', pela decisão de Diego de 2026-12-22.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 95, MORADA DO SOL, com CEP por rua (várias ruas têm mais de um CEP, por trecho); a tabela está marcada como atualizada em 01/06/2026. Os CEPs acima são os trechos cuja leitura da tabela foi segura nesta pesquisa.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (tabela atualizada em 01/06/2026) - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Imprensa Oficial de 30/01/2009 (nº 499) publicou a planta setorial de valores venais das ruas do loteamento Jardim Morada do Sol, setor 01, com dados de março de 2004 (Processo nº 11643/2001): o loteamento já existia em 2004.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 30/01/2009, nº 499 - https://indaiatuba.sp.gov.br/download/7508/",
+     "data_fonte": "2009-01-30"
+    },
+    {
+     "fato": "A Prefeitura iniciou as obras de reforma e ampliação da UBS VII, na Rua José de Campos, 709, no Jardim Morada do Sol, com investimento de R$ 1,5 milhão e previsão de término em agosto de 2027. É reforma de unidade em funcionamento, não unidade nova.",
+     "fonte": "Prefeitura de Indaiatuba - Prefeitura inicia obras de reforma e ampliação da UBS VII do Jardim Morada do Sol - http://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36400/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário, loteamentos, ruas e CEPs (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Educação, unidades escolares do Jardim Morada do Sol",
+     "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Saúde, Carteira de Saúde (endereços das UBS)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/saude/carteira-de-saude/"
+    },
+    {
+     "nome": "Imprensa Oficial 30/01/2009 nº 499",
+     "url": "https://indaiatuba.sp.gov.br/download/7508/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo bairro aberto/condomínio fechado: não confirmado na fonte consultada (nenhum documento oficial consultado prova a classificação; a lista do sorteio o trata como bairro aberto, sem documento que prove erro, então o assets/bairros.json não foi alterado)",
+    "decreto e ano de aprovação do loteamento: não confirmado na fonte consultada (o loteamento já existia em 2004, pela Imprensa Oficial de 2009)",
+    "mapa próprio do loteamento: não confirmado na fonte consultada (o bairro não consta na página de mapas de loteamentos da Prefeitura conferida em 2026-12-23); fica o mapa completo da cidade",
+    "CEPs de todos os trechos de todas as ruas: a tabela do Cadastro traz trechos com leitura ambígua na extração (por exemplo, a Rua Silvio Candello nas denominações antigas 31 e 70); foram gravados só os pares rua-CEP de leitura segura, e nenhum CEP único do bairro foi afirmado",
+    "CEPs conferidos diretamente nos Correios: não confirmado na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    74
+   ],
+   "conferido_em": "2026-12-28"
+  },
+  {
+   "bairro": "Jardim Morumbi",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Morumbi",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa também a forma abreviada 'Jd. Morumbi' em outro registro (cód. 279). As fontes oficiais usam 'Jardim Morumbi' (Lista de Loteamentos: JD MORUMBI; página de mapas: Jardim Morumbi; Cadastro Imobiliário código 96, MORUMBI JD). Os registros do catálogo foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Manoel do Valle (denominação antiga 1)",
+     "cep": "13332-494",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Tieko Ueda (denominação antiga 2)",
+     "cep": "13332-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Guilherme Wittekind (denominação antiga 3)",
+     "cep": "13332-493",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Quinteiro (denominação antiga 4)",
+     "cep": "13332-491",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiz Ratti (denominação antiga 5)",
+     "cep": "13332-495",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiz Presta (denominação antiga 6)",
+     "cep": "13332-508",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Arthur Seabra Coelho da Rocha (denominação antiga 7)",
+     "cep": "13332-492",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Hildebrando Pinfari (denominação antiga 8)",
+     "cep": "13332-507",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Augusta Steffen (denominação antiga 9)",
+     "cep": "13332-496",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedita Ribeiro Barnabe (denominação antiga 10)",
+     "cep": "13332-506",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jacomo Navarro (denominação antiga 11)",
+     "cep": "13332-497",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Marianna Stocco Amstalden (denominação antiga 12)",
+     "cep": "13332-505",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Walter dos Santos (denominação antiga 13)",
+     "cep": "13332-504",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jorge Moro (denominação antiga 14)",
+     "cep": "13332-503",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiza Rocha Ribeiro (denominação antiga 15)",
+     "cep": "13332-502",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Estrada Rafael Elias José Aun, Dr. (denominação antiga Municipal do Mirim - Nova)",
+     "cep": "13332-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [
+    {
+     "nome": "EMEB Prof.ª Renata Guimarães Brandão Anadão",
+     "endereco": "Rua Antonio Quinteiro, S/Nº - Jardim Morumbi",
+     "fonte": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+    }
+   ],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome MORUMBI, e o bairro consta na página de mapas de loteamentos como 'Jardim Morumbi'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 96, MORUMBI JD, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 8.755, de 08/03/2006, cancelou a viela sanitária do lote 35 da quadra F do loteamento Jardim Morumbi. Este decreto é de viela, não é o decreto de aprovação do loteamento.",
+     "fonte": "Prefeitura de Indaiatuba - Decreto nº 8.755/2006 - https://indaiatuba.sp.gov.br/engenharia/vielas/viela_jd_morumbi_qd_f_lt_35.pdf",
+     "data_fonte": "2006-03-08"
+    },
+    {
+     "fato": "A Lei nº 5.668, de 12/11/2009, denomina 'Prof.ª Ana Maria Pigatto' o próprio municipal localizado na Rua Luiza Rocha Ribeiro, nº 429, no Jardim Morumbi. A lei não diz a função do próprio, por isso ele não foi registrado como escola nem como unidade de saúde.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 13/11/2009 - https://www.indaiatuba.sp.gov.br/download/12700",
+     "data_fonte": "2009-11-12"
+    },
+    {
+     "fato": "A EMEB Prof.ª Renata Guimarães Brandão Anadão, na Rua Antônio Quinteiro, s/n, no Jardim Morumbi, foi inaugurada em 20/03/2008 e foi a segunda unidade escolar municipal a funcionar em período integral.",
+     "fonte": "Prefeitura de Indaiatuba - Imprensa Oficial, 20/03/2008, nº 453 - https://www.indaiatuba.sp.gov.br/download/3963",
+     "data_fonte": "2008-03-20"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Educação, Unidades Escolares (Ensino Fundamental, Ensino Regular)",
+     "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios fechados da SEMURB consultada não traz o bairro, o que sozinho não prova que é aberto; a lista do sorteio, que diz bairro aberto, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada (o Decreto nº 8.755/2006 é de cancelamento de viela, não de aprovação)",
+    "ano de aprovação não confirmado na fonte consultada",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade com endereço nas ruas do loteamento)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    221
+   ],
+   "conferido_em": "2026-12-28"
+  },
+  {
+   "bairro": "Jardim Park Gran Reserve",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Loteamento Park Gran Reserve",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/39589/",
+   "mapa_tipo": "bairro",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa 'Jardim Park Gran Reserve' (cód. 230), 'Park Gran Reserve' em outro registro e 'Loteamento Park Gran Reserve' em outro (cód. 206). É o mesmo loteamento oficial (Lista de Loteamentos: LT PARK GRAN RESERVE; página de mapas: Loteamento Park Gran Reserve; Cadastro Imobiliário código 318, PARK GRAN RESERVE): os dados provados na pesquisa do lote 1 (2026-12-20) foram reaplicados aqui, com os CEPs por rua do Cadastro. Os registros do catálogo foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo.",
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: lista 'Cond. Park Gran Reserve' entre os condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Avenida Mario Gil (denominação antiga 1)",
+     "cep": "13336-250",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Haroldo Lesler Krahembuhl (denominação antiga 1)",
+     "cep": "13336-251",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Rodrigues de Azevedo (denominação antiga 2)",
+     "cep": "13336-252",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Márcio José Battistuci (denominação antiga 4)",
+     "cep": "13336-254",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Bolivar Francisco Menezes (denominação antiga 5)",
+     "cep": "13336-255",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antônio João Wulk (denominação antiga 6)",
+     "cep": "13336-262",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cesário Delboni (denominação antiga 7)",
+     "cep": "13336-259",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua sem denominação atual (denominação antiga 07-A)",
+     "cep": "13336-260",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cleyde Maria de Menezes Eugenio (denominação antiga 8)",
+     "cep": "13336-258",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sebastião Celloni (denominação antiga 9)",
+     "cep": "13336-257",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Donizete Lima Ramos dos Santos (denominação antiga 10)",
+     "cep": "13336-256",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nelson Maria Neto (denominação antiga 11)",
+     "cep": "13336-261",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jose Roberto de Freitas Abrantes (denominação antiga 12)",
+     "cep": "13336-263",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ivanete Alves Maurício Ribeiro (denominação antiga 13)",
+     "cep": "13336-264",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua sem denominação atual (denominação antiga 14)",
+     "cep": "13336-265",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Pedro Gabriel dos Santos (denominação antiga 15)",
+     "cep": "13336-266",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alberto Motz, Pe. (denominação antiga 16)",
+     "cep": "13336-267",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua sem denominação atual (denominação antiga 17)",
+     "cep": "13336-268",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria Inês Rodrigues (denominação antiga 18)",
+     "cep": "13336-271",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco de Aquino (denominação antiga 19)",
+     "cep": "13336-270",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Arlindo Zanini (denominação antiga 20)",
+     "cep": "13336-273",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adyrce Rulli Firmino (denominação antiga 21)",
+     "cep": "13336-274",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Octavio Firmino dos Santos (denominação antiga 22)",
+     "cep": "13336-269",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Arlindo Ribeiro (denominação antiga 23)",
+     "cep": "13336-275",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sebastião Maurício de Oliveira (denominação antiga 24)",
+     "cep": "13336-272",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Constantino Amstalden, Pe. (denominação antiga 25)",
+     "cep": "13336-276",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alvaro Lorenzetti (denominação antiga Alvaro Lorenzetti)",
+     "cep": "13335-630",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Juan Angel Ferrari, Comerciante (denominação antiga Juan Angel Ferrari, Comerciante)",
+     "cep": "13335-693",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Em 13/01/2012 a Imprensa Oficial pôs em consulta o EIV/RIV do Processo 4.350/2011, Loteamento Park Gran Reserve, então descrito como loteamento residencial com 726 lotes e área total de 505.763,07 m². São números do estudo de 2012, não prova da configuração final aprovada.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 13/01/2012 - https://www.indaiatuba.sp.gov.br/download/24245/",
+     "data_fonte": "2012-01-13"
+    },
+    {
+     "fato": "Lei Complementar nº 81/2021 (16/12/2021) revisou o valor venal dos lotes do Loteamento Park Gran Reserve para IPTU e o enquadrou na zona 2.",
+     "fonte": "Imprensa Oficial, 20/12/2021, nº 2212 - https://www.indaiatuba.sp.gov.br/download/55632/",
+     "data_fonte": "2021-12-20"
+    },
+    {
+     "fato": "Alterações de coleta domiciliar e inclusão de condomínios fechados, entre eles o Park Gran Reserve, com vigência a partir de 15/07/2026.",
+     "fonte": "Prefeitura/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026"
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 318, PARK GRAN RESERVE, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. Na leitura da tabela, a rua da denominação antiga 3 não foi lida com segurança e não foi gravada.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 14.850, de 28/04/2023, autorizou o remanejamento da viela sanitária do lote 07 da quadra 19 do loteamento Park Gran Reserve, descrita na averbação AV2 da matrícula nº 130.784 do Cartório de Registro de Imóveis de Indaiatuba. Este decreto é de viela, não é o decreto de aprovação do loteamento.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 09/05/2023, nº 2630 - https://www.indaiatuba.sp.gov.br/download/59344/",
+     "data_fonte": "2023-04-28"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura/SEMURB - Coleta Domiciliar Urbana",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Imprensa Oficial 13/01/2012",
+     "url": "https://www.indaiatuba.sp.gov.br/download/24245/"
+    },
+    {
+     "nome": "Imprensa Oficial 20/12/2021 nº 2212",
+     "url": "https://www.indaiatuba.sp.gov.br/download/55632/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/39589/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Imprensa Oficial 09/05/2023 nº 2630 (Decreto nº 14.850/2023)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/59344/"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação não confirmado na fonte consultada (o Decreto nº 14.850/2023 é de remanejamento de viela, não de aprovação)",
+    "ano de aprovação não confirmado na fonte consultada",
+    "número final de lotes e área final não confirmados na fonte consultada (os 726 lotes e 505.763,07 m² são do EIV/RIV posto em consulta em 2012)",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "CEP da rua da denominação antiga 3 do Cadastro código 318 não confirmado na fonte consultada (a leitura da tabela não foi segura neste item); nenhum CEP único do bairro foi afirmado"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    230
+   ],
+   "conferido_em": "2026-12-28"
+  }
+ ]
+}

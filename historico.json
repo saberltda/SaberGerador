@@ -428,5 +428,50 @@
     "bairro": "Jardim Rêmulo Zoppi",
     "formato": "Dúvida de quem compra",
     "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-28",
+    "seed": 202612280159376,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Belo Horizonte",
+    "persona_id": "PER_42",
+    "persona": "Herdeiros de Negócios Familiares Assumindo o Comando",
+    "dor_id": "DOR_38",
+    "dor": "Distância física e emocional entre familiares que moram na mesma cidade",
+    "bairro": "Jardim Belo Horizonte",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)",
+    "resultado": "publicado na madrugada de 2026-12-28, PR do blog (ver relatorio-madrugada-blog.md)"
+  },
+  {
+    "data": "2026-12-28",
+    "seed": 202612280159159,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Santhiago",
+    "persona_id": "PER_37",
+    "persona": "Diretores de Recursos Humanos & Headhunters Executivos",
+    "dor_id": "DOR_50",
+    "dor": "Medo de a obra atrasar e a mudança ficar no ar",
+    "bairro": "Jardim Santhiago",
+    "formato": "Os dois lados",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "publicado na madrugada de 2026-12-28, PR do blog (ver relatorio-madrugada-blog.md)"
+  },
+  {
+    "data": "2026-12-28",
+    "seed": 202612280159939,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Reserva da Colina",
+    "persona_id": "PER_27",
+    "persona": "Pilotos de Kart, Automobilismo & Motociclismo Esportivo",
+    "dor_id": "DOR_09",
+    "dor": "Logística caótica para rotinas básicas de filhos e escolas",
+    "bairro": "Reserva da Colina",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
+    "resultado": "publicado na madrugada de 2026-12-28, PR do blog (ver relatorio-madrugada-blog.md)"
   }
 ]

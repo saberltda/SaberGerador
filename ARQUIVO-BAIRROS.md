@@ -360,3 +360,42 @@ leitura; a leitura de conferência mostrou o arquivo remoto ainda
 na versão antiga. Os arquivos estão gravados e conferidos
 localmente, aguardando a resolução do acesso. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote11.json`.
+
+## Nota de Diego — 2026-12-25 (lote 11)
+"Chácara Colinas de Indaiatuba" e "Chácara Recreio Campestre" **são bairros
+diferentes** — não juntar um com o outro. A correspondência de cada nome com
+os nomes oficiais parecidos (Colinas de Indaiatuba I/II; Recreio Campestre
+Jóia/Internacional de Viracopos) segue **não confirmada** em fonte oficial;
+os imóveis cód. 262 e 263 não têm endereço no CRM para desempatar.
+
+Atualização 2026-12-28 (lote 12): 64 parciais, 82 pendentes, de 146.
+Entraram Residencial London Park, Jardim Montreal Residence, Jardim
+Morada do Sol, Jardim Morumbi e Jardim Park Gran Reserve — os 5
+primeiros pendentes nunca pesquisados na ordem do arquivo. London
+Park (Cadastro código 324, 17 CEPs por rua) e Park Gran Reserve
+(Cadastro código 318, 28 CEPs por rua) tiveram o tipo condomínio
+residencial fechado provado pela página da SEMURB de Coleta
+Domiciliar Urbana 2026, confirmando a zona do sorteio, sem alteração
+no assets/bairros.json. Os PDFs diretos dos mapas de London Park
+(download/43753) e Montreal Residence (download/23235) foram abertos
+e conferidos pelo título. Jardim Morada do Sol reaplicou a pesquisa
+do lote 9 do registro "Jd. Morada do Sol" (mesmo loteamento, código
+95: 138 CEPs, 3 escolas e 3 UBS provadas dentro) e Jardim Park Gran
+Reserve reaplicou a do lote 1 do registro "Park Gran Reserve", com
+os CEPs do Cadastro acrescentados. Jardim Morumbi tem a EMEB Prof.ª
+Renata Guimarães Brandão Anadão provada dentro (Rua Antonio
+Quinteiro, s/n; inaugurada em 20/03/2008) e 16 CEPs por rua (código
+96); consta na página de mapas, mas o link direto do PDF não foi
+obtido, então ficou com o mapa completo da cidade. Jardim Montreal
+Residence: a SEMURB chama o local de "Cond." na tabela de
+alterações da coleta, mas ele não consta na lista de condomínios
+fechados integrados ao programa — sem documento que feche a prova,
+o tipo ficou vazio e o sorteio não foi mexido. Decreto e ano de
+aprovação não foram provados em nenhum dos 5 (os decretos achados
+são de viela: nº 8.755/2006 no Morumbi e nº 14.850/2023 no Gran
+Reserve). Saúde pública dentro não foi confirmada em London Park,
+Montreal, Morumbi e Gran Reserve. Nomes repetidos do mesmo
+loteamento seguem em registros separados (juntar é decisão de
+cadastro). Nenhum documento contradisse texto publicado ou anúncio
+nosso. Testes do gerador 27/27. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote12.json`.

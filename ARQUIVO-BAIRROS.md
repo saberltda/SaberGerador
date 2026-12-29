@@ -399,3 +399,43 @@ loteamento seguem em registros separados (juntar é decisão de
 cadastro). Nenhum documento contradisse texto publicado ou anúncio
 nosso. Testes do gerador 27/27. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote12.json`.
+
+Atualização 2026-12-29 (lote 13): 69 parciais, 77 pendentes, de 146.
+Entraram Jardim Park Vista Real, Jardim Pau Preto, Jardim Pedroso,
+Jardim Piemonte e Jardim Portal de Itaici — os 5 primeiros pendentes
+nunca pesquisados na ordem do arquivo. Jardim Park Vista Real teve
+decreto de aprovação e tipo provados pelo Decreto nº 14.533/2022
+(Imprensa Oficial nº 2328, de 16/05/2022): loteamento residencial
+fechado, 199 lotes residenciais, área de 174.583,16 m², matrícula
+114.663, GRAPROHAB Certificado nº 07/2022; o bairro não consta na
+lista do sorteio, então nada havia a corrigir no assets/bairros.json.
+Jardim Portal de Itaici teve o tipo condomínio residencial fechado
+provado pela página da SEMURB de Coleta Domiciliar Urbana 2026,
+confirmando a zona do sorteio; o Decreto nº 8.975/2006 dele é de
+cancelamento de viela, não de aprovação. Jardim Piemonte: o sorteio
+diz condomínio fechado e a lista de fechados da SEMURB não traz o
+bairro — sem documento que prove erro, o sorteio não foi mexido e o
+tipo ficou vazio. Jardim Pau Preto tem a EMEB Prof.ª Sinésia Martini
+provada dentro (Praça Votura, s/n) e 20 CEPs por rua do Cadastro
+(código 107); a Escola Estadual Prof. Geraldo Enéas de Campos, que a
+notícia da revitalização da Praça Votura coloca ao lado da praça,
+não foi registrada como escola dentro porque a fonte consultada não
+traz o endereço dela. O Cadastro traz ainda o código 545 com o nome
+PAU PRETO e 2 logradouros, sem prova de que sejam do loteamento do
+código 107: não foram atribuídos. Jardim Pedroso tem a UBS Integrada
+Jardim Pedroso provada dentro (Rua Eurico Primo Venturine, 610, rua
+do loteamento pelo Cadastro código 109) e 8 CEPs por rua. CEPs por
+rua do Cadastro: Park Vista Real 7 (código 340; 3 logradouros sem
+CEP na tabela), Piemonte 15 (código 317; o bloco começa na
+denominação antiga 2) e Portal de Itaici 14 (código 226). Decreto e
+ano de aprovação não foram provados em Pau Preto, Pedroso, Piemonte
+e Portal de Itaici. Escola pública dentro não foi confirmada em
+Park Vista Real, Pedroso, Piemonte e Portal de Itaici; saúde pública
+dentro não foi confirmada em Park Vista Real, Pau Preto, Piemonte e
+Portal de Itaici. O site da Prefeitura não abriu no navegador ao
+vivo nesta data (conexão reiniciada), como nos lotes 8, 9 e 11: os
+links diretos dos PDFs dos mapas dos 5 não foram obtidos e os 5
+ficaram com o mapa completo da cidade, com o item em
+nao_confirmado. Nenhum documento contradisse texto publicado ou
+anúncio nosso. Testes do gerador 27/27. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote13.json`.

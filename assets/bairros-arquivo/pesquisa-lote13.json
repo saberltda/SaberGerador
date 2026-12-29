@@ -1,0 +1,707 @@
+{
+ "lote": 13,
+ "pesquisado_em": "2026-12-29",
+ "nota": "Primeiros 5 registros em estado pendente (nunca pesquisados) na ordem do arquivo após rodar atualizar_arquivo_bairros.py em 2026-12-29: Jardim Park Vista Real (1 imóvel, cód. 202), Jardim Pau Preto (1, cód. 277), Jardim Pedroso (1, cód. 110), Jardim Piemonte (1, cód. 108) e Jardim Portal de Itaici (1, cód. 231). Os registros parciais acima deles na fila já foram pesquisados em lotes anteriores e não foram refeitos, como nos lotes 9 a 12. Fontes só primárias: Prefeitura de Indaiatuba (página de mapas, Lista de Loteamentos, Cadastro Imobiliário download/72605 atualizado em 01/06/2026, SEMURB Coleta Domiciliar Urbana 2026, Educação, Saúde, Imprensa Oficial, consulta de vielas canceladas) — nenhum anúncio de concorrente foi usado como fonte. Jardim Park Vista Real teve decreto de aprovação e tipo provados pelo Decreto nº 14.533/2022 (Imprensa Oficial nº 2328, de 16/05/2022): loteamento residencial fechado, 199 lotes, área de 174.583,16 m²; o bairro não consta na lista do sorteio (assets/bairros.json), então nada havia a corrigir lá. Jardim Portal de Itaici teve o tipo condomínio residencial fechado provado pela SEMURB, confirmando a zona do sorteio. Jardim Piemonte: o sorteio diz condomínio fechado e a lista de fechados da SEMURB não traz o bairro — sem documento que prove erro, o sorteio não foi mexido e o tipo ficou vazio. Jardim Pau Preto tem a EMEB Prof.ª Sinésia Martini provada dentro (Praça Votura, s/n); a Escola Estadual ao lado da praça não foi registrada porque a fonte consultada não traz o endereço dela. Jardim Pedroso tem a UBS Integrada Jardim Pedroso provada dentro (Rua Eurico Primo Venturine, 610, rua do loteamento pelo Cadastro código 109). Decreto e ano de aprovação não foram provados em Pau Preto, Pedroso, Piemonte e Portal de Itaici (o Decreto nº 8.975/2006 do Portal de Itaici é de viela). Saúde pública dentro não foi confirmada em Park Vista Real, Pau Preto, Piemonte e Portal de Itaici; escola pública dentro não foi confirmada em Park Vista Real, Pedroso, Piemonte e Portal de Itaici. O site da Prefeitura não abriu no navegador ao vivo nesta data (conexão reiniciada, como nos lotes 8, 9 e 11): os links diretos dos PDFs dos mapas dos 5 bairros não foram obtidos e os 5 ficaram com o mapa completo da cidade, com o item em nao_confirmado. Nenhum documento contradisse texto publicado no blog ou anúncio nosso. O assets/bairros.json não foi alterado: nenhum documento provou erro na zona do sorteio dos 5.",
+ "bairros": [
+  {
+   "bairro": "Jardim Park Vista Real",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Park Vista Real",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Decreto nº 14.533, de 10/05/2022, art. 4º: 'O loteamento tem caráter residencial fechado' - Imprensa Oficial de Indaiatuba, 16/05/2022, nº 2328 - https://indaiatuba.sp.gov.br/download/56319/",
+   "decreto_aprovacao": "Decreto nº 14.533, de 10 de maio de 2022 - aprova o plano de arruamento e loteamento denominado Jardim Park Vista Real",
+   "ano": 2022,
+   "ceps": [
+    {
+     "rua": "Avenida Eduardo Furtuoso Barbosa (denominação antiga 1)",
+     "cep": "13336-290",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nikolay Santos, registrada no Cadastro como 'Nikolly Lanay Santos' (denominação antiga 1)",
+     "cep": "13336-291",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Onofra Aparecida dos Santos (denominação antiga 2)",
+     "cep": "13336-292",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Mauro Gomes da Silva (denominação antiga 3)",
+     "cep": "13336-293",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Marcos Bueno da Silva (denominação antiga 4)",
+     "cep": "13336-294",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Wanderley Pazin (denominação antiga 5)",
+     "cep": "13336-295",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Marina Vieira Ricetto (denominação antiga 6)",
+     "cep": "13336-296",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome PARK VISTA REAL, e na página de mapas de loteamentos consta 'Jardim Park Vista Real'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 340, JD PARK VISTA REAL, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. Três logradouros do código 340 (Rua Pamplona, Rua José Zerbini e Rua Orlando Ifanger) constam na tabela sem CEP.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 14.533, de 10/05/2022, aprovou o plano de arruamento e loteamento Jardim Park Vista Real: gleba designada VRU, situada no Bairro dos Leites, com área de 174.583,16 m², matrícula nº 114.663 do Cartório de Registro de Imóveis de Indaiatuba, com 199 lotes residenciais, aprovado no GRAPROHAB pelo Certificado nº 07/2022, de 11/01/2022, no Processo Administrativo nº 9.722/2014. O art. 4º do decreto diz que o loteamento tem caráter residencial fechado e se localiza em ZR - Zona Residencial.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 16/05/2022, nº 2328 - https://indaiatuba.sp.gov.br/download/56319/",
+     "data_fonte": "2022-05-16"
+    },
+    {
+     "fato": "Na consulta de decretos de vielas canceladas da Prefeitura, o Jardim Park Vista Real (grafado 'Jardim ParK Vista Real') aparece com vielas nas quadras B (lotes 19 a 24), D (lotes 11 a 18), G (lotes 16 e 28), I (lotes 03 a 26), J (lote 04) e K (lote 01).",
+     "fonte": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas - https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    },
+    {
+     "nome": "Imprensa Oficial 16/05/2022 nº 2328 (Decreto nº 14.533/2022)",
+     "url": "https://indaiatuba.sp.gov.br/download/56319/"
+    }
+   ],
+   "nao_confirmado": [
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    202
+   ],
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "bairro": "Jardim Pau Preto",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Pau Preto",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "O catálogo usa também 'Bairro Pau Preto' em outro registro. A Lista de Loteamentos da Prefeitura traz os dois: JD PAU PRETO e BR PAU PRETO; o Cadastro Imobiliário traz o código 107 com o nome PAU PRETO, sem prefixo. Os registros do catálogo foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Padre Vicente Rizzo",
+     "cep": "13330-360",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sete de Setembro",
+     "cep": "13330-350",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Pedro Gonçalves",
+     "cep": "13330-210",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cinco de Julho",
+     "cep": "13330-220",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Voluntário João dos Santos",
+     "cep": "13330-230",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Praça Vera Cruz (registrada no Cadastro como desafetada)",
+     "cep": "13330-460",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Praça dos Jesuítas",
+     "cep": "13330-330",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antônio Zoppi (denominação antiga 1)",
+     "cep": "13330-390",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José da Costa (denominação antiga 2)",
+     "cep": "13330-400",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Hércules Mazzoni (denominação antiga 3)",
+     "cep": "13330-250",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Vicente Ferrer (denominação antiga 4)",
+     "cep": "13330-410",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Tibiriçá Piratininga (denominação antiga 5)",
+     "cep": "13330-450",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Capitão Boaventura do Amaral (denominação antiga 7)",
+     "cep": "13330-480",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Acrísio de Camargo (denominação antiga 8)",
+     "cep": "13330-490",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Almeida Júnior (denominação antiga 9)",
+     "cep": "13330-500",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Padre Anchieta (denominação antiga 10)",
+     "cep": "13330-340",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Padre Manoel da Nóbrega (denominação antiga 11)",
+     "cep": "13330-320",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João da Fonseca Bicudo (denominação antiga A)",
+     "cep": "13330-370",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cônego Antônio Casemiro Roris (denominação antiga A6)",
+     "cep": "13330-470",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Dom José (denominação antiga B)",
+     "cep": "13330-380",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [
+    {
+     "nome": "EMEB Prof.ª Sinésia Martini",
+     "endereco": "Praça Votura, s/n - Jardim Pau Preto",
+     "fonte": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/"
+    }
+   ],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura constam JD PAU PRETO e BR PAU PRETO, e na página de mapas de loteamentos consta 'Jardim Pau Preto'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 107, PAU PRETO, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A EMEB Prof.ª Sinésia Martini fica na Praça Votura, s/n, no Jardim Pau Preto; em 2021 a Prefeitura noticiou ampliação e reforma da unidade, com investimento de R$ 8.486,22 de recursos próprios, obra entregue em dezembro.",
+     "fonte": "Prefeitura de Indaiatuba - Educação inicia 2021 com quatro unidades escolares municipais ampliadas - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/29290/",
+     "data_fonte": "2021"
+    },
+    {
+     "fato": "O Museu Municipal Antônio Reginaldo Geiss, criado pela Lei Municipal nº 7.236, de 25/10/2019, substituindo o antigo nome Museu Casarão Pau-Preto, fica na Rua Pedro Gonçalves, 477, no Jardim Pau Preto; o casarão foi sede da antiga Fazenda Pau-Preto.",
+     "fonte": "Prefeitura de Indaiatuba - Pontos Turísticos da Cidade - https://vpn.indaiatuba.sp.gov.br/desenvolvimento-economico-industria-comercio-e-turismo/turismo/pontos-turisticos-da-cidade/",
+     "data_fonte": "2019-10-25"
+    },
+    {
+     "fato": "A Prefeitura concluiu a revitalização da Praça Votura, localizada no Jardim Pau Preto, com instalação de Academia ao Ar Livre; a praça fica ao lado da Escola Estadual Prof. Geraldo Enéas de Campos. A notícia diz 'ao lado', por isso a escola estadual não foi registrada em escolas_no_bairro: o endereço dela não foi confirmado em fonte da SEE-SP consultada.",
+     "fonte": "Prefeitura de Indaiatuba - Prefeitura conclui revitalização da Praça Votura - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/32633/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Educação, Unidades Escolares (Educação Infantil, Pré-Escola)",
+     "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/educacao-infantil/pre-escola/unidades-escolares/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Pontos Turísticos da Cidade (Casarão Pau Preto)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/desenvolvimento-economico-industria-comercio-e-turismo/turismo/pontos-turisticos-da-cidade/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios fechados da SEMURB consultada não traz o bairro, o que sozinho não prova que é aberto; a lista do sorteio, que diz bairro aberto, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade com endereço nas ruas do loteamento)",
+    "Escola Estadual Prof. Geraldo Enéas de Campos dentro do bairro: não confirmada em fonte da SEE-SP consultada (a notícia da Prefeitura a coloca ao lado da Praça Votura, sem endereço próprio)",
+    "o Cadastro traz ainda o código 545 com o nome PAU PRETO e 2 logradouros (Rua das Orquídeas, CEP 13345-002, e Rua das Margaridas, CEP 13345-004), sem prova de que sejam do loteamento do código 107; esses CEPs não foram atribuídos a este registro",
+    "Praça Acrísio de Camargo consta no Cadastro com o CEP 13330-000 e a Praça Votura consta sem CEP (SN); nenhum dos dois foi registrado como CEP de rua",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    277
+   ],
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "bairro": "Jardim Pedroso",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Pedroso",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua dos Indaiás",
+     "cep": "13343-022",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Alameda Dr. José Cardeal",
+     "cep": "13343-100",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Francisco de Paula Leite",
+     "cep": "13343-040",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ignácio Wolf (denominação antiga A)",
+     "cep": "13343-030",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Gonçalves de Camargo (denominação antiga B)",
+     "cep": "13343-020",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Eugênio Curti (denominação antiga C)",
+     "cep": "13343-010",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Eurico Primo Venturine (denominação antiga D)",
+     "cep": "13343-000",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Primo José Mattioni (denominação antiga E)",
+     "cep": "13343-400",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [
+    {
+     "nome": "UBS Integrada Jardim Pedroso",
+     "endereco": "Rua Eurico Primo Venturine, 610 - Jardim Pedroso",
+     "fonte": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-integrada/"
+    }
+   ],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome PEDROSO, e na página de mapas de loteamentos constam 'Jardim Pedroso' e 'Jardim Pedroso quadra G'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 109, PEDROSO JD, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A UBS Integrada Jardim Pedroso, na Rua Eurico Primo Venturine, nº 610, é a 18ª unidade de saúde do município: foi inaugurada em 20 de junho e iniciou o atendimento ao público em 22 de junho, de segunda a sexta-feira, das 7h às 17h. A Rua Eurico Primo Venturine é a denominação antiga D do loteamento código 109 do Cadastro.",
+     "fonte": "Prefeitura de Indaiatuba - notícias 35657 e 35685 e página da UBS Integrada - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/35657/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Saúde, UBS Integrada",
+     "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/ubs-integrada/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios fechados da SEMURB consultada não traz o bairro, o que sozinho não prova que é aberto; a lista do sorteio, que diz bairro aberto, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento; a universidade particular UniMax, na Avenida Nove de Dezembro, 460, não é escola pública)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    110
+   ],
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "bairro": "Jardim Piemonte",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Piemonte",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Alameda Ezequiel Mantoanelli (denominação antiga Ezequiel Mantoanelli)",
+     "cep": "13340-370",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Luiza Belli Boldrini (denominação antiga 2)",
+     "cep": "13340-372",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Neusa Benedita de Oliveira (denominação antiga 3)",
+     "cep": "13340-376",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Terezinha Farias de Oliveira Souza (denominação antiga 4)",
+     "cep": "13340-374",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cícero Nunes de Oliveira (denominação antiga 5)",
+     "cep": "13340-373",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antônio Nunes de Oliveira (denominação antiga 6)",
+     "cep": "13340-375",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Cristiane Maria Marchesan Camilo (denominação antiga 7)",
+     "cep": "13340-377",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Arevalo Navarro (denominação antiga 8)",
+     "cep": "13340-378",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Dalmir Conte (denominação antiga 9)",
+     "cep": "13340-380",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonia Elinete Oliveira da Conceição (denominação antiga 10)",
+     "cep": "13340-379",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Waldir Techt (denominação antiga 11)",
+     "cep": "13340-381",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Nhô Hortêncio (denominação antiga 12)",
+     "cep": "13340-382",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Padre Jerônimo Migliani (denominação antiga 13)",
+     "cep": "13340-383",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Padre Felix das Dores Ortega (denominação antiga 14)",
+     "cep": "13340-384",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Almerinda Benedita Pacheco de Alcântara (denominação antiga 15)",
+     "cep": "13340-385",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome PIEMONTE, e na página de mapas de loteamentos consta 'Jardim Piemonte'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 317, PIEMONTE JD, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. Na tabela consultada, o bloco do código 317 começa na denominação antiga 2; logradouro com denominação antiga 1 não foi localizado.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Lei nº 7.459, de 23/10/2020, denomina 'Padre Jerônimo Migliani' a atual Rua 13 do loteamento Jardim Piemonte: em 2020 o loteamento já tinha logradouros sendo nomeados por lei.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 27/10/2020, nº 1835 - https://www.indaiatuba.sp.gov.br/download/52825/",
+     "data_fonte": "2020-10-23"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Imprensa Oficial 27/10/2020 nº 1835 (Lei nº 7.459/2020)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/52825/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Jardim Piemonte, o que sozinho não prova que é aberto nem que o sorteio errou; a lista do sorteio, que diz condomínio fechado, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    108
+   ],
+   "conferido_em": "2026-12-29"
+  },
+  {
+   "bairro": "Jardim Portal de Itaici",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Portal de Itaici",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: 'Cond. Jd. Portal de Itaici' na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Kioji Imanishi (denominação antiga 1)",
+     "cep": "13340-610",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Adolvando Oliveira Correia (denominação antiga 2)",
+     "cep": "13340-612",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alfredo Jacober Filho (denominação antiga 3)",
+     "cep": "13340-614",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Maria Bannwart (denominação antiga 4)",
+     "cep": "13340-618",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Geni Viana da Silva (denominação antiga 5)",
+     "cep": "13340-616",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedito Gadia (denominação antiga 6)",
+     "cep": "13340-620",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Marcos Antonio Bonatto (denominação antiga 7)",
+     "cep": "13340-622",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Inácio de Souza (denominação antiga 8)",
+     "cep": "13340-624",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Rogério Paes Leme (denominação antiga 9)",
+     "cep": "13340-626",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Yoshiro Hayashi (denominação antiga 10)",
+     "cep": "13340-630",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Emigdio Zoppi (denominação antiga 11)",
+     "cep": "13340-628",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Constantino 'Dine' Halter (denominação antiga 12)",
+     "cep": "13340-636",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Ermelinda Rodrigues Maneira (denominação antiga 13)",
+     "cep": "13340-632",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antônio Luiz Scarpari (denominação antiga 14)",
+     "cep": "13340-634",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome PORTAL DE ITAICI, e na página de mapas de loteamentos consta 'Jardim Portal de Itaici'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 226, JD PORTAL DE ITAICI, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "O Decreto nº 8.975, de 23/08/2006, cancelou as vielas sanitárias instituídas sobre os lotes 03, 04, 05A, 07A, 08, 09 e 10 da quadra A do loteamento Jardim Portal de Itaici, a pedido dos proprietários, no Processo Administrativo nº 10.904, de 12/07/1999. Este decreto é de cancelamento de vielas, não é o decreto de aprovação do loteamento.",
+     "fonte": "Prefeitura de Indaiatuba - Decreto nº 8.975/2006 - https://vpn.indaiatuba.sp.gov.br/engenharia/vielas/viela_jd_portal_de_itaici_qd_a.pdf",
+     "data_fonte": "2006-08-23"
+    },
+    {
+     "fato": "Na programação de coleta domiciliar urbana de 2026 da SEMURB, o 'Cond. Jd. Portal de Itaici' está na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta, com vigência a partir de 15/07/2026.",
+     "fonte": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Consulta Decretos de Vielas Canceladas",
+     "url": "https://indaiatuba.sp.gov.br/engenharia/servicos/vielas-canceladas/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Decreto nº 8.975/2006 (viela do Jardim Portal de Itaici, quadra A)",
+     "url": "https://vpn.indaiatuba.sp.gov.br/engenharia/vielas/viela_jd_portal_de_itaici_qd_a.pdf"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação não confirmado na fonte consultada (o Decreto nº 8.975/2006 é de cancelamento de vielas, não de aprovação)",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a UBS V Itaici fica em Itaici, na Rua Joaquim Pedroso de Alvarenga: unidade que atende a região não é unidade dentro do bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa (o site da Prefeitura não abriu no navegador ao vivo, conexão reiniciada); o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    231
+   ],
+   "conferido_em": "2026-12-29"
+  }
+ ]
+}

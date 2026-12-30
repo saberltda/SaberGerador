@@ -439,3 +439,41 @@ ficaram com o mapa completo da cidade, com o item em
 nao_confirmado. Nenhum documento contradisse texto publicado ou
 anúncio nosso. Testes do gerador 27/27. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote13.json`.
+
+Atualização 2026-12-30 (lote 14): 74 parciais, 72 pendentes, de 146.
+Entraram Jardim Residencial Alpnach, Jardim Residencial Belle Vista,
+Jardim Residencial Di Itália, Jardim Residencial Dona Maria Cândida
+e Jardim Residencial Helvétia Park I — os 5 primeiros pendentes nunca
+pesquisados na ordem do arquivo. Os 5 constam na Lista de
+Loteamentos e na página de mapas da Prefeitura. CEPs por rua do
+Cadastro Imobiliário (tabela de 01/06/2026): Alpnach 10 (código
+378), Belle Vista 7 (código 354, ruas só numeradas), Di Itália 8
+(código 366; a Avenida Manoel Ruz Peres consta sem CEP) e Helvétia
+Park I 20 (código 228). Jardim Residencial Dona Maria Cândida (cód.
+302) reaplicou a pesquisa do lote 1 do registro sem acento (mesmo
+loteamento: Decreto nº 14.337/2021, loteamento residencial fechado,
+mapa do bairro download/55418), com os 20 CEPs por rua do Cadastro
+(código 335) acrescentados; os registros seguem separados. Helvétia
+Park I teve o tipo condomínio residencial fechado provado pela
+página da SEMURB de Coleta Domiciliar Urbana 2026 ("Cond. Jd. Res.
+Helvetia Park" na lista de fechados integrados, sem distinguir os
+módulos I, II e III), confirmando a zona do sorteio; as leis de
+denominação de ruas de 2008/2009 provam que o loteamento já
+existia, mas decreto e ano de aprovação não foram provados.
+Alpnach: a Lei nº 8.483, de 07/05/2026, denomina a Rua 07 do
+loteamento. Tipo aberto/fechado e decreto/ano de aprovação não
+foram provados em Alpnach, Belle Vista e Di Itália — nos três o
+sorteio diz condomínio fechado e a lista de fechados da SEMURB não
+traz os bairros; sem documento que prove erro, o
+`assets/bairros.json` não foi alterado. Escola pública e saúde
+pública dentro não foram confirmadas em nenhum dos 5. A página de
+mapas traz o item "Jardim Residencial Belle Vista" duas vezes, sem
+prova de que sejam glebas distintas: dúvida registrada no registro.
+O site da Prefeitura não abriu no navegador ao vivo nesta data
+(conexão reiniciada), como nos lotes 8, 9, 11 e 13: os links
+diretos dos PDFs dos mapas de Alpnach, Belle Vista, Di Itália e
+Helvétia Park I não foram obtidos e os 4 ficaram com o mapa
+completo da cidade, com o item em `nao_confirmado`. Nenhum
+documento contradisse texto publicado ou anúncio nosso. Testes do
+gerador 27/27. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote14.json`.

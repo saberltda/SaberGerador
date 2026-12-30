@@ -1,0 +1,698 @@
+{
+ "lote": 14,
+ "pesquisado_em": "2026-12-30",
+ "nota": "Primeiros 5 registros em estado pendente (nunca pesquisados) na ordem do arquivo após rodar atualizar_arquivo_bairros.py em 2026-12-30: Jardim Residencial Alpnach (1 imóvel, cód. 205), Jardim Residencial Belle Vista (1, cód. 215), Jardim Residencial Di Itália (1, cód. 204), Jardim Residencial Dona Maria Cândida (1, cód. 302) e Jardim Residencial Helvétia Park I (1, cód. 175). Os registros parciais acima deles na fila já foram pesquisados em lotes anteriores e não foram refeitos, como nos lotes 9 a 13. Fontes só primárias: Prefeitura de Indaiatuba (página de mapas, Lista de Loteamentos, Cadastro Imobiliário download/72605 atualizado em 01/06/2026, SEMURB Coleta Domiciliar Urbana 2026, Educação, Saúde, Imprensa Oficial) e Câmara Municipal (SAPL) — nenhum anúncio de concorrente foi usado como fonte. Os 5 constam na Lista de Loteamentos e na página de mapas. CEPs por rua do Cadastro: Alpnach 10 (código 378), Belle Vista 7 (código 354, ruas só numeradas), Di Itália 8 (código 366; a Avenida Manoel Ruz Peres consta sem CEP) e Helvétia Park I 20 (código 228). Jardim Residencial Dona Maria Cândida (cód. 302) reaplicou a pesquisa do lote 1 do registro 'Jardim Residencial Dona Maria Candida' (mesmo loteamento, Decreto nº 14.337/2021, loteamento residencial fechado, mapa do bairro download/55418), com os 20 CEPs por rua do Cadastro (código 335) acrescentados; os registros seguem separados porque juntar nomes é decisão de cadastro. Jardim Residencial Helvétia Park I teve o tipo condomínio residencial fechado provado pela página da SEMURB de Coleta Domiciliar Urbana 2026 ('Cond. Jd. Res. Helvetia Park' na lista de fechados integrados, sem distinguir os módulos I, II e III), confirmando a zona do sorteio; as leis de denominação de ruas de 2008/2009 provam que o loteamento já existia, mas decreto e ano de aprovação não foram provados. Alpnach teve fato oficial novo: a Lei nº 8.483, de 07/05/2026, denomina a Rua 07 do loteamento. Tipo aberto/fechado e decreto/ano de aprovação não foram provados em Alpnach, Belle Vista e Di Itália: nos três, o sorteio diz condomínio fechado e a lista de fechados da SEMURB não traz os bairros — sem documento que prove erro, o assets/bairros.json não foi alterado. Escola pública e saúde pública dentro não foram confirmadas em nenhum dos 5. A página de mapas traz o item 'Jardim Residencial Belle Vista' duas vezes, sem prova de que sejam glebas distintas: dúvida registrada no registro. O site da Prefeitura não abriu no navegador ao vivo nesta data (conexão reiniciada, como nos lotes 8, 9, 11 e 13): os links diretos dos PDFs dos mapas de Alpnach, Belle Vista, Di Itália e Helvétia Park I não foram obtidos e os 4 ficaram com o mapa completo da cidade, com o item em nao_confirmado. Nenhum documento contradisse texto publicado no blog ou anúncio nosso.",
+ "bairros": [
+  {
+   "bairro": "Jardim Residencial Alpnach",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Residencial Alpnach",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Daniel Paes Filho (denominação antiga 1)",
+     "cep": "13331-875",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Professor Jorge Martins (denominação antiga 2)",
+     "cep": "13331-876",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 3 (denominação antiga 3)",
+     "cep": "13331-877",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 4 (denominação antiga 4)",
+     "cep": "13331-878",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 5 (denominação antiga 5)",
+     "cep": "13331-879",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 6 (denominação antiga 6)",
+     "cep": "13331-880",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Professora Estela de Campos Mesquita Souza (denominação antiga 7)",
+     "cep": "13331-881",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 8 (denominação antiga 8)",
+     "cep": "13331-882",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida 1 (denominação antiga 1)",
+     "cep": "13331-883",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Domingos Ferrarezzi",
+     "cep": "13331-884",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID ALPNACH, e na página de mapas de loteamentos consta 'Jardim Residencial Alpnach'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 378, JARDIM RESIDENCIAL ALPNACH, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Lei nº 8.483, de 07/05/2026, denomina 'Professora Estela de Campos Mesquita Souza' a atual Rua 07 do loteamento Jardim Residencial Alpnach.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 14/05/2026, nº 3596 - http://www.indaiatuba.sp.gov.br/download/72498/",
+     "data_fonte": "2026-05-07"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Imprensa Oficial 14/05/2026 nº 3596 (Lei nº 8.483/2026)",
+     "url": "http://www.indaiatuba.sp.gov.br/download/72498/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Jardim Residencial Alpnach, o que sozinho não prova que é aberto nem que o sorteio errou; a lista do sorteio, que diz condomínio fechado, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    205
+   ],
+   "conferido_em": "2026-12-30"
+  },
+  {
+   "bairro": "Jardim Residencial Belle Vista",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Residencial Belle Vista",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "A página de mapas da Prefeitura traz o item 'Jardim Residencial Belle Vista' duas vezes; não foi provado em documento se são dois mapas do mesmo loteamento ou de glebas distintas. Não confundir com o Jardim Bela Vista (JD BELA VISTA na Lista, código 219 do Cadastro), bairro diferente.",
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua 1 (denominação antiga 1)",
+     "cep": "13332-440",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 2 (denominação antiga 2)",
+     "cep": "13332-441",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 3 (denominação antiga 3)",
+     "cep": "13332-442",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 4 (denominação antiga 4)",
+     "cep": "13332-443",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 5 (denominação antiga 5)",
+     "cep": "13332-444",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 6 (denominação antiga 6)",
+     "cep": "13332-445",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 7 (denominação antiga 7)",
+     "cep": "13332-446",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID BELLE VISTA, e na página de mapas de loteamentos o item 'Jardim Residencial Belle Vista' aparece duas vezes.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 354, BELLE VISTA, JD RESID, com CEP por rua; as 7 ruas constam na tabela só pelo número (Rua 1 a Rua 7), sem nome próprio. A tabela está marcada como atualizada em 01/06/2026.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Jardim Residencial Belle Vista, o que sozinho não prova que é aberto nem que o sorteio errou; a lista do sorteio, que diz condomínio fechado, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    215
+   ],
+   "conferido_em": "2026-12-30"
+  },
+  {
+   "bairro": "Jardim Residencial Di Itália",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Residencial di Itália",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": null,
+   "tipo_fonte": null,
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Avenida Eduardo Ambiel Junior (Dique) (denominação antiga 1)",
+     "cep": "13349-500",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 1 (denominação antiga 1)",
+     "cep": "13349-501",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 2 (denominação antiga 2)",
+     "cep": "13349-502",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 3 (denominação antiga 3)",
+     "cep": "13349-503",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 4 (denominação antiga 4)",
+     "cep": "13349-504",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 5 (denominação antiga 5)",
+     "cep": "13349-505",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 6 (denominação antiga 6)",
+     "cep": "13349-506",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua 7 (denominação antiga 7)",
+     "cep": "13349-507",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID DI ITÁLIA, e na página de mapas de loteamentos consta 'Jardim Residencial di Itália'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 366, JD. RESIDENCIAL DI ITÁLIA, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. A Avenida Manoel Ruz Peres consta no bloco do código 366 sem CEP na tabela.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Jardim Residencial Di Itália, o que sozinho não prova que é aberto nem que o sorteio errou; a lista do sorteio, que diz condomínio fechado, não foi mexida)",
+    "decreto de aprovação não confirmado na fonte consultada",
+    "ano de aprovação não confirmado na fonte consultada",
+    "CEP da Avenida Manoel Ruz Peres no trecho do loteamento: não confirmado na fonte consultada (a linha do Cadastro não traz CEP)",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    204
+   ],
+   "conferido_em": "2026-12-30"
+  },
+  {
+   "bairro": "Jardim Residencial Dona Maria Cândida",
+   "apelidos": [],
+   "nome_oficial_prefeitura": "Jardim Residencial Dona Maria Candida",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/55418/",
+   "mapa_tipo": "bairro",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": "É o mesmo loteamento do registro 'Jardim Residencial Dona Maria Candida' (códigos ativos 176, 177 e 210), pesquisado no lote 1: a grafia com acento, 'Cândida', é a do catálogo do código 302 e a Prefeitura usa 'Candida', sem acento, nos mapas e no decreto. Os dois registros foram mantidos separados: juntar nomes é decisão de cadastro, não do arquivo. A pesquisa do lote 1 foi reaplicada aqui, com os CEPs por rua do Cadastro Imobiliário acrescentados.",
+   "tipo": "loteamento residencial fechado (com exceção dos lotes de uso misto fora do perímetro, no decreto)",
+   "tipo_fonte": "Decreto nº 14.337, de 26 de agosto de 2021, art. 4º: caráter residencial fechado, com exceção dos lotes 01, 02 e 03 da quadra A e 01 da quadra B, de uso misto e fora do perímetro de fechamento. Imprensa Oficial, edição 2114, 01/09/2021: https://indaiatuba.sp.gov.br/download/54459/",
+   "decreto_aprovacao": "Decreto nº 14.337, de 26 de agosto de 2021",
+   "ano": 2021,
+   "ceps": [
+    {
+     "rua": "Rua Sylvestre Lourenço Riquena (denominação antiga 1)",
+     "cep": "13331-750",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Ortiz de Camargo (denominação antiga 2)",
+     "cep": "13331-751",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Clovis Brunetti (denominação antiga 3)",
+     "cep": "13331-752",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Orlando Soster (denominação antiga 4)",
+     "cep": "13331-753",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Angelo Paschoal (denominação antiga 5)",
+     "cep": "13331-754",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Pedro Pereira dos Santos (denominação antiga 6)",
+     "cep": "13331-755",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Carlos Eduardo Lanzoni Ferreira (denominação antiga 7)",
+     "cep": "13331-756",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Roberto Ballester Martinez (denominação antiga 8)",
+     "cep": "13331-757",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Antonio Baldini (denominação antiga 9)",
+     "cep": "13331-758",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Jesuino Scatamburlo Sobrinho (denominação antiga 10)",
+     "cep": "13331-759",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alfredo Alves dos Santos (denominação antiga 11)",
+     "cep": "13331-760",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Benedito Proença (denominação antiga 12)",
+     "cep": "13331-761",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Alzira de Angelis Bitto (denominação antiga 13)",
+     "cep": "13331-762",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Paulo Paula Leite (denominação antiga 14)",
+     "cep": "13331-763",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Elisabeth Novacek Ribeiro (denominação antiga 15)",
+     "cep": "13331-764",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Edmar Fazzolari de Freitas (denominação antiga 16)",
+     "cep": "13331-765",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Dona Eunice Marques de Souza (denominação antiga 17)",
+     "cep": "13331-766",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Agenor Campregher (denominação antiga 18)",
+     "cep": "13331-767",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria de Lourdes Arruda Salvadori Rodrigues (denominação antiga 19)",
+     "cep": "13331-768",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Maria José Pavan Simões (denominação antiga 20)",
+     "cep": "13331-769",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Área de 395.647,04 m², gleba remanescente da Fazenda Santa Dulce e da Fazenda Pau Preto, matrícula nº 124.631; 771 lotes residenciais e 4 lotes residenciais comerciais.",
+     "fonte": "Imprensa Oficial, edição 2114, Decreto nº 14.337/2021, art. 1º — https://indaiatuba.sp.gov.br/download/54459/",
+     "data_fonte": "2021-09-01"
+    },
+    {
+     "fato": "Certificado GRAPROHAB nº 129/2021, de 11 de maio de 2021; Processo Administrativo nº 5.868/2020.",
+     "fonte": "Decreto nº 14.337/2021 — https://indaiatuba.sp.gov.br/download/54459/",
+     "data_fonte": "2021-08-26"
+    },
+    {
+     "fato": "Medida mitigadora do decreto: adequação da iluminação da Avenida Domingos Ferrarezzi no trecho entre o Jardim Residencial Dona Maria José, o Jardim Residencial Dona Maria Candida e a Avenida Fábio Ferraz Bicudo.",
+     "fonte": "Decreto nº 14.337/2021, art. 2º, VI — https://indaiatuba.sp.gov.br/download/54459/",
+     "data_fonte": "2021-08-26"
+    },
+    {
+     "fato": "Grafia da Prefeitura nos mapas e no decreto é 'Candida', sem acento; lei de denominação de rua de 2022 usa 'Dona Maria Cândida' (Lei nº 7.851, de 26 de agosto de 2022, Rua 20 vira Rua Maria José Pavan Simões).",
+     "fonte": "Imprensa Oficial, edição 2423, 05/09/2022 — https://indaiatuba.sp.gov.br/download/57019/",
+     "data_fonte": "2022-09-05"
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 335, DONA MARIA CANDIDA, JD. RESID., com CEP por rua (20 ruas, de 13331-750 a 13331-769); a tabela está marcada como atualizada em 01/06/2026. A Avenida Fábio Ferraz Bicudo e a Avenida Domingos Ferrarezzi constam no bloco do código 335 sem CEP na tabela.",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID DONA MARIA CANDIDA.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba — Engenharia, Mapas de Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Imprensa Oficial, edição 2114 (01/09/2021) — Decreto nº 14.337/2021",
+     "url": "https://indaiatuba.sp.gov.br/download/54459/"
+    },
+    {
+     "nome": "Imprensa Oficial, edição 2423 (05/09/2022) — Lei nº 7.851/2022",
+     "url": "https://indaiatuba.sp.gov.br/download/57019/"
+    },
+    {
+     "nome": "Prefeitura — Unidades Escolares, Ensino Fundamental",
+     "url": "https://www.indaiatuba.sp.gov.br/educacao/educacao-basica/ensino-fundamental/ensino-regular/unidades-escolares/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Mapa oficial do loteamento em PDF (link direto)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/55418/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    }
+   ],
+   "nao_confirmado": [
+    "escola pública dentro do bairro: nenhuma unidade com esse bairro no endereço nas listas oficiais da Prefeitura de Ensino Fundamental e Pré-Escola consultadas; não confirmado (não foi usada escola 'perto')",
+    "unidade pública de saúde dentro do bairro: nenhuma UBS com esse bairro no endereço nas relações oficiais da Prefeitura consultadas; não confirmado",
+    "CEP da Avenida Fábio Ferraz Bicudo e da Avenida Domingos Ferrarezzi no trecho do loteamento: não confirmado na fonte consultada (as linhas do Cadastro não trazem CEP)",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    302
+   ],
+   "conferido_em": "2026-12-30"
+  },
+  {
+   "bairro": "Jardim Residencial Helvétia Park I",
+   "apelidos": [
+    "Jardim Residencial Helvetia Park"
+   ],
+   "nome_oficial_prefeitura": "Jardim Residencial Helvetia Park I",
+   "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
+   "mapa_tipo": "cidade",
+   "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
+   "duvida_nome": null,
+   "tipo": "condomínio residencial fechado",
+   "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: 'Cond. Jd. Res. Helvetia Park' na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta (a lista não distingue os módulos I, II e III) - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+   "decreto_aprovacao": null,
+   "ano": null,
+   "ceps": [
+    {
+     "rua": "Rua Samoel Ribeiro de Campos (denominação antiga 1)",
+     "cep": "13336-011",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Octavio Constantino (denominação antiga 2)",
+     "cep": "13336-012",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Rogerio Antonio Bernardinetti Muller (denominação antiga 3)",
+     "cep": "13336-015",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sebastiao Rui Dutra (denominação antiga 4)",
+     "cep": "13336-016",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Carlos Linder Filho (denominação antiga 6)",
+     "cep": "13336-017",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Valdelina da Silva Dutra (denominação antiga 7)",
+     "cep": "13336-018",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Antonio Mariano (denominação antiga 8)",
+     "cep": "13336-019",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua João Rodrigues Leite (denominação antiga 9)",
+     "cep": "13336-020",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Francisco Pacheco Filho (denominação antiga 10)",
+     "cep": "13336-022",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Flavio Sureira (denominação antiga 11)",
+     "cep": "13336-023",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Sérgio Rosa Mendes (denominação antiga 12)",
+     "cep": "13336-024",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Paschoal Conti Filho (denominação antiga 13)",
+     "cep": "13336-025",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Albertina Moreira Rocha (denominação antiga 14/21)",
+     "cep": "13336-028",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Synesio Tobaldini (denominação antiga 15)",
+     "cep": "13336-029",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Pedro Cucioll (denominação antiga 16/17)",
+     "cep": "13336-030",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Samuel Aparecido Vieira Cordeiro, Sgt. PM (denominação antiga 18)",
+     "cep": "13336-031",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua José Antonio Olivato Peres (denominação antiga 19)",
+     "cep": "13336-032",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Arnaldo Zerbini (denominação antiga 20)",
+     "cep": "13336-033",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Rua Joana Isabel Pacheco (denominação antiga 22)",
+     "cep": "13336-034",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "rua": "Avenida Bernardino Bonavita",
+     "cep": "13335-010",
+     "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    }
+   ],
+   "escolas_no_bairro": [],
+   "saude_no_bairro": [],
+   "fatos_oficiais": [
+    {
+     "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome RESID HELVETIA PARK I, e na página de mapas de loteamentos consta 'Jardim Residencial Helvetia Park I'.",
+     "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+     "data_fonte": null
+    },
+    {
+     "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 228, HELVETIA PARK 1, JD RESIDENCIAL, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. Na tabela consultada não há rua própria com a denominação antiga 5, e a denominação 21 aparece compartilhada com a 14 (Rua Albertina Moreira Rocha).",
+     "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+     "data_fonte": "2026-06-01"
+    },
+    {
+     "fato": "A Lei nº 5.304, de 17/03/2008, denomina 'Rua João Rodrigues Leite' a Rua 09 do loteamento Jardim Residencial Helvetia Park I e seu prolongamento no Helvetia Park II.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 20/03/2008, nº 453 - https://www.indaiatuba.sp.gov.br/download/3963",
+     "data_fonte": "2008-03-17"
+    },
+    {
+     "fato": "A Lei nº 5.446, de 11/11/2008, denomina 'Rua Sérgio Rosa Mendes' a Rua 12 do loteamento Jardim Residencial Helvetia Park I; a Lei nº 5.482, de 16/12/2008, denomina a Rua Paschoal Conti Filho no mesmo loteamento.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 14/11/2008, nº 487 - https://indaiatuba.sp.gov.br/download/6767 ; Câmara Municipal de Indaiatuba, SAPL, Leis Ordinárias de 2008 - https://sapl.indaiatuba.sp.leg.br/consultas/legislacao/leis_ordinarias?ano_norma=2008",
+     "data_fonte": "2008-11-11"
+    },
+    {
+     "fato": "Lei de 10/03/2009 denomina 'Rua Samoel Ribeiro de Campos' a Rua 19 do loteamento Jardim Residencial Helvetia Park I.",
+     "fonte": "Imprensa Oficial de Indaiatuba, 13/03/2009, nº 507 - https://www.indaiatuba.sp.gov.br/download/8286/",
+     "data_fonte": "2009-03-10"
+    },
+    {
+     "fato": "Na programação de coleta domiciliar urbana de 2026 da SEMURB, o 'Cond. Jd. Res. Helvetia Park' está na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta, com vigência a partir de 15/07/2026.",
+     "fonte": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+     "data_fonte": "2026"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+     "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+    },
+    {
+     "nome": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana 2026",
+     "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+    },
+    {
+     "nome": "Imprensa Oficial 20/03/2008 nº 453 (Lei nº 5.304/2008)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/3963"
+    },
+    {
+     "nome": "Imprensa Oficial 13/03/2009 nº 507 (denominação da Rua Samoel Ribeiro de Campos)",
+     "url": "https://www.indaiatuba.sp.gov.br/download/8286/"
+    }
+   ],
+   "nao_confirmado": [
+    "decreto de aprovação não confirmado na fonte consultada (as leis de denominação de ruas de 2008 e 2009 provam que o loteamento já existia nessas datas, mas não são o decreto de aprovação)",
+    "ano de aprovação não confirmado na fonte consultada",
+    "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+    "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+    "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+    "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+   ],
+   "estado": "parcial",
+   "imoveis_ativos": 1,
+   "codigos_ativos": [
+    175
+   ],
+   "conferido_em": "2026-12-30"
+  }
+ ]
+}

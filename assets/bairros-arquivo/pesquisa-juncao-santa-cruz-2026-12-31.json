@@ -1,0 +1,82 @@
+{
+  "data": "2026-12-31",
+  "bairro": "Jardim Santa Cruz",
+  "decisao": "Diego, 2026-12-31: 'É bairro antigo, veja no site dos Correios o nome certo e junte os dois'",
+  "fonte": "Correios - Busca CEP (buscacepinter.correios.com.br), consulta em 2026-12-31",
+  "resultado": "Um único bairro com 'Santa Cruz' em Indaiatuba nos Correios: Jardim Santa Cruz, 18 logradouros.",
+  "ceps": [
+    {
+      "rua": "Avenida Francisco de Paula Leite - de 401 a 1139 - lado ímpar",
+      "cep": "13344-115"
+    },
+    {
+      "rua": "Rua Camomila",
+      "cep": "13344-020"
+    },
+    {
+      "rua": "Rua da Caixa D'Água",
+      "cep": "13344-090"
+    },
+    {
+      "rua": "Rua das Hortências",
+      "cep": "13344-030"
+    },
+    {
+      "rua": "Rua das Violetas",
+      "cep": "13344-050"
+    },
+    {
+      "rua": "Rua dos Antúrios",
+      "cep": "13344-010"
+    },
+    {
+      "rua": "Rua dos Indaiás",
+      "cep": "13344-000"
+    },
+    {
+      "rua": "Rua Ercílio de Paula",
+      "cep": "13344-055"
+    },
+    {
+      "rua": "Rua Francisco Pinto Duarte",
+      "cep": "13344-040"
+    },
+    {
+      "rua": "Rua Girassol",
+      "cep": "13344-022"
+    },
+    {
+      "rua": "Rua José Francisco Tuon",
+      "cep": "13344-070"
+    },
+    {
+      "rua": "Rua José Oliva",
+      "cep": "13344-105"
+    },
+    {
+      "rua": "Rua Rosa Casagrande Scachetti",
+      "cep": "13344-060"
+    },
+    {
+      "rua": "Rua Saulo da Costa",
+      "cep": "13344-080"
+    },
+    {
+      "rua": "Rua Sebastião Pires de Camargo",
+      "cep": "13344-100"
+    },
+    {
+      "rua": "Rua Simão Stein",
+      "cep": "13344-075"
+    },
+    {
+      "rua": "Travessa José Correia Junior",
+      "cep": "13344-095"
+    },
+    {
+      "rua": "Travessa Júlio Ribeiro",
+      "cep": "13344-110"
+    }
+  ],
+  "juncao": "Códigos 45 (Vila Santa Cruz) e 161 (Santa Cruz/BR Santa Cruz) do Cadastro Imobiliário da Prefeitura juntados no registro do Jardim Santa Cruz."
+}

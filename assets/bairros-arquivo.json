@@ -10619,12 +10619,103 @@
       "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
       "mapa_tipo": "cidade",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": "A Prefeitura lista 'Vila Santa Cruz' (VL CRUZ, SANTA) e também 'BR CRUZ, SANTA' na Lista de Loteamentos, e a página de mapas traz 'Vila Santa Cruz'; nenhuma fonte oficial consultada traz 'Jardim Santa Cruz' como nome de loteamento, embora notícias e atos oficiais da Prefeitura usem 'Jardim Santa Cruz' como nome do bairro. Não foi provado em documento qual loteamento oficial corresponde ao Jardim Santa Cruz do catálogo; juntar é decisão de Diego.",
+      "duvida_nome": "Dúvida encerrada em 2026-12-31 por decisão de Diego: bairro antigo, nome conferido nos Correios. O Busca CEP dos Correios traz um único bairro com 'Santa Cruz' em Indaiatuba, 'Jardim Santa Cruz', com 18 logradouros; os códigos 45 (Vila Santa Cruz) e 161 (Santa Cruz/BR Santa Cruz) do Cadastro Imobiliário da Prefeitura ficam juntados neste registro como o mesmo bairro, com o nome dos Correios. A Prefeitura segue listando 'Vila Santa Cruz' e 'BR Santa Cruz' como loteamentos; o nome de bairro usado é o dos Correios.",
       "tipo": null,
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
+      "ceps": [
+        {
+          "rua": "Avenida Francisco de Paula Leite - de 401 a 1139 - lado ímpar",
+          "cep": "13344-115",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Camomila",
+          "cep": "13344-020",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua da Caixa D'Água",
+          "cep": "13344-090",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua das Hortências",
+          "cep": "13344-030",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua das Violetas",
+          "cep": "13344-050",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua dos Antúrios",
+          "cep": "13344-010",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua dos Indaiás",
+          "cep": "13344-000",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Ercílio de Paula",
+          "cep": "13344-055",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Francisco Pinto Duarte",
+          "cep": "13344-040",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Girassol",
+          "cep": "13344-022",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua José Francisco Tuon",
+          "cep": "13344-070",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua José Oliva",
+          "cep": "13344-105",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Rosa Casagrande Scachetti",
+          "cep": "13344-060",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Saulo da Costa",
+          "cep": "13344-080",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Sebastião Pires de Camargo",
+          "cep": "13344-100",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Rua Simão Stein",
+          "cep": "13344-075",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Travessa José Correia Junior",
+          "cep": "13344-095",
+          "fonte": "https://buscacepinter.correios.com.br"
+        },
+        {
+          "rua": "Travessa Júlio Ribeiro",
+          "cep": "13344-110",
+          "fonte": "https://buscacepinter.correios.com.br"
+        }
+      ],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
       "fatos_oficiais": [
@@ -10647,6 +10738,11 @@
           "fato": "O Cadastro Imobiliário da Prefeitura traz dois códigos com o nome Santa Cruz: o código 45, SANTA CRUZ, VILA, com 6 logradouros, e o código 161, SANTA CRUZ / SANTA CRUZ, BR, com dezenas de logradouros; sem documento que prove qual dos dois corresponde ao Jardim Santa Cruz do catálogo, nenhum CEP dos dois foi atribuído a este registro.",
           "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
           "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "Busca CEP dos Correios consultado em 2026-12-31: um único bairro com 'Santa Cruz' em Indaiatuba, 'Jardim Santa Cruz', com 18 logradouros e CEPs de rua de 13344-000 a 13344-115. As ruas Rosa Casagrande Scachetti (CEP 13344-060) e Simão Stein (CEP 13344-075), situadas no Jardim Santa Cruz por fontes da Prefeitura, constam nos Correios nesse mesmo bairro. Por decisão de Diego em 2026-12-31, os códigos 45 e 161 do Cadastro Imobiliário foram juntados neste registro.",
+          "fonte": "Correios - Busca CEP - https://buscacepinter.correios.com.br (consulta em 2026-12-31)",
+          "data_fonte": "2026-12-31"
         }
       ],
       "fontes": [
@@ -10669,14 +10765,16 @@
         {
           "nome": "Imprensa Oficial 29/06/2023 nº 2671",
           "url": "https://www.indaiatuba.sp.gov.br/download/59732/"
+        },
+        {
+          "nome": "Correios - Busca CEP",
+          "url": "https://buscacepinter.correios.com.br"
         }
       ],
       "nao_confirmado": [
-        "nome oficial do loteamento na Prefeitura não confirmado na fonte consultada (ver duvida_nome)",
         "tipo aberto/fechado não confirmado na fonte consultada",
         "decreto de aprovação não confirmado na fonte consultada",
         "ano de aprovação não confirmado na fonte consultada",
-        "CEPs não confirmados na fonte consultada para o Jardim Santa Cruz (o Cadastro traz os códigos 45, Vila Santa Cruz, e 161, Santa Cruz/BR Santa Cruz, sem prova de qual corresponde ao bairro do catálogo; nenhum CEP foi atribuído e nenhum CEP único do bairro foi afirmado)",
         "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
         "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
         "mapa próprio não confirmado na fonte consultada (a página de mapas traz 'Vila Santa Cruz', não 'Jardim Santa Cruz'; o registro fica com o mapa completo da cidade)"

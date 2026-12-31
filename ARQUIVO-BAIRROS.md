@@ -477,3 +477,44 @@ completo da cidade, com o item em `nao_confirmado`. Nenhum
 documento contradisse texto publicado ou anúncio nosso. Testes do
 gerador 27/27. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote14.json`.
+
+Atualização 2026-12-31 (lote 15): 79 parciais, 67 pendentes, de 146.
+Entraram Jardim Residencial Helvétia Park II, Jardim Residencial
+Monte Carmelo, Jardim Residencial Ravello, Jardim Residencial Viena
+e Jardim Santa Cruz — os 5 primeiros pendentes nunca pesquisados na
+ordem do arquivo. CEPs por rua do Cadastro Imobiliário (tabela de
+01/06/2026): Helvétia Park II 7 (código 259), Monte Carmelo 13
+(código 379), Ravello 18 (código 368) e Viena 10 (código 302).
+Monte Carmelo teve decreto e ano provados: Decreto nº 15.457, de
+12/06/2025 (Imprensa Oficial nº 3292, de 26/06/2025), 1.051 lotes
+(678 residenciais e 373 de uso misto), área de 372.820,00 m² no
+bairro Campo Bonito, GRAPROHAB Certificado nº 414/2024; o decreto
+não diz que o loteamento é fechado e a lista de fechados da SEMURB
+não o traz — tipo ficou vazio e o sorteio não foi mexido. Monte
+Carmelo não consta na página de mapas consultada, então o nome
+oficial ficou vazio, como no Centro e na Cidade Nova I. Ravello
+teve decreto, ano e tipo provados pelo Decreto nº 15.251, de
+26/08/2024 (Imprensa Oficial nº 3028, de 30/08/2024): art. 5º diz
+que o loteamento tem caráter residencial fechado, 710 lotes
+residenciais, área de 597.241,09 m², GRAPROHAB Certificado nº
+208/2024 — confirma a zona do sorteio. Helvétia Park II e Viena
+tiveram o tipo condomínio residencial fechado provado pela página
+da SEMURB de Coleta Domiciliar Urbana 2026 ("Cond. Jd. Res.
+Helvetia Park", sem distinguir os módulos I, II e III, e "Cond.
+Res. Viena"), confirmando a zona do sorteio; decreto e ano não
+foram provados nos dois (no Viena, a planta do projeto urbanístico
+de 16/04/2013, matrícula 91.462, prova o projeto, não o decreto).
+Jardim Santa Cruz ficou sem CEP atribuído: o Cadastro traz os
+códigos 45 (Vila Santa Cruz, 6 logradouros) e 161 (Santa Cruz/BR,
+dezenas de logradouros) e nenhuma fonte oficial traz "Jardim Santa
+Cruz" como nome de loteamento, embora notícias e atos oficiais da
+Prefeitura usem o nome para o bairro — dúvida registrada no
+registro, sem fundir nomes. Escola pública e saúde pública dentro
+não foram confirmadas em nenhum dos 5 (a UBS Jardim Bela Vista
+atende moradores do Viena, mas fica no Jardim Bela Vista). Os links
+diretos dos PDFs dos mapas não foram obtidos nesta pesquisa e os
+5 ficaram com o mapa completo da cidade, com o item em
+`nao_confirmado`. Nenhum documento contradisse texto publicado ou
+anúncio nosso e o `assets/bairros.json` não foi alterado. Testes
+do gerador 27/27. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote15.json`.

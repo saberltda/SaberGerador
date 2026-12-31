@@ -593,5 +593,44 @@
     "formato": "Os dois lados",
     "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)",
     "resultado": "publicado na madrugada de 2026-12-30, PR do blog (ver relatorio-madrugada-blog.md)"
+  },
+  {
+    "data": "2026-12-31",
+    "seed": 202612310159546,
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Vila Todos os Santos",
+    "persona_id": "PER_34",
+    "persona": "Músicos, Compositores & Produtores Fonográficos",
+    "dor_id": "DOR_28",
+    "dor": "A cultura da ostentação metropolitana e pressão por status vazio",
+    "bairro": "Vila Todos os Santos",
+    "formato": "Os dois lados",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2026-12-31",
+    "seed": 202612310159267,
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Amstalden Residence",
+    "persona_id": "PER_32",
+    "persona": "Artistas Plásticos, Escultores & Ceramistas",
+    "dor_id": "DOR_28",
+    "dor": "A cultura da ostentação metropolitana e pressão por status vazio",
+    "bairro": "Jardim Amstalden Residence",
+    "formato": "Dúvida de quem compra",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2026-12-31",
+    "seed": 202612310159617,
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Núcleo Residencial Professor Doutor Carlos Aldrovandi",
+    "persona_id": "PER_35",
+    "persona": "Famílias Praticantes de Educação Domiciliar / Escolas Alternativas (Waldorf / Montessori)",
+    "dor_id": "DOR_54",
+    "dor": "Lote comprado e construção que nunca começa",
+    "bairro": "Núcleo Residencial Professor Doutor Carlos Aldrovandi",
+    "formato": "Os dois lados",
+    "tom": "O Observador Sábio (Profundo e Simples)"
   }
 ]

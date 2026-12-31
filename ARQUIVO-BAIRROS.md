@@ -518,3 +518,19 @@ diretos dos PDFs dos mapas não foram obtidos nesta pesquisa e os
 anúncio nosso e o `assets/bairros.json` não foi alterado. Testes
 do gerador 27/27. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote15.json`.
+
+## Junção do Santa Cruz (2026-12-31, decisão de Diego)
+
+Diego decidiu: bairro antigo, ver nos Correios o nome certo e juntar
+os dois. Consulta ao Busca CEP dos Correios em 2026-12-31: um único
+bairro com "Santa Cruz" em Indaiatuba, "Jardim Santa Cruz", com 18
+logradouros e CEPs de rua de 13344-000 a 13344-115 — as ruas Rosa
+Casagrande Scachetti (13344-060) e Simão Stein (13344-075), que a
+Prefeitura situa no Jardim Santa Cruz, constam nos Correios nesse
+mesmo bairro. Os códigos 45 (Vila Santa Cruz) e 161 (Santa Cruz/BR
+Santa Cruz) do Cadastro Imobiliário foram juntados no registro do
+Jardim Santa Cruz, com o nome dos Correios e os 18 CEPs gravados rua
+a rua. A dúvida de nome saiu de `nao_confirmado` e ficou registrada
+resolvida em `duvida_nome`; seguem sem prova tipo, decreto, ano,
+escola e saúde dentro. Testes do gerador 27/27. Detalhe em
+`assets/bairros-arquivo/pesquisa-juncao-santa-cruz-2026-12-31.json`.

@@ -10841,7 +10841,15 @@
         }
       ],
       "escolas_no_bairro": [],
-      "saude_no_bairro": [],
+      "saude_no_bairro": [
+        {
+          "nome": "Unidade Básica de Saúde Jd. Umuarama \"Dr. Roberto Sfeir\" (UBS Jd. Umuarama)",
+          "endereco": "Rua Guayi, 124 - Jardim Umuarama, CEP 13343-824",
+          "detalhe": "Segunda a sexta, das 7h às 17h; telefone (19) 3894-2097; responsável Enf. Alessandra Teixeira Dias Silva, na página oficial da Prefeitura. CNES 3185125 (Centro de Saúde/Unidade Básica, gestão municipal; ficha atualizada em 17/12/2026). A Rua Guayi é rua do loteamento pelo Cadastro Imobiliário (código 199), com o CEP 13343-824.",
+          "fonte": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/psf-jd.-umuarama/",
+          "data_fonte": null
+        }
+      ],
       "fatos_oficiais": [
         {
           "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome UMUARAMA, e na página de mapas de loteamentos consta 'Jardim Umuarama'.",
@@ -10857,6 +10865,11 @@
           "fato": "A Imprensa Oficial de 12/09/2008 (nº 478) publica lei que trata da área institucional 02 do loteamento denominado Jardim Umuarama, matrícula nº 69.042 do Cartório de Registro de Imóveis da Comarca de Indaiatuba, com 2.718,84 m²; a lei prova que o loteamento já existia nessa data, mas não é o decreto de aprovação.",
           "fonte": "Imprensa Oficial de Indaiatuba, 12/09/2008, nº 478 - https://indaiatuba.sp.gov.br/download/5911/",
           "data_fonte": "2008-09-12"
+        },
+        {
+          "fato": "A UBS Jd. Umuarama \"Dr. Roberto Sfeir\" foi inaugurada em 08/12/2023, na Rua Guayi, 124, dentro do loteamento: prédio de 722,85 m², com 8 consultórios médicos, 2 salas de odontologia, farmácia e sala de vacina; investimento de R$ 3,3 milhões; atende uma região de mais de 20 mil pessoas.",
+          "fonte": "Prefeitura de Indaiatuba - notícia oficial da inauguração da UBS Jd. Umuarama (08/12/2023) e página oficial da unidade - https://www.indaiatuba.sp.gov.br/saude/atencao-basica/psf-jd.-umuarama/",
+          "data_fonte": "2023-12-08"
         }
       ],
       "fontes": [
@@ -10875,6 +10888,10 @@
         {
           "nome": "Imprensa Oficial 12/09/2008 nº 478",
           "url": "https://indaiatuba.sp.gov.br/download/5911/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Saúde, PSF Jd. Umuarama",
+          "url": "https://www.indaiatuba.sp.gov.br/saude/atencao-basica/psf-jd.-umuarama/"
         }
       ],
       "nao_confirmado": [
@@ -10882,7 +10899,6 @@
         "decreto de aprovação não confirmado na fonte consultada",
         "ano de aprovação não confirmado na fonte consultada",
         "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
-        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
         "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
         "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
       ],

@@ -10798,26 +10798,100 @@
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
+      "ceps": [
+        {
+          "rua": "Rua Clotildes Piratelli Barnabe",
+          "cep": "13343-827",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Acai (denominação antiga 1)",
+          "cep": "13343-820",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Biriba (denominação antiga 2)",
+          "cep": "13343-821",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Catuari (denominação antiga 3)",
+          "cep": "13343-822",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Salvador Castilho (denominação antiga 4)",
+          "cep": "13343-835",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Guayi (denominação antiga 5)",
+          "cep": "13343-824",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Ibatinga (denominação antiga 6)",
+          "cep": "13343-825",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Embira (denominação antiga 7)",
+          "cep": "13343-830",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
+      ],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome UMUARAMA, e na página de mapas de loteamentos consta 'Jardim Umuarama'.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 199, JD UMUARAMA, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. A Praça Romeu Rodrigues Pedroso consta no mesmo código com o CEP 13330-000, que é o CEP geral da cidade, por isso não entrou na lista de CEPs por rua deste registro.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "A Imprensa Oficial de 12/09/2008 (nº 478) publica lei que trata da área institucional 02 do loteamento denominado Jardim Umuarama, matrícula nº 69.042 do Cartório de Registro de Imóveis da Comarca de Indaiatuba, com 2.718,84 m²; a lei prova que o loteamento já existia nessa data, mas não é o decreto de aprovação.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 12/09/2008, nº 478 - https://indaiatuba.sp.gov.br/download/5911/",
+          "data_fonte": "2008-09-12"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 12/09/2008 nº 478",
+          "url": "https://indaiatuba.sp.gov.br/download/5911/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Jardim Umuarama; sem documento que prove erro, a lista do sorteio, que diz bairro residencial aberto, não foi mexida)",
+        "decreto de aprovação não confirmado na fonte consultada",
+        "ano de aprovação não confirmado na fonte consultada",
+        "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+        "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+        "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 1,
       "codigos_ativos": [
         141
       ],
-      "conferido_em": null
+      "conferido_em": "2027-01-01"
     },
     {
       "bairro": "Jardim Veneza",
@@ -10826,7 +10900,7 @@
       "mapa_oficial_url": "https://www.indaiatuba.sp.gov.br/download/52649/",
       "mapa_tipo": "cidade",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
-      "duvida_nome": "Não confundir com Jardim Residencial Veneza nem Nova Veneza.",
+      "duvida_nome": "Não confundir com Jardim Residencial Veneza nem Nova Veneza. Nenhuma fonte oficial consultada traz 'Jardim Veneza' como nome de loteamento: a Lista de Loteamentos e a página de mapas trazem só JD RESID VENEZA e JD RESID NOVA VENEZA, e o Cadastro Imobiliário traz os códigos 295 (JD Residencial Veneza) e 311 (JD Residencial Nova Veneza), sem código próprio para Jardim Veneza. Atos oficiais da Prefeitura usam 'Jardim Veneza' como nome de bairro (Imprensa Oficial de 27/05/2025, nº 3260, com imóveis na Rua Dirce Quitzau Deltreggia sob o título JARDIM VENEZA, separados do JARDIM RESID NOVA VENEZA), mas essa rua consta no Cadastro nos códigos 295 e 306 (Jardim Barcelona), sem prova de qual loteamento oficial corresponde ao Jardim Veneza do catálogo (cód. 207, sem endereço no CRM). Não foi provado em documento qual loteamento oficial é o do catálogo; juntar é decisão de Diego.",
       "tipo": null,
       "tipo_fonte": null,
       "decreto_aprovacao": null,
@@ -10834,23 +10908,66 @@
       "ceps": [],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "fato": "Na Lista de Loteamentos da Prefeitura constam JD RESID VENEZA e JD RESID NOVA VENEZA; 'Jardim Veneza' sozinho não consta na Lista nem na página de mapas de loteamentos, por isso o nome oficial ficou vazio neste registro.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "A Imprensa Oficial de 27/05/2025 (nº 3260) traz o título JARDIM VENEZA separado de JARDIM RESID NOVA VENEZA, com imóveis na Rua Dirce Quitzau Deltreggia (quadra A, lote 32, e quadra O, lote 03); é uso oficial do nome do bairro, mas não prova qual loteamento oficial ele é.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 27/05/2025, nº 3260 - https://www.indaiatuba.sp.gov.br/download/67418/",
+          "data_fonte": "2025-05-27"
+        },
+        {
+          "fato": "O Cadastro Imobiliário da Prefeitura não traz código de loteamento com o nome Jardim Veneza: os códigos com Veneza são o 295, JD RESIDENCIAL VENEZA, e o 311, JD RESIDENCIAL NOVA VENEZA; sem documento que prove qual corresponde ao bairro do catálogo, nenhum CEP dos dois foi atribuído a este registro.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "Notícia oficial da Prefeitura trata da urbanização do novo Parque Ecológico entre o Jardim Moriyama e o Jardim Veneza (segunda etapa do Parque Ecológico do Buru), usando Jardim Veneza como nome do bairro.",
+          "fonte": "Prefeitura de Indaiatuba - notícia da urbanização do Parque Ecológico entre Jardim Moriyama e Veneza - https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33370/",
+          "data_fonte": null
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Imprensa Oficial 27/05/2025 nº 3260",
+          "url": "https://www.indaiatuba.sp.gov.br/download/67418/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia do Parque Ecológico entre Jardim Moriyama e Veneza",
+          "url": "https://vpn.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/33370/"
+        }
+      ],
+      "nao_confirmado": [
+        "nome oficial do loteamento na Prefeitura não confirmado na fonte consultada (ver duvida_nome)",
+        "tipo aberto/fechado não confirmado na fonte consultada",
+        "decreto de aprovação não confirmado na fonte consultada",
+        "ano de aprovação não confirmado na fonte consultada",
+        "CEPs não confirmados na fonte consultada para o Jardim Veneza (o Cadastro traz os códigos 295, Jardim Residencial Veneza, e 311, Jardim Residencial Nova Veneza, sem prova de qual corresponde ao bairro do catálogo; nenhum CEP foi atribuído e nenhum CEP único do bairro foi afirmado)",
+        "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+        "mapa próprio não confirmado na fonte consultada (o bairro não foi achado com esse nome na página de mapas da Prefeitura consultada; o registro fica com o mapa completo da cidade)"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 1,
       "codigos_ativos": [
         207
       ],
-      "conferido_em": null
+      "conferido_em": "2027-01-01"
     },
     {
       "bairro": "Jardim Villa Sapezal",
@@ -10866,26 +10983,101 @@
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
+      "ceps": [
+        {
+          "rua": "Avenida José Mateus Ambiel (denominação antiga 1)",
+          "cep": "13337-160",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Oscar Domingues Pinto Filho (denominação antiga 1)",
+          "cep": "13337-161",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Danilo José Pino Quintiliano (denominação antiga 2)",
+          "cep": "13337-162",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Arlei Peres (denominação antiga 3)",
+          "cep": "13337-163",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua José Torres Canário (denominação antiga 4)",
+          "cep": "13337-164",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Clotilde Olivato Peres (denominação antiga 5)",
+          "cep": "13337-165",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua José Eulálio Perez (denominação antiga 6)",
+          "cep": "13337-166",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Antonio Humberto Pucci (denominação antiga 7)",
+          "cep": "13337-167",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Avenida Angelo Bertelli Neto",
+          "cep": "13337-140",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
+      ],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como LT, nome VILLA SAPEZAL, e na página de mapas de loteamentos consta 'Villa Sapezal'.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 333, JD VILLA SAPEZAL, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026. A Estrada Municipal do Sapezal consta no mesmo código sem CEP na tabela, por isso não entrou na lista de CEPs.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "O imóvel cód. 179 do catálogo da Imobiliária Saber fica na Rua José Torres Canário, 80, com CEP 13337-164 registrado no CRM interno — a mesma rua e o mesmo CEP do loteamento código 333 (JD Villa Sapezal) no Cadastro Imobiliário da Prefeitura, o que liga o nome do catálogo a esse loteamento oficial.",
+          "fonte": "CRM interno da Imobiliária Saber (cód. 179) conferido com o Cadastro Imobiliário da Prefeitura - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto/fechado não confirmado na fonte consultada (a lista de condomínios residenciais fechados integrados ao programa da SEMURB consultada não traz o Villa Sapezal; sem documento que prove erro, a lista do sorteio, que diz condomínio residencial fechado para Villa Sapezal, não foi mexida)",
+        "decreto de aprovação não confirmado na fonte consultada",
+        "ano de aprovação não confirmado na fonte consultada",
+        "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+        "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+        "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 1,
       "codigos_ativos": [
         179
       ],
-      "conferido_em": null
+      "conferido_em": "2027-01-01"
     },
     {
       "bairro": "Jardim Vista Verde",
@@ -10895,30 +11087,117 @@
       "mapa_tipo": "cidade",
       "mapa_aviso": "Mapas meramente informativos; prevalecem as informações do Cartório de Registro de Imóveis (aviso da Prefeitura).",
       "duvida_nome": null,
-      "tipo": null,
-      "tipo_fonte": null,
+      "tipo": "condomínio residencial fechado",
+      "tipo_fonte": "Prefeitura de Indaiatuba/SEMURB, Coleta Domiciliar Urbana 2026: 'Cond. Jd. Vista Verde' na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
+      "ceps": [
+        {
+          "rua": "Rua Alameda Ezequiel Mantoanelli (denominação antiga 1)",
+          "cep": "13340-481",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Reginaldo Julio Ceconelo (denominação antiga 2)",
+          "cep": "13340-482",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Jose Amstalden Filho (denominação antiga 3)",
+          "cep": "13340-483",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Jose Maria Bannwart (denominação antiga 4)",
+          "cep": "13340-618",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Edite Medeiros Luz Correia (denominação antiga 5)",
+          "cep": "13340-484",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Orestes Pistoni (denominação antiga 6)",
+          "cep": "13340-485",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Antonio Carlos Andreazza (denominação antiga 07)",
+          "cep": "13340-486",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Belmiro Arvani (denominação antiga 8)",
+          "cep": "13340-487",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Constantino \"Dine\" Halter (denominação antiga 9)",
+          "cep": "13340-488",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
+      ],
       "escolas_no_bairro": [],
       "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "fatos_oficiais": [
+        {
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome VISTA VERDE, e na página de mapas de loteamentos consta 'Jardim Vista Verde'.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 269, JD VISTA VERDE, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "A Lei nº 7.997, de 02/06/2023, denomina Alameda Ezequiel Mantoanelli a Rua 01 do loteamento denominado Jardim Vista Verde, por se tratar de alargamento de via existente.",
+          "fonte": "Imprensa Oficial de Indaiatuba, 07/06/2023, nº 2655 - https://indaiatuba.sp.gov.br/download/59599/",
+          "data_fonte": "2023-06-02"
+        },
+        {
+          "fato": "Na programação de coleta domiciliar urbana de 2026 da SEMURB, o 'Cond. Jd. Vista Verde' está na lista de condomínios residenciais fechados integrados ao programa, com coleta porta a porta, com vigência a partir de 15/07/2026.",
+          "fonte": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana - https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/",
+          "data_fonte": "2026"
+        }
       ],
-      "estado": "pendente",
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba/SEMURB - Coleta Domiciliar Urbana 2026",
+          "url": "https://vpn.indaiatuba.sp.gov.br/urbanismo/coleta-domiciliar-urbana/"
+        },
+        {
+          "nome": "Imprensa Oficial 07/06/2023 nº 2655 (Lei nº 7.997/2023)",
+          "url": "https://indaiatuba.sp.gov.br/download/59599/"
+        }
+      ],
+      "nao_confirmado": [
+        "decreto de aprovação não confirmado na fonte consultada (a Lei nº 7.997/2023 prova que o loteamento já existia nessa data, mas não é o decreto de aprovação)",
+        "ano de aprovação não confirmado na fonte consultada",
+        "escola pública dentro do bairro não confirmada na fonte consultada (as listas da Educação consultadas não trazem unidade com endereço nas ruas do loteamento)",
+        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+        "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+        "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 1,
       "codigos_ativos": [
         151
       ],
-      "conferido_em": null
+      "conferido_em": "2027-01-01"
     },
     {
       "bairro": "Jardim dos Colibris",
@@ -10932,26 +11211,184 @@
       "tipo_fonte": null,
       "decreto_aprovacao": null,
       "ano": null,
-      "ceps": [],
-      "escolas_no_bairro": [],
-      "saude_no_bairro": [],
-      "fatos_oficiais": [],
-      "fontes": [],
-      "nao_confirmado": [
-        "tipo",
-        "decreto_aprovacao",
-        "ano",
-        "ceps",
-        "escolas_no_bairro",
-        "saude_no_bairro",
-        "fatos_oficiais"
+      "ceps": [
+        {
+          "rua": "Rua Flavio Antonio Magnusson (denominação antiga 1)",
+          "cep": "13349-100",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Henio Magnusson (denominação antiga 2)",
+          "cep": "13349-103",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Benedita Soares da Silva (denominação antiga 3)",
+          "cep": "13349-105",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Juarez Rodrigues de Lima (denominação antiga 4)",
+          "cep": "13349-108",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Osmar Sombini (denominação antiga 5)",
+          "cep": "13349-112",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Francisco Maia de Oliveira (denominação antiga 6)",
+          "cep": "13349-115",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Alcides Maria Netto (denominação antiga 7)",
+          "cep": "13349-118",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Arnaldo Fernandes Siqueira (denominação antiga 8)",
+          "cep": "13349-121",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Avenida Josue Ferreira da Silva (denominação antiga 9)",
+          "cep": "13349-125",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Giorgio Moroni (denominação antiga 10)",
+          "cep": "13349-128",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Valmir Elias de Souza (denominação antiga 11)",
+          "cep": "13349-132",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Nezio Rita de Toledo Filho, Ten Cel PM (denominação antiga 12)",
+          "cep": "13349-135",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Guilherme Magnusson Sobrinho (denominação antiga 13)",
+          "cep": "13349-138",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Nelson Bitto (denominação antiga 14)",
+          "cep": "13349-142",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Oswaldo Marmili (denominação antiga 15)",
+          "cep": "13349-145",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Olga Benati Madeira (denominação antiga 16)",
+          "cep": "13349-148",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Almir Antonio Artoni (denominação antiga 17)",
+          "cep": "13349-152",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Orlando Pioli (denominação antiga 18)",
+          "cep": "13349-155",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Tabajara Cordeiro (denominação antiga 19)",
+          "cep": "13349-158",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Suely Maria Cacao Ambiel Batista, Prof (denominação antiga 20)",
+          "cep": "13349-162",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Rua Antonio Bicudo de Almeida, Vereador (denominação antiga 21)",
+          "cep": "13349-165",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "rua": "Avenida Higienopolis (denominação antiga Higienopolis)",
+          "cep": "13349-123",
+          "fonte": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        }
       ],
-      "estado": "pendente",
+      "escolas_no_bairro": [
+        {
+          "nome": "EMEB Profª Cleonice Lemos Naressi",
+          "endereco": "Rua Tenente Coronel Nézio Rita de Toledo Filho, s/n, Jardim dos Colibris",
+          "fonte": "Prefeitura de Indaiatuba - notícia da inauguração da EMEB no Jardim dos Colibris - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/22010/prefeito-inaugura-emeb-no-jardim-dos-colibris-na-sexta-feira"
+        }
+      ],
+      "saude_no_bairro": [],
+      "fatos_oficiais": [
+        {
+          "fato": "Na Lista de Loteamentos da Prefeitura consta como JD, nome COLIBRIS, DOS, e na página de mapas de loteamentos consta 'Jardim dos Colibris'.",
+          "fonte": "Prefeitura de Indaiatuba - Lista de Loteamentos e página de mapas - https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/",
+          "data_fonte": null
+        },
+        {
+          "fato": "O Cadastro Imobiliário da Prefeitura traz o loteamento código 278, COLIBRIS, JD, com CEP por rua; a tabela está marcada como atualizada em 01/06/2026.",
+          "fonte": "Prefeitura de Indaiatuba - Cadastro Imobiliário - https://www.indaiatuba.sp.gov.br/download/72605/",
+          "data_fonte": "2026-06-01"
+        },
+        {
+          "fato": "A EMEB Profª Cleonice Lemos Naressi fica na Rua Tenente Coronel Nézio Rita de Toledo Filho, s/n, no Jardim dos Colibris (rua do loteamento pelo Cadastro, código 278); a escola iniciou as atividades em 2014, com Ensino Fundamental do 1º ao 4º ano e Educação Infantil (maternal II até a Etapa II), e foi inaugurada oficialmente pela Prefeitura.",
+          "fonte": "Prefeitura de Indaiatuba - notícia da inauguração da EMEB no Jardim dos Colibris - https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/22010/prefeito-inaugura-emeb-no-jardim-dos-colibris-na-sexta-feira",
+          "data_fonte": null
+        },
+        {
+          "fato": "Notícia oficial da Prefeitura sobre a entrega de casas do Jardim dos Colibris registra 630 casas no empreendimento, com 241 casas entregues na primeira entrega e 500 unidades em parceria com a Prefeitura na triagem de famílias do cadastro habitacional.",
+          "fonte": "Prefeitura de Indaiatuba - notícia da entrega de casas no Jardim dos Colibris - https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/16244/",
+          "data_fonte": null
+        }
+      ],
+      "fontes": [
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Lista de Loteamentos",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/servicos/lista-de-loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Cadastro Imobiliário (atualizado em 01/06/2026)",
+          "url": "https://www.indaiatuba.sp.gov.br/download/72605/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - Engenharia, Mapas, Loteamentos (mapas meramente informativos; prevalece o Cartório de Registro de Imóveis)",
+          "url": "https://www.indaiatuba.sp.gov.br/engenharia/mapas/loteamentos/"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia da inauguração da EMEB Profª Cleonice Lemos Naressi",
+          "url": "https://indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/22010/prefeito-inaugura-emeb-no-jardim-dos-colibris-na-sexta-feira"
+        },
+        {
+          "nome": "Prefeitura de Indaiatuba - notícia da entrega de casas no Jardim dos Colibris",
+          "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/16244/"
+        }
+      ],
+      "nao_confirmado": [
+        "tipo aberto/fechado não confirmado na fonte consultada",
+        "decreto de aprovação não confirmado na fonte consultada",
+        "ano de aprovação não confirmado na fonte consultada",
+        "saúde pública dentro do bairro não confirmada na fonte consultada (a lista de UBS da Saúde consultada não traz unidade no bairro)",
+        "mapa próprio: o bairro consta na página de mapas da Prefeitura, mas o link direto do PDF do mapa não foi obtido nesta pesquisa; o registro fica com o mapa completo da cidade",
+        "CEPs conferidos diretamente nos Correios não confirmados na fonte consultada (os CEPs acima vêm da tabela oficial do Cadastro Imobiliário da Prefeitura, por rua; nenhum CEP único do bairro foi afirmado)"
+      ],
+      "estado": "parcial",
       "imoveis_ativos": 1,
       "codigos_ativos": [
         50
       ],
-      "conferido_em": null
+      "conferido_em": "2027-01-01"
     },
     {
       "bairro": "Jardim dos Tucanos",

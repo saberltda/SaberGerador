@@ -632,5 +632,61 @@
     "bairro": "Núcleo Residencial Professor Doutor Carlos Aldrovandi",
     "formato": "Os dois lados",
     "tom": "O Observador Sábio (Profundo e Simples)"
+  },
+  {
+    "data": "2027-01-01",
+    "seed": 202701010200844,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Condomínio Residencial Casa Bella - Bosque Residencial",
+    "persona_id": "PER_06",
+    "persona": "Aposentados Ativos & Golden Agers da Longevidade",
+    "dor_id": "DOR_15",
+    "dor": "A tirania das agendas sociais superficiais e networking estéril",
+    "bairro": "Condomínio Residencial Casa Bella - Bosque Residencial",
+    "formato": "Guia do lugar",
+    "tom": "O Mentor Pragmático (Visão Clara e Decisão Inteligente)"
+  },
+  {
+    "data": "2027-01-01",
+    "seed": 202701010200219,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Residencial Viena",
+    "persona_id": "PER_10",
+    "persona": "Profissionais Criativos & Designers de Liderança",
+    "dor_id": "DOR_57",
+    "dor": "Bairro novo ainda sem comércio e serviço perto",
+    "bairro": "Jardim Residencial Viena",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2027-01-01",
+    "seed": 202701010200197,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Residencial Vila Inglesa",
+    "persona_id": "PER_12",
+    "persona": "Investidores Patrimoniais & Famílias de Herança Líquida",
+    "dor_id": "DOR_11",
+    "dor": "Ilhas de calor e microclima opressivo do asfalto",
+    "bairro": "Residencial Vila Inglesa",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
+  },
+  {
+    "data": "2027-01-01",
+    "seed": 202701010200821,
+    "cluster_id": "guia_bairro",
+    "tema_id": "GUIA_BAIRRO",
+    "tema": "Guia do bairro Jardim Portal do Sol",
+    "persona_id": "PER_12",
+    "persona": "Investidores Patrimoniais & Famílias de Herança Líquida",
+    "dor_id": "DOR_23",
+    "dor": "Falta de privacidade sonora e devassa da intimidade familiar",
+    "bairro": "Jardim Portal do Sol",
+    "formato": "O que conferir antes de comprar",
+    "tom": "O Especialista Prático (Fatos, Saúde e Bem-Estar)"
   }
 ]

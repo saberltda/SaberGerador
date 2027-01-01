@@ -573,3 +573,23 @@ completo da cidade, com o item em `nao_confirmado`. Nenhum documento
 contradisse texto publicado no blog ou anúncio nosso e o
 `assets/bairros.json` não foi alterado. Detalhe em
 `assets/bairros-arquivo/pesquisa-lote16.json`.
+
+Correção 2027-01-01 (Jardim Umuarama — saúde dentro, apontamento de
+Diego): Diego apontou que o Jardim Umuarama tem um PSF enorme, e o
+lote 16 tinha registrado a saúde pública dentro do bairro como não
+confirmada. Confirmado em fonte primária no mesmo dia: a UBS Jd.
+Umuarama "Dr. Roberto Sfeir" fica na Rua Guayi, 124, dentro do
+loteamento — página oficial da Prefeitura (segunda a sexta, das 7h
+às 17h; telefone (19) 3894-2097) e CNES 3185125 (Centro de
+Saúde/Unidade Básica, gestão municipal; ficha atualizada em
+17/12/2026). A unidade foi inaugurada em 08/12/2023: prédio de
+722,85 m², 8 consultórios médicos, 2 salas de odontologia,
+farmácia e sala de vacina, investimento de R$ 3,3 milhões, para
+atender uma região de mais de 20 mil pessoas (notícia oficial da
+Prefeitura). O campo `saude_no_bairro` do registro foi preenchido,
+o fato da inauguração entrou em `fatos_oficiais`, o item de saúde
+saiu de `nao_confirmado` e o registro segue parcial (tipo, decreto,
+ano, escola dentro e mapa próprio sem prova). A cópia do registro
+no detalhe do lote 16 foi atualizada junto, com adendo em
+`correcoes`. A contagem não muda: 84 parciais, 62 pendentes, de
+146. Script `aplicar-correcao-umuarama.py`.

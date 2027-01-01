@@ -534,3 +534,42 @@ a rua. A dúvida de nome saiu de `nao_confirmado` e ficou registrada
 resolvida em `duvida_nome`; seguem sem prova tipo, decreto, ano,
 escola e saúde dentro. Testes do gerador 27/27. Detalhe em
 `assets/bairros-arquivo/pesquisa-juncao-santa-cruz-2026-12-31.json`.
+
+Atualização 2027-01-01 (lote 16): 84 parciais, 62 pendentes, de 146.
+Entraram Jardim Umuarama, Jardim Veneza, Jardim Villa Sapezal, Jardim
+Vista Verde e Jardim dos Colibris — os 5 primeiros pendentes nunca
+pesquisados na ordem do arquivo. CEPs por rua do Cadastro Imobiliário
+(tabela de 01/06/2026): Umuarama 8 (código 199; a Praça Romeu
+Rodrigues Pedroso, com o CEP geral 13330-000, ficou fora da lista),
+Villa Sapezal 9 (código 333), Vista Verde 9 (código 269) e Colibris
+22 (código 278). Jardim Veneza ficou sem CEP atribuído: nenhuma
+fonte oficial traz "Jardim Veneza" como loteamento — Lista, mapas e
+Cadastro trazem só Jardim Residencial Veneza (código 295) e Jardim
+Residencial Nova Veneza (código 311) — embora a Imprensa Oficial de
+27/05/2025 (nº 3260) use "Jardim Veneza" como nome de bairro, com
+imóveis na Rua Dirce Quitzau Deltreggia separados do Jardim
+Residencial Nova Veneza; a dúvida ficou registrada no registro, sem
+fundir nomes, e o imóvel cód. 207 não tem endereço no CRM para
+desempatar. Villa Sapezal foi ligado ao loteamento oficial código
+333 pelo endereço do cód. 179 no CRM (Rua José Torres Canário, 80,
+CEP 13337-164, iguais aos do Cadastro). Vista Verde teve o tipo
+condomínio residencial fechado provado pela página da SEMURB de
+Coleta Domiciliar Urbana 2026 ("Cond. Jd. Vista Verde"); o bairro
+não consta na lista do sorteio, então nada havia a corrigir no
+`assets/bairros.json`. Colibris tem a EMEB Prof.ª Cleonice Lemos
+Naressi provada dentro (Rua Tenente Coronel Nézio Rita de Toledo
+Filho, s/n; atividades iniciadas em 2014). Umuarama já existia em
+2008 (Imprensa Oficial nº 478, área institucional 02, matrícula
+69.042) e Vista Verde teve a Rua 01 denominada pela Lei nº
+7.997/2023 — nenhum dos dois é decreto de aprovação. Decreto e ano
+de aprovação não foram provados em nenhum dos 5; tipo
+aberto/fechado não foi provado em Umuarama, Veneza, Villa Sapezal e
+Colibris (em Umuarama e Villa Sapezal a lista de fechados da SEMURB
+não traz o bairro e, sem documento que prove erro, o sorteio não foi
+mexido); saúde pública dentro não foi confirmada em nenhum dos 5 e
+escola pública dentro só no Colibris. Os links diretos dos PDFs dos
+mapas não foram obtidos nesta pesquisa e os 5 ficaram com o mapa
+completo da cidade, com o item em `nao_confirmado`. Nenhum documento
+contradisse texto publicado no blog ou anúncio nosso e o
+`assets/bairros.json` não foi alterado. Detalhe em
+`assets/bairros-arquivo/pesquisa-lote16.json`.
